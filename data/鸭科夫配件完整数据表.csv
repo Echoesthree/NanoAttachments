@@ -1,0 +1,264 @@
+﻿插槽,名称,稀有度等级(游戏内),中文稀有度,颜色标签,重量,适用枪型,游戏内ID
+其他,配件模板,9,特殊,特殊,1,通用,1_AccessoryTemplate
+握把(Grip),突击握把 Lv1,999,未设定,灰色,0.4,通用,Grip_AS_Lv_1
+握把(Grip),突击握把 Lv2,999,未设定,灰色,0.4,通用,Grip_AS_Lv_2
+握把(Grip),突击握把 Lv3,999,未设定,灰色,0.4,通用,Grip_AS_Lv_3
+握把(Grip),快拆握把 Lv1,999,未设定,灰色,0.4,通用,Grip_SP_Lv_1
+握把(Grip),快拆握把 Lv2,999,未设定,灰色,0.4,通用,Grip_SP_Lv_2
+握把(Grip),快拆握把 Lv3,999,未设定,灰色,0.4,通用,Grip_SP_Lv_3
+握把(Grip),垂直握把 Lv1,999,未设定,灰色,0.4,通用,Grip_Verticle_Lv_1
+握把(Grip),垂直握把 Lv2,999,未设定,灰色,0.4,通用,Grip_Verticle_Lv_2
+握把(Grip),垂直握把 Lv3,999,未设定,灰色,0.4,通用,Grip_Verticle_Lv_3
+枪口(Muzzle),大口径制退器 Lv.1,999,未设定,灰色,0.25,AR,Muzzle_L_Type_1
+枪口(Muzzle),大口径制退器 Lv.2,999,未设定,灰色,0.25,AR,Muzzle_L_Type_2
+枪口(Muzzle),大口径制退器 Lv.3,999,未设定,灰色,0.25,AR,Muzzle_L_Type_3
+枪口(Muzzle),霰弹枪集束器 Lv.1,999,未设定,灰色,0.25,霰弹,Muzzle_Shot_Type_1
+枪口(Muzzle),霰弹枪集束器 Lv.2,999,未设定,灰色,0.25,霰弹,Muzzle_Shot_Type_2
+枪口(Muzzle),霰弹枪集束器 Lv.3,999,未设定,灰色,0.25,霰弹,Muzzle_Shot_Type_3
+枪口(Muzzle),狙击枪消音器 Lv.1,999,未设定,灰色,0.25,狙击,Muzzle_Sniper_Type_1
+枪口(Muzzle),狙击枪消音器 Lv.2,999,未设定,灰色,0.25,狙击,Muzzle_Sniper_Type_2
+枪口(Muzzle),狙击枪消音器 Lv.3,999,未设定,灰色,0.25,狙击,Muzzle_Sniper_Type_3
+枪口(Muzzle),小口径制退器 Lv.1,999,未设定,灰色,0.25,SMG,Muzzle_S_Type_1
+枪口(Muzzle),小口径制退器 Lv.2,999,未设定,灰色,0.25,SMG,Muzzle_S_Type_2
+枪口(Muzzle),小口径制退器 Lv.3,999,未设定,灰色,0.25,SMG,Muzzle_S_Type_3
+瞄具(Scope),4倍镜 Lv1,999,未设定,灰色,0.5,通用,Scope_4X_Lv_1
+瞄具(Scope),4倍镜 Lv2,999,未设定,灰色,0.5,通用,Scope_4X_Lv_2
+瞄具(Scope),4倍镜 Lv3,999,未设定,灰色,0.5,通用,Scope_4X_Lv_3
+瞄具(Scope),8倍镜 Lv1,999,未设定,灰色,0.8,通用,Scope_8X_Lv_1
+瞄具(Scope),8倍镜 Lv2,999,未设定,灰色,0.8,通用,Scope_8X_Lv_2
+瞄具(Scope),8倍镜 Lv3,999,未设定,灰色,0.8,通用,Scope_8X_Lv_3
+瞄具(Scope),数字瞄具 Lv1,999,未设定,灰色,0.25,通用,Scope_Digit_Lv_1
+瞄具(Scope),数字瞄具 Lv2,999,未设定,灰色,0.25,通用,Scope_Digit_Lv_2
+瞄具(Scope),数字瞄具 Lv3,999,未设定,灰色,0.25,通用,Scope_Digit_Lv_3
+瞄具(Scope),全息瞄具 Lv1,999,未设定,灰色,0.25,通用,Scope_Holo_Lv_1
+瞄具(Scope),全息瞄具 Lv2,999,未设定,灰色,0.25,通用,Scope_Holo_Lv_2
+瞄具(Scope),全息瞄具 Lv3,999,未设定,灰色,0.25,通用,Scope_Holo_Lv_3
+瞄具(Scope),快速瞄具 Lv1,999,未设定,灰色,0.25,通用,Scope_Long_Lv_1
+瞄具(Scope),快速瞄具 Lv2,999,未设定,灰色,0.25,通用,Scope_Long_Lv_2
+瞄具(Scope),快速瞄具 Lv3,999,未设定,灰色,0.25,通用,Scope_Long_Lv_3
+瞄具(Scope),红点瞄具 Lv1,999,未设定,灰色,0.25,通用,Scope_RedDot_Lv_1
+瞄具(Scope),红点瞄具 Lv2,999,未设定,灰色,0.25,通用,Scope_RedDot_Lv_2
+瞄具(Scope),红点瞄具 Lv3,999,未设定,灰色,0.25,通用,Scope_RedDot_Lv_3
+枪托(Stock),步枪枪托 Lv1,999,未设定,灰色,0.7,AR,Stock_Rifle_Lv_1
+枪托(Stock),步枪枪托 Lv2,999,未设定,灰色,0.7,AR,Stock_Rifle_Lv_2
+枪托(Stock),步枪枪托 Lv3,999,未设定,灰色,0.7,AR,Stock_Rifle_Lv_3
+枪托(Stock),霰弹枪托 Lv1,999,未设定,灰色,0.7,霰弹,Stock_Shot_Lv_1
+枪托(Stock),霰弹枪托 Lv2,999,未设定,灰色,0.7,霰弹,Stock_Shot_Lv_2
+枪托(Stock),霰弹枪托 Lv3,999,未设定,灰色,0.7,霰弹,Stock_Shot_Lv_3
+枪托(Stock),冲锋枪枪托 Lv1,999,未设定,灰色,0.7,SMG,Stock_SMG_Lv_1
+枪托(Stock),冲锋枪枪托 Lv2,999,未设定,灰色,0.7,SMG,Stock_SMG_Lv_2
+枪托(Stock),冲锋枪枪托 Lv3,999,未设定,灰色,0.7,SMG,Stock_SMG_Lv_3
+枪托(Stock),狙击枪枪托 Lv1,999,未设定,灰色,0.7,狙击,Stock_Sniper_Lv_1
+枪托(Stock),狙击枪枪托 Lv2,999,未设定,灰色,0.7,狙击,Stock_Sniper_Lv_2
+枪托(Stock),狙击枪枪托 Lv3,999,未设定,灰色,0.7,狙击,Stock_Sniper_Lv_3
+战术(Tec),战术激光 Lv1,999,未设定,灰色,0.15,通用,Tec_Lazer_Lv_1
+战术(Tec),战术激光 Lv2,999,未设定,灰色,0.15,通用,Tec_Lazer_Lv_2
+战术(Tec),战术激光 Lv3,999,未设定,灰色,0.15,通用,Tec_Lazer_Lv_3
+战术(Tec),战术手电 Lv1,999,未设定,灰色,0.15,通用,Tec_Light_Lv_1
+战术(Tec),战术手电 Lv2,999,未设定,灰色,0.15,通用,Tec_Light_Lv_2
+战术(Tec),战术手电 Lv3,999,未设定,灰色,0.15,通用,Tec_Light_Lv_3
+弹匣(Magazine),大口径扩容弹匣 Lv1,999,未设定,灰色,0.5,AR,Magazine_Rifle_Lv_1
+弹匣(Magazine),大口径扩容弹匣 Lv2,999,未设定,灰色,0.5,AR,Magazine_Rifle_Lv_2
+弹匣(Magazine),大口径扩容弹匣 Lv3,999,未设定,灰色,0.25,AR,Magazine_Rifle_Lv_3
+弹匣(Magazine),小口径扩容弹匣 Lv1,999,未设定,灰色,0.25,SMG,Magazine_SMG_Lv_1
+弹匣(Magazine),小口径扩容弹匣 Lv2,999,未设定,灰色,0.25,SMG,Magazine_SMG_Lv_2
+弹匣(Magazine),小口径扩容弹匣 Lv3,999,未设定,灰色,0.25,SMG,Magazine_SMG_Lv_3
+握把(Grip),突击握把 Lv4,999,未设定,灰色,0.4,通用,Grip_AS_Lv_4
+握把(Grip),快拆握把 Lv4,999,未设定,灰色,0.4,通用,Grip_SP_Lv_4
+握把(Grip),垂直握把 Lv4,999,未设定,灰色,0.4,通用,Grip_Verticle_Lv_4
+弹匣(Magazine),大口径扩容弹匣 Lv4,999,未设定,灰色,0.25,AR,Magazine_Rifle_Lv_4
+弹匣(Magazine),小口径扩容弹匣 Lv4,999,未设定,灰色,0.25,SMG,Magazine_SMG_Lv_4
+枪口(Muzzle),大口径制退器 Lv.4,999,未设定,灰色,0.25,AR,Muzzle_L_Type_4
+枪口(Muzzle),霰弹枪集束器 Lv.4,999,未设定,灰色,0.25,霰弹,Muzzle_Shot_Type_4
+枪口(Muzzle),狙击枪消音器 Lv.4,999,未设定,灰色,0.25,狙击,Muzzle_Sniper_Type_4
+枪口(Muzzle),小口径制退器 Lv.4,999,未设定,灰色,0.25,SMG,Muzzle_S_Type_4
+瞄具(Scope),4倍镜 Lv4,999,未设定,灰色,0.5,通用,Scope_4X_Lv_4
+瞄具(Scope),8倍镜 Lv4,999,未设定,灰色,0.8,通用,Scope_8X_Lv_4
+瞄具(Scope),数字瞄具 Lv4,999,未设定,灰色,0.25,通用,Scope_Digit_Lv_4
+瞄具(Scope),全息瞄具 Lv4,999,未设定,灰色,0.25,通用,Scope_Holo_Lv_4
+瞄具(Scope),快速瞄具 Lv4,999,未设定,灰色,0.25,通用,Scope_Long_Lv_4
+瞄具(Scope),红点瞄具 Lv4,999,未设定,灰色,0.25,通用,Scope_RedDot_Lv_4
+枪托(Stock),步枪枪托 Lv4,999,未设定,灰色,0.7,AR,Stock_Rifle_Lv_4
+枪托(Stock),霰弹枪托 Lv4,999,未设定,灰色,0.7,霰弹,Stock_Shot_Lv_4
+枪托(Stock),冲锋枪枪托 Lv4,999,未设定,灰色,0.7,SMG,Stock_SMG_Lv_4
+枪托(Stock),狙击枪枪托 Lv4,999,未设定,灰色,0.7,狙击,Stock_Sniper_Lv_4
+战术(Tec),战术激光 Lv4,999,未设定,灰色,0.15,通用,Tec_Lazer_Lv_4
+战术(Tec),战术手电 Lv4,999,未设定,灰色,0.15,通用,Tec_Light_Lv_4
+弹匣(Magazine),狙击枪弹匣 Lv1,999,未设定,灰色,0.25,狙击,Magazine_Sniper_Lv_1
+弹匣(Magazine),狙击枪弹匣 Lv2,999,未设定,灰色,0.25,狙击,Magazine_Sniper_Lv_2
+弹匣(Magazine),狙击枪弹匣 Lv3,999,未设定,灰色,0.25,狙击,Magazine_Sniper_Lv_3
+弹匣(Magazine),狙击枪弹匣 Lv4,999,未设定,灰色,0.25,狙击,Magazine_Sniper_Lv_4
+枪口(Muzzle),大口径消音器 Lv1,999,未设定,灰色,0.25,AR,Muzzle_L_Slience_1
+枪口(Muzzle),大口径消音器 Lv2,999,未设定,灰色,0.25,AR,Muzzle_L_Slience_2
+枪口(Muzzle),大口径消音器 Lv3,999,未设定,灰色,0.25,AR,Muzzle_L_Slience_3
+枪口(Muzzle),大口径消音器 Lv4,999,未设定,灰色,0.25,AR,Muzzle_L_Slience_4
+枪口(Muzzle),小口径消音器 Lv1,999,未设定,灰色,0.25,SMG,Muzzle_S_Slience_1
+枪口(Muzzle),小口径消音器 Lv2,999,未设定,灰色,0.25,SMG,Muzzle_S_Slience_2
+枪口(Muzzle),小口径消音器 Lv3,999,未设定,灰色,0.25,SMG,Muzzle_S_Slience_3
+枪口(Muzzle),小口径消音器 Lv4,999,未设定,灰色,0.25,SMG,Muzzle_S_Slience_4
+握把(Grip),快速握把A,2,精良,绿色,0.1,通用,Grip_ALL_ADS_1
+握把(Grip),快速握把B,3,稀有,蓝色,0.125,通用,Grip_ALL_ADS_2
+握把(Grip),*Item_Grip_ALL_MOV_1*,999,未设定,灰色,0.4,通用,Grip_ALL_MOV_1
+握把(Grip),垂直握把I,3,稀有,蓝色,0.15,通用,Grip_ALL_REC_1
+握把(Grip),水平握把I,3,稀有,蓝色,0.15,通用,Grip_ALL_REC_2
+握把(Grip),平衡握把,4,史诗,紫色,0.194,通用,Grip_ALL_REC_3
+握把(Grip),垂直握把II,4,史诗,紫色,0.233,通用,Grip_ALL_REC_4
+握把(Grip),水平握把II,4,史诗,紫色,0.233,通用,Grip_ALL_REC_5
+握把(Grip),腰射握把I,3,稀有,蓝色,0.125,通用,Grip_ALL_SCA_1
+握把(Grip),*Item_Grip_ALL_SCA_2*,999,未设定,灰色,0.4,通用,Grip_ALL_SCA_2
+握把(Grip),腰射握把II,4,史诗,紫色,0.155,通用,Grip_ALL_SCA_3
+枪口(Muzzle),手枪制退器-均衡A,3,稀有,蓝色,0.1,手枪,Muzzle_PST_REC_1
+枪口(Muzzle),手枪制退器-均衡B,3,稀有,蓝色,0.1,手枪,Muzzle_PST_REC_2
+枪口(Muzzle),手枪消音器,2,精良,绿色,0.25,手枪,Muzzle_PST_SIL_1
+枪口(Muzzle),手枪延长枪口,3,稀有,蓝色,0.25,手枪,Muzzle_PST_DIS_1
+枪口(Muzzle),手枪制退器-散布,2,精良,绿色,0.1,手枪,Muzzle_PST_SCA_1
+枪口(Muzzle),冲锋枪制退器-均衡A,3,稀有,蓝色,0.125,SMG,Muzzle_SMG_REC_1
+枪口(Muzzle),冲锋枪制退器-均衡B,3,稀有,蓝色,0.125,SMG,Muzzle_SMG_REC_2
+枪口(Muzzle),冲锋枪垂直制退器,4,史诗,紫色,0.194,SMG,Muzzle_SMG_REC_3
+枪口(Muzzle),冲锋枪水平制退器,4,史诗,紫色,0.194,SMG,Muzzle_SMG_REC_4
+枪口(Muzzle),冲锋枪制退器-散布,2,精良,绿色,0.12,SMG,Muzzle_SMG_SCA_1
+枪口(Muzzle),冲锋枪螺旋制退器,3,稀有,蓝色,0.15,SMG,Muzzle_SMG_SCA_2
+枪口(Muzzle),冲锋枪消音器,2,精良,绿色,0.4,SMG,Muzzle_SMG_SIL_1
+枪口(Muzzle),步枪延长枪口,3,稀有,蓝色,0.583,AR,Muzzle_AR_DIS_1
+枪口(Muzzle),步枪制退器-均衡A,3,稀有,蓝色,0.167,AR,Muzzle_AR_REC_1
+枪口(Muzzle),步枪制退器-均衡B,3,稀有,蓝色,0.167,AR,Muzzle_AR_REC_2
+枪口(Muzzle),步枪垂直制退器,4,史诗,紫色,0.233,AR,Muzzle_AR_REC_3
+枪口(Muzzle),步枪水平制退器,4,史诗,紫色,0.233,AR,Muzzle_AR_REC_4
+枪口(Muzzle),步枪制退器-散布,2,精良,绿色,0.15,AR,Muzzle_AR_SCA_1
+枪口(Muzzle),步枪螺旋制退器,3,稀有,蓝色,0.208,AR,Muzzle_AR_SCA_2
+枪口(Muzzle),步枪消音器,2,精良,绿色,0.6,AR,Muzzle_AR_SIL_1
+枪口(Muzzle),*Item_Muzzle_AR_SIL_2*,999,未设定,灰色,0.25,AR,Muzzle_AR_SIL_2
+枪口(Muzzle),狙击枪延长枪口,3,稀有,蓝色,1.25,狙击,Muzzle_SNP_DIS_1
+枪口(Muzzle),狙击枪制退器-均衡A,3,稀有,蓝色,0.25,狙击,Muzzle_SNP_REC_1
+枪口(Muzzle),*Item_Muzzle_SNP_REC_2*,999,未设定,灰色,0.25,狙击,Muzzle_SNP_REC_2
+枪口(Muzzle),狙击枪水平制退器,4,史诗,紫色,0.31,狙击,Muzzle_SNP_REC_3
+枪口(Muzzle),狙击枪制退器-散布,2,精良,绿色,0.2,狙击,Muzzle_SNP_SCA_1
+枪口(Muzzle),狙击枪制退器-机动,3,稀有,蓝色,0.208,狙击,Muzzle_SNP_SCA_2
+枪口(Muzzle),狙击枪消音器,2,精良,绿色,1.2,狙击,Muzzle_SNP_SIL_1
+枪口(Muzzle),*Item_Muzzle_SNP_SIL_2*,999,未设定,灰色,0.25,狙击,Muzzle_SNP_SIL_2
+枪口(Muzzle),*Item_Muzzle_SNP_SIL_3*,999,未设定,灰色,0.25,狙击,Muzzle_SNP_SIL_3
+枪口(Muzzle),霰弹枪制退器-均衡A,3,稀有,蓝色,0.25,霰弹,Muzzle_SHT_REC_1
+枪口(Muzzle),*Item_Muzzle_SHT_REC_2*,999,未设定,灰色,0.25,霰弹,Muzzle_SHT_REC_2
+枪口(Muzzle),*Item_Muzzle_SHT_REC_3*,999,未设定,灰色,0.25,霰弹,Muzzle_SHT_REC_3
+枪口(Muzzle),*Item_Muzzle_SHT_REC_4*,999,未设定,灰色,0.25,霰弹,Muzzle_SHT_REC_4
+枪口(Muzzle),*Item_Muzzle_SHT_SCA_1*,999,未设定,灰色,0.25,霰弹,Muzzle_SHT_SCA_1
+枪托(Stock),*Item_Stock_PST_MOV_1*,999,未设定,灰色,0.7,手枪,Stock_PST_MOV_1
+枪托(Stock),*Item_Stock_PST_REL_1*,999,未设定,灰色,0.7,手枪,Stock_PST_REL_1
+枪托(Stock),*Item_Stock_PST_SCA_1*,999,未设定,灰色,0.7,手枪,Stock_PST_SCA_1
+枪托(Stock),*Item_Stock_PST_SCA_2*,999,未设定,灰色,0.7,手枪,Stock_PST_SCA_2
+枪托(Stock),*Item_Stock_SMG_MOV_1*,999,未设定,灰色,0.7,SMG,Stock_SMG_MOV_1
+枪托(Stock),*Item_Stock_SMG_REC_1*,999,未设定,灰色,0.7,SMG,Stock_SMG_REC_1
+枪托(Stock),*Item_Stock_SMG_REL_1*,999,未设定,灰色,0.7,SMG,Stock_SMG_REL_1
+枪托(Stock),*Item_Stock_SMG_SCA_1*,999,未设定,灰色,0.7,SMG,Stock_SMG_SCA_1
+枪托(Stock),*Item_Stock_SMG_SCA_2*,999,未设定,灰色,0.7,SMG,Stock_SMG_SCA_2
+枪托(Stock),*Item_Stock_SMG_SCA_3*,999,未设定,灰色,0.7,SMG,Stock_SMG_SCA_3
+枪托(Stock),快速枪托,3,稀有,蓝色,0.333,AR,Stock_AR_MOV_1
+枪托(Stock),平衡枪托I,2,精良,绿色,0.3,AR,Stock_AR_REC_1
+枪托(Stock),平衡枪托II,3,稀有,蓝色,0.333,AR,Stock_AR_REC_2
+枪托(Stock),轻型枪托,4,史诗,紫色,0.388,AR,Stock_AR_REL_1
+枪托(Stock),*Item_Stock_AR_SCA_1*,999,未设定,灰色,0.7,AR,Stock_AR_SCA_1
+枪托(Stock),*Item_Stock_AR_SCA_2*,999,未设定,灰色,0.7,AR,Stock_AR_SCA_2
+枪托(Stock),腰射枪托I,2,精良,绿色,0.2,AR,Stock_AR_SCA_3
+枪托(Stock),控制枪托,2,精良,绿色,0.2,AR,Stock_AR_SCA_4
+枪托(Stock),腰射枪托II,4,史诗,紫色,0.465,AR,Stock_AR_SCA_5
+枪托(Stock),*Item_Stock_AR_SCA_6*,999,未设定,灰色,0.7,AR,Stock_AR_SCA_6
+枪托(Stock),*Item_Stock_SNP_REC_1*,999,未设定,灰色,0.7,狙击,Stock_SNP_REC_1
+枪托(Stock),狙击枪平衡枪托II,999,未设定,灰色,0.7,狙击,Stock_SNP_REC_2
+枪托(Stock),*Item_Stock_SNP_SCA_1*,999,未设定,灰色,0.7,狙击,Stock_SNP_SCA_1
+枪托(Stock),狙击枪控制枪托I,999,未设定,灰色,0.7,狙击,Stock_SNP_SCA_2
+枪托(Stock),*Item_Stock_SNP_SCA_3*,999,未设定,灰色,0.7,狙击,Stock_SNP_SCA_3
+枪托(Stock),狙击枪控制枪托II,999,未设定,灰色,0.7,狙击,Stock_SNP_SCA_4
+枪托(Stock),*Item_Stock_SHT_MOV_1*,999,未设定,灰色,0.7,霰弹,Stock_SHT_MOV_1
+枪托(Stock),*Item_Stock_SHT_REC_1*,999,未设定,灰色,0.7,霰弹,Stock_SHT_REC_1
+枪托(Stock),*Item_Stock_SHT_REL_1*,999,未设定,灰色,0.7,霰弹,Stock_SHT_REL_1
+枪托(Stock),*Item_Stock_SHT_SCA_1*,999,未设定,灰色,0.7,霰弹,Stock_SHT_SCA_1
+枪托(Stock),*Item_Stock_SHT_SCA_2*,999,未设定,灰色,0.7,霰弹,Stock_SHT_SCA_2
+枪托(Stock),*Item_Stock_SHT_SCA_3*,999,未设定,灰色,0.7,霰弹,Stock_SHT_SCA_3
+枪托(Stock),*Item_Stock_SHT_SCA_4*,999,未设定,灰色,0.7,霰弹,Stock_SHT_SCA_4
+弹匣(Magazine),手枪快速弹匣I,2,精良,绿色,0.1,手枪,Magazine_PST_ADS_1
+弹匣(Magazine),手枪快速弹匣II,3,稀有,蓝色,0.125,手枪,Magazine_PST_ADS_2
+弹匣(Magazine),手枪扩容弹匣I,2,精良,绿色,0.12,手枪,Magazine_PST_CAP_1
+弹匣(Magazine),手枪扩容弹匣II,3,稀有,蓝色,0.15,手枪,Magazine_PST_CAP_2
+弹匣(Magazine),*Item_Magazine_PST_REL_1*,999,未设定,灰色,0.5,手枪,Magazine_PST_REL_1
+弹匣(Magazine),冲锋枪快速弹匣,2,精良,绿色,0.1,SMG,Magazine_SMG_ADS_1
+弹匣(Magazine),冲锋枪扩容弹匣I,2,精良,绿色,0.2,SMG,Magazine_SMG_CAP_1
+弹匣(Magazine),冲锋枪扩容弹匣II,3,稀有,蓝色,0.25,SMG,Magazine_SMG_CAP_2
+弹匣(Magazine),冲锋枪扩容弹匣III,4,史诗,紫色,0.388,SMG,Magazine_SMG_CAP_3
+弹匣(Magazine),*Item_Magazine_SMG_REL_1*,999,未设定,灰色,0.5,SMG,Magazine_SMG_REL_1
+弹匣(Magazine),*Item_Magazine_SMG_REL_2*,999,未设定,灰色,0.5,SMG,Magazine_SMG_REL_2
+弹匣(Magazine),*Item_Magazine_SMG_REL_3*,999,未设定,灰色,0.5,SMG,Magazine_SMG_REL_3
+弹匣(Magazine),步枪快速弹匣I,2,精良,绿色,0.12,AR,Magazine_AR_ADS_1
+弹匣(Magazine),步枪快速弹匣II,3,稀有,蓝色,0.15,AR,Magazine_AR_ADS_2
+弹匣(Magazine),*Item_Magazine_AR_ADS_3*,999,未设定,灰色,0.5,AR,Magazine_AR_ADS_3
+弹匣(Magazine),步枪扩容弹匣I,2,精良,绿色,0.25,AR,Magazine_AR_CAP_1
+弹匣(Magazine),步枪扩容弹匣II,3,稀有,蓝色,0.292,AR,Magazine_AR_CAP_2
+弹匣(Magazine),步枪扩容弹匣III,4,史诗,紫色,0.31,AR,Magazine_AR_CAP_3
+弹匣(Magazine),*Item_Magazine_AR_CAP_4*,999,未设定,灰色,0.5,AR,Magazine_AR_CAP_4
+弹匣(Magazine),*Item_Magazine_AR_REL_1*,999,未设定,灰色,0.5,AR,Magazine_AR_REL_1
+弹匣(Magazine),*Item_Magazine_AR_REL_2*,999,未设定,灰色,0.5,AR,Magazine_AR_REL_2
+弹匣(Magazine),*Item_Magazine_AR_REL_3*,999,未设定,灰色,0.5,AR,Magazine_AR_REL_3
+弹匣(Magazine),狙击枪快速弹匣I,2,精良,绿色,0.14,狙击,Magazine_SNP_ADS_1
+弹匣(Magazine),狙击枪快速弹匣II,3,稀有,蓝色,0.15,狙击,Magazine_SNP_ADS_2
+弹匣(Magazine),*Item_Magazine_SNP_ADS_3*,999,未设定,灰色,0.5,狙击,Magazine_SNP_ADS_3
+弹匣(Magazine),狙击枪扩容弹匣I,2,精良,绿色,0.2,狙击,Magazine_SNP_CAP_1
+弹匣(Magazine),狙击枪扩容弹匣II,3,稀有,蓝色,0.25,狙击,Magazine_SNP_CAP_2
+弹匣(Magazine),*Item_Magazine_SNP_CAP_3*,999,未设定,灰色,0.5,狙击,Magazine_SNP_CAP_3
+弹匣(Magazine),*Item_Magazine_SNP_REL_1*,999,未设定,灰色,0.5,狙击,Magazine_SNP_REL_1
+弹匣(Magazine),*Item_Magazine_SNP_REL_2*,999,未设定,灰色,0.5,狙击,Magazine_SNP_REL_2
+弹匣(Magazine),霰弹枪扩容弹匣I,2,精良,绿色,0.5,霰弹,Magazine_SHT_CAP_1
+弹匣(Magazine),霰弹枪扩容弹匣II,3,稀有,蓝色,0.5,霰弹,Magazine_SHT_CAP_2
+弹匣(Magazine),霰弹枪扩容弹匣III,999,未设定,灰色,0.5,霰弹,Magazine_SHT_CAP_3
+弹匣(Magazine),*Item_Magazine_SHT_CAP_4*,999,未设定,灰色,0.5,霰弹,Magazine_SHT_CAP_4
+弹匣(Magazine),*Item_Magazine_SHT_REL_1*,999,未设定,灰色,0.5,霰弹,Magazine_SHT_REL_1
+弹匣(Magazine),*Item_Magazine_SHT_REL_2*,999,未设定,灰色,0.5,霰弹,Magazine_SHT_REL_2
+弹匣(Magazine),霰弹枪轻型弹匣,4,史诗,紫色,0.5,霰弹,Magazine_SHT_REL_3
+瞄具(Scope),步枪4倍镜,3,稀有,蓝色,0.333,通用,Scope_AR_4X_1
+瞄具(Scope),狙击枪8倍镜,4,史诗,紫色,0.543,狙击,Scope_SNP_8X_1
+瞄具(Scope),数字瞄具,2,精良,绿色,0.2,通用,Scope_All_Digit_1
+瞄具(Scope),全息瞄具,2,精良,绿色,0.2,通用,Scope_All_Holo_1
+瞄具(Scope),快速瞄具,2,精良,绿色,0.15,通用,Scope_All_Long_1
+瞄具(Scope),红点瞄具,2,精良,绿色,0.1,通用,Scope_All_RedDot_1
+瞄具(Scope),2倍镜,3,稀有,蓝色,0.25,通用,Scope_All_2X_1
+战术(Tec),*Item_Tec_Laser_NON_1*,999,未设定,灰色,0.25,通用,Tec_Laser_NON_1
+战术(Tec),激光-机动,3,稀有,蓝色,0.067,通用,Tec_Laser_ADS_1
+战术(Tec),激光-快反,3,稀有,蓝色,0.067,通用,Tec_Laser_ADS_2
+战术(Tec),激光-基础,2,精良,绿色,0.05,通用,Tec_Laser_SCA_1
+战术(Tec),激光-校准,4,史诗,紫色,0.116,通用,Tec_Laser_SCA_2
+战术(Tec),战术手电,2,精良,绿色,0.1,通用,Tec_Flashlight_NON_1
+枪口(Muzzle),*Item_Muzzle_SHT_SCA_2*,999,未设定,灰色,0.25,霰弹,Muzzle_SHT_SCA_2
+枪口(Muzzle),霰弹枪制退器-机动,3,稀有,蓝色,0.233,霰弹,Muzzle_SHT_SCA_3
+战术(Tec),激光-暴击,4,史诗,紫色,0.116,通用,Tec_Laser_CIT_1
+枪口(Muzzle),手枪增伤枪口,3,稀有,蓝色,0.125,手枪,Muzzle_PST_DAM_1
+枪口(Muzzle),冲锋枪增伤枪口,3,稀有,蓝色,0.167,SMG,Muzzle_SMG_DAM_1
+枪口(Muzzle),步枪增伤枪口,3,稀有,蓝色,0.208,AR,Muzzle_AR_DAM_1
+枪口(Muzzle),狙击枪增伤枪口,3,稀有,蓝色,0.25,狙击,Muzzle_SNP_DAM_1
+枪口(Muzzle),霰弹枪增伤枪口,3,稀有,蓝色,0.267,霰弹,Muzzle_SHT_DAM_1
+枪托(Stock),冲锋枪腰射枪托II,999,未设定,灰色,0.7,SMG,Stock_SMG_SCA_4
+枪口(Muzzle),霰弹枪重型消音器,4,史诗,紫色,1.395,霰弹,Muzzle_SHT_SIL_1
+枪托(Stock),狙击枪快速枪托,999,未设定,灰色,0.7,狙击,Stock_SNP_MOV_1
+弹匣(Magazine),BR快速弹匣I,2,精良,绿色,0.13,BR,Magazine_BR_ADS_1
+弹匣(Magazine),BR快速弹匣II,3,稀有,蓝色,0.15,BR,Magazine_BR_ADS_2
+弹匣(Magazine),BR扩容弹匣I,2,精良,绿色,0.18,BR,Magazine_BR_CAP_1
+弹匣(Magazine),BR扩容弹鼓II,3,稀有,蓝色,0.583,BR,Magazine_BR_CAP_2
+其他,方块枪智能模组,95,普通(Display),特殊,0.31,通用,Special_Energy_CubeGun_1
+其他,StG 77半自动模组,94,高级(Display),特殊,0.14,通用,Special_AR_AUG_1
+其他,SKS-45精确模组,95,普通(Display),特殊,0.11,通用,Special_BR_SKS_1
+其他,格力克三连发模组,94,高级(Display),特殊,0.16,通用,Special_PST_Glick_1
+其他,玩具枪伤害模组,95,普通(Display),特殊,0.36,通用,Special_SMG_ArcadeGun_1
+其他,Bizon-2霰弹化模组,95,普通(Display),特殊,0.23,通用,Special_SMG_PP19Bizon_1
+其他,Mosin-Nagant两脚架模组,94,高级(Display),特殊,0.76,通用,Special_SNP_Mosin_1
+其他,M14全自动模组,95,普通(Display),特殊,0.41,通用,Special_BR_M14_1
+其他,糖果枪多发模组,93,唯一(Display),特殊,0.28,通用,Special_SHT_Candy_1
+其他,反曲弓齐发模组,95,普通(Display),特殊,0.65,通用,Special_ARR_AHBow_1
+其他,RPD射速模组,95,普通(Display),特殊,0.38,通用,Special_AR_RPD_1
+其他,生物纳米机器配件,95,普通(Display),特殊,0.55,通用,Special_NM_NMGun_1
+其他,纳米枪机械控制模块,95,普通(Display),特殊,0.55,通用,Special_NM_NMGun_2
+其他,军刀刀反模组,95,普通(Display),特殊,0.27,通用,Special_Melee_LightSaber_1
+其他,粑粑枪射程模组,93,唯一(Display),特殊,0.43,通用,Special_Poop_ShitGun_1
+其他,雪球枪强化模组,94,高级(Display),特殊,0.54,通用,Special_RKT_SnowGun_1
+其他,BSG集束模组,95,普通(Display),特殊,0.48,通用,Special_SHT_SnowBoss_1
+其他,TS-128脑机模组,95,普通(Display),特殊,0.52,通用,Special_SNP_TecSniper_1
+其他,土制猎枪死神模组,94,高级(Display),特殊,0.41,通用,Special_SHT_Hand_1
+其他,UZI精确射击模组,93,唯一(Display),特殊,0.12,通用,Special_SMG_UZI_1
+其他,M107机动化模组,95,普通(Display),特殊,0.07,通用,Special_SNP_Balett_1
+其他,M700特化模组,95,普通(Display),特殊,0.05,通用,Special_SNP_M700_1

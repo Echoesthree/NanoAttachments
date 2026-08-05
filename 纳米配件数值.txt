@@ -1,0 +1,44 @@
+1. 纳米握把数值：
+    RecoilScaleV PercentageAdd -0.3
+    RecoilScaleH PercentageAdd -0.3
+    ADSTime PercentageAdd -0.5
+    ShootSpeed PercentageAdd 0.2
+    Damage PercentageAdd 0.1
+    ScatterFactor PercentageAdd -0.35
+    MoveSpeedMultiplier PercentageAdd 0.1
+2. 纳米弹夹数值
+    ReloadTime PercentageAdd -0.5
+    ScatterRecoverADS PercentageAdd 0.3
+    Capacity PercentageAdd 1.5
+3. 纳米枪口数值
+    RecoilScaleV PercentageAdd -0.3
+    RecoilScaleH PercentageAdd -0.3
+    ScatterFactorADS PercentageAdd -0.4
+    Damage PercentageAdd 0.1
+    BulletDistance PercentageAdd 0.5
+    SoundRange PercentageAdd -0.8
+    BulletSpeed PercentageAdd +0.2
+4. 我要临时调整一下，我要做五种纳米瞄准镜（因为不同瞄具会改变瞄准方式）
+    分别是纳米八倍镜，纳米快速瞄具，纳米数字瞄具，纳米红点瞄具，纳米全息瞄具
+    合成方式是对应的普通瞄具+智能机器人+5个高级武器零件
+    纳米瞄具的瞄准方式照抄普通的
+
+    纳米八倍镜数值:
+        ADSAimDistanceFactor Add 3
+        BulletDistance PercentageAdd 0.2
+    其他四个纳米瞄具数值
+        ADSAimDistanceFactor Add 1
+        CritDamageFactor Add 0.2
+5. 纳米枪托配件数值
+    RecoilScaleV PercentageAdd -0.3
+    RecoilScaleH PercentageAdd -0.3
+    ScatterFactorADS PercentageAdd -0.4
+    ScatterFactor PercentageAdd -0.35
+6. 纳米激光配件数值（激光颜色和模型都采用激光-快反）
+    ADSTime PercentageAdd -0.3
+    MaxScatterADS PercentageAdd -0.2
+    MaxScatter PercentageAdd -0.2
+    CritDamageFactor Add 0.2
+    MoveSpeedMultiplier PercentageAdd 0.1
+    ScatterFactor PercentageAdd -0.25
+

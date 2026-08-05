@@ -1,0 +1,1900 @@
+﻿=== ITEM PROPERTIES ===
+ActiveAgent
+AgentUtilities
+CanBeSold
+CanDrop
+Constants
+Description
+DescriptionRaw
+destroyCancellationToken
+DisplayName
+DisplayNameRaw
+DisplayQuality
+Durability
+DurabilityLoss
+Effects
+enabled
+FromInfoKey
+gameObject
+HasHandHeldAgent
+hideFlags
+Icon
+InInventory
+Inspected
+Inspecting
+Inventory
+isActiveAndEnabled
+IsBeingDestroyed
+IsCharacter
+ItemGraphic
+MaxDurability
+MaxDurabilityWithLoss
+MaxStackCount
+Modifiers
+name
+NeedInspection
+Order
+ParentItem
+ParentObject
+PluggedIntoSlot
+Quality
+Repairable
+SelfWeight
+Slots
+soundKey
+SoundKey
+Stackable
+StackCount
+Stats
+Sticky
+tag
+Tags
+TotalWeight
+transform
+TypeID
+UnitSelfWeight
+UsageUtilities
+UseDurability
+useGUILayout
+useSpriteForPickup
+UseTime
+Value
+Variables
+
+=== ACCESSORY MODIFIERS ===
+Key,DisplayName,Quality,Slot,ModCount,Mod1Key,Mod1Val,Mod2Key,Mod2Val,Mod3Key,Mod3Val,Mod4Key,Mod4Val,Mod5Key,Mod5Val
+"1_AccessoryTemplate","配件模板","Quality=9",Other,0,"","","","","","","","","",""
+"Grip_AS_Lv_1","突击握把 Lv1","Quality=999",Grip,1,"Key=ScatterRecoverADS","Value=0.2","","","","","","","",""
+"Grip_AS_Lv_2","突击握把 Lv2","Quality=999",Grip,1,"Key=ScatterRecoverADS","Value=0.3","","","","","","","",""
+"Grip_AS_Lv_3","突击握把 Lv3","Quality=999",Grip,1,"Key=ScatterRecoverADS","Value=0.4","","","","","","","",""
+"Grip_SP_Lv_1","快拆握把 Lv1","Quality=999",Grip,2,"Key=MaxScatter","Value=-0.1","Key=ScatterRecover","Value=0.2","","","","","",""
+"Grip_SP_Lv_2","快拆握把 Lv2","Quality=999",Grip,2,"Key=MaxScatter","Value=-0.15","Key=ScatterRecover","Value=0.3","","","","","",""
+"Grip_SP_Lv_3","快拆握把 Lv3","Quality=999",Grip,2,"Key=MaxScatter","Value=-0.2","Key=ScatterRecover","Value=0.4","","","","","",""
+"Grip_Verticle_Lv_1","垂直握把 Lv1","Quality=999",Grip,1,"Key=MaxScatterADS","Value=-0.05","","","","","","","",""
+"Grip_Verticle_Lv_2","垂直握把 Lv2","Quality=999",Grip,1,"Key=MaxScatterADS","Value=-0.1","","","","","","","",""
+"Grip_Verticle_Lv_3","垂直握把 Lv3","Quality=999",Grip,1,"Key=MaxScatterADS","Value=-0.15","","","","","","","",""
+"Muzzle_L_Type_1","大口径制退器 Lv.1","Quality=999",Muzzle,3,"Key=MaxScatter","Value=-0.05","Key=MaxScatterADS","Value=-0.05","Key=BulletSpeed","Value=0.15","","","",""
+"Muzzle_L_Type_2","大口径制退器 Lv.2","Quality=999",Muzzle,3,"Key=MaxScatter","Value=-0.1","Key=MaxScatterADS","Value=-0.1","Key=BulletSpeed","Value=0.2","","","",""
+"Muzzle_L_Type_3","大口径制退器 Lv.3","Quality=999",Muzzle,3,"Key=MaxScatter","Value=-0.15","Key=MaxScatterADS","Value=-0.15","Key=BulletSpeed","Value=0.3","","","",""
+"Muzzle_Shot_Type_1","霰弹枪集束器 Lv.1","Quality=999",Muzzle,3,"Key=MaxScatter","Value=-0.05","Key=BulletDistance","Value=0.03","Key=BulletSpeed","Value=0.15","","","",""
+"Muzzle_Shot_Type_2","霰弹枪集束器 Lv.2","Quality=999",Muzzle,3,"Key=MaxScatter","Value=-0.1","Key=BulletDistance","Value=0.06","Key=BulletSpeed","Value=0.2","","","",""
+"Muzzle_Shot_Type_3","霰弹枪集束器 Lv.3","Quality=999",Muzzle,3,"Key=MaxScatter","Value=-0.15","Key=BulletDistance","Value=0.1","Key=BulletSpeed","Value=0.3","","","",""
+"Muzzle_Sniper_Type_1","狙击枪消音器 Lv.1","Quality=999",Muzzle,2,"Key=SoundRange","Value=-0.25","Key=CritDamageFactor","Value=0.15","","","","","",""
+"Muzzle_Sniper_Type_2","狙击枪消音器 Lv.2","Quality=999",Muzzle,2,"Key=SoundRange","Value=-0.35","Key=CritDamageFactor","Value=0.2","","","","","",""
+"Muzzle_Sniper_Type_3","狙击枪消音器 Lv.3","Quality=999",Muzzle,2,"Key=SoundRange","Value=-0.4","Key=CritDamageFactor","Value=0.3","","","","","",""
+"Muzzle_S_Type_1","小口径制退器 Lv.1","Quality=999",Muzzle,3,"Key=MaxScatter","Value=-0.05","Key=MaxScatterADS","Value=-0.05","Key=BulletSpeed","Value=0.15","","","",""
+"Muzzle_S_Type_2","小口径制退器 Lv.2","Quality=999",Muzzle,3,"Key=MaxScatter","Value=-0.1","Key=MaxScatterADS","Value=-0.1","Key=BulletSpeed","Value=0.2","","","",""
+"Muzzle_S_Type_3","小口径制退器 Lv.3","Quality=999",Muzzle,3,"Key=MaxScatter","Value=-0.15","Key=MaxScatterADS","Value=-0.15","Key=BulletSpeed","Value=0.3","","","",""
+"Scope_4X_Lv_1","4倍镜 Lv1","Quality=999",Scope,4,"Key=ADSAimDistanceFactor","Value=1.2","Key=ADSTime","Value=0.8","Key=RecoilScaleV","Value=0.7","Key=RecoilScaleH","Value=0.3","",""
+"Scope_4X_Lv_2","4倍镜 Lv2","Quality=999",Scope,4,"Key=ADSAimDistanceFactor","Value=1.2","Key=ADSTime","Value=0.8","Key=RecoilScaleV","Value=0.7","Key=RecoilScaleH","Value=0.3","",""
+"Scope_4X_Lv_3","4倍镜 Lv3","Quality=999",Scope,4,"Key=ADSAimDistanceFactor","Value=1.2","Key=ADSTime","Value=0.8","Key=RecoilScaleV","Value=0.7","Key=RecoilScaleH","Value=0.3","",""
+"Scope_8X_Lv_1","8倍镜 Lv1","Quality=999",Scope,4,"Key=ADSAimDistanceFactor","Value=2.5","Key=ADSTime","Value=1.3","Key=RecoilScaleV","Value=1","Key=RecoilScaleH","Value=0.3","",""
+"Scope_8X_Lv_2","8倍镜 Lv2","Quality=999",Scope,4,"Key=ADSAimDistanceFactor","Value=2.5","Key=ADSTime","Value=1.3","Key=RecoilScaleV","Value=1","Key=RecoilScaleH","Value=0.3","",""
+"Scope_8X_Lv_3","8倍镜 Lv3","Quality=999",Scope,4,"Key=ADSAimDistanceFactor","Value=2.5","Key=ADSTime","Value=1.3","Key=RecoilScaleV","Value=1","Key=RecoilScaleH","Value=0.3","",""
+"Scope_Digit_Lv_1","数字瞄具 Lv1","Quality=999",Scope,2,"Key=CritRate","Value=0.02","Key=Damage","Value=0.05","","","","","",""
+"Scope_Digit_Lv_2","数字瞄具 Lv2","Quality=999",Scope,2,"Key=CritRate","Value=0.04","Key=Damage","Value=0.05","","","","","",""
+"Scope_Digit_Lv_3","数字瞄具 Lv3","Quality=999",Scope,2,"Key=CritRate","Value=0.07","Key=Damage","Value=0.1","","","","","",""
+"Scope_Holo_Lv_1","全息瞄具 Lv1","Quality=999",Scope,2,"Key=CritRate","Value=0.02","Key=Damage","Value=0.05","","","","","",""
+"Scope_Holo_Lv_2","全息瞄具 Lv2","Quality=999",Scope,2,"Key=CritRate","Value=0.04","Key=Damage","Value=0.05","","","","","",""
+"Scope_Holo_Lv_3","全息瞄具 Lv3","Quality=999",Scope,2,"Key=CritRate","Value=0.07","Key=Damage","Value=0.1","","","","","",""
+"Scope_Long_Lv_1","快速瞄具 Lv1","Quality=999",Scope,2,"Key=CritRate","Value=0.02","Key=Damage","Value=0.05","","","","","",""
+"Scope_Long_Lv_2","快速瞄具 Lv2","Quality=999",Scope,2,"Key=CritRate","Value=0.04","Key=Damage","Value=0.05","","","","","",""
+"Scope_Long_Lv_3","快速瞄具 Lv3","Quality=999",Scope,2,"Key=CritRate","Value=0.07","Key=Damage","Value=0.1","","","","","",""
+"Scope_RedDot_Lv_1","红点瞄具 Lv1","Quality=999",Scope,2,"Key=CritRate","Value=0.02","Key=Damage","Value=0.05","","","","","",""
+"Scope_RedDot_Lv_2","红点瞄具 Lv2","Quality=999",Scope,2,"Key=CritRate","Value=0.04","Key=Damage","Value=0.05","","","","","",""
+"Scope_RedDot_Lv_3","红点瞄具 Lv3","Quality=999",Scope,2,"Key=CritRate","Value=0.07","Key=Damage","Value=0.1","","","","","",""
+"Stock_Rifle_Lv_1","步枪枪托 Lv1","Quality=999",Stock,1,"Key=DefaultScatter","Value=-0.1","","","","","","","",""
+"Stock_Rifle_Lv_2","步枪枪托 Lv2","Quality=999",Stock,1,"Key=DefaultScatter","Value=-0.15","","","","","","","",""
+"Stock_Rifle_Lv_3","步枪枪托 Lv3","Quality=999",Stock,1,"Key=DefaultScatter","Value=-0.25","","","","","","","",""
+"Stock_Shot_Lv_1","霰弹枪托 Lv1","Quality=999",Stock,1,"Key=DefaultScatter","Value=-0.1","","","","","","","",""
+"Stock_Shot_Lv_2","霰弹枪托 Lv2","Quality=999",Stock,1,"Key=DefaultScatter","Value=-0.15","","","","","","","",""
+"Stock_Shot_Lv_3","霰弹枪托 Lv3","Quality=999",Stock,1,"Key=DefaultScatter","Value=-0.25","","","","","","","",""
+"Stock_SMG_Lv_1","冲锋枪枪托 Lv1","Quality=999",Stock,1,"Key=DefaultScatter","Value=-0.1","","","","","","","",""
+"Stock_SMG_Lv_2","冲锋枪枪托 Lv2","Quality=999",Stock,1,"Key=DefaultScatter","Value=-0.15","","","","","","","",""
+"Stock_SMG_Lv_3","冲锋枪枪托 Lv3","Quality=999",Stock,1,"Key=DefaultScatter","Value=-0.25","","","","","","","",""
+"Stock_Sniper_Lv_1","狙击枪枪托 Lv1","Quality=999",Stock,1,"Key=DefaultScatter","Value=-0.1","","","","","","","",""
+"Stock_Sniper_Lv_2","狙击枪枪托 Lv2","Quality=999",Stock,1,"Key=DefaultScatter","Value=-0.15","","","","","","","",""
+"Stock_Sniper_Lv_3","狙击枪枪托 Lv3","Quality=999",Stock,1,"Key=DefaultScatter","Value=-0.25","","","","","","","",""
+"Tec_Lazer_Lv_1","战术激光 Lv1","Quality=999",Tec,2,"Key=DefaultScatter","Value=-0.1","Key=CritRate","Value=0.03","","","","","",""
+"Tec_Lazer_Lv_2","战术激光 Lv2","Quality=999",Tec,2,"Key=DefaultScatter","Value=-0.15","Key=CritRate","Value=0.06","","","","","",""
+"Tec_Lazer_Lv_3","战术激光 Lv3","Quality=999",Tec,2,"Key=DefaultScatter","Value=-0.25","Key=CritRate","Value=0.2","","","","","",""
+"Tec_Light_Lv_1","战术手电 Lv1","Quality=999",Tec,2,"Key=DefaultScatter","Value=-0.1","Key=CritDamageFactor","Value=0.08","","","","","",""
+"Tec_Light_Lv_2","战术手电 Lv2","Quality=999",Tec,2,"Key=DefaultScatter","Value=-0.15","Key=CritDamageFactor","Value=0.12","","","","","",""
+"Tec_Light_Lv_3","战术手电 Lv3","Quality=999",Tec,2,"Key=DefaultScatter","Value=-0.25","Key=CritDamageFactor","Value=0.2","","","","","",""
+"Magazine_Rifle_Lv_1","大口径扩容弹匣 Lv1","Quality=999",Magazine,1,"Key=Capacity","Value=0.2","","","","","","","",""
+"Magazine_Rifle_Lv_2","大口径扩容弹匣 Lv2","Quality=999",Magazine,1,"Key=Capacity","Value=0.4","","","","","","","",""
+"Magazine_Rifle_Lv_3","大口径扩容弹匣 Lv3","Quality=999",Magazine,1,"Key=Capacity","Value=0.6","","","","","","","",""
+"Magazine_SMG_Lv_1","小口径扩容弹匣 Lv1","Quality=999",Magazine,1,"Key=Capacity","Value=0.2","","","","","","","",""
+"Magazine_SMG_Lv_2","小口径扩容弹匣 Lv2","Quality=999",Magazine,1,"Key=Capacity","Value=0.4","","","","","","","",""
+"Magazine_SMG_Lv_3","小口径扩容弹匣 Lv3","Quality=999",Magazine,1,"Key=Capacity","Value=0.6","","","","","","","",""
+"Grip_AS_Lv_4","突击握把 Lv4","Quality=999",Grip,1,"Key=ScatterRecoverADS","Value=0.5","","","","","","","",""
+"Grip_SP_Lv_4","快拆握把 Lv4","Quality=999",Grip,4,"Key=MaxScatter","Value=-0.25","Key=ScatterRecover","Value=0.5","Key=RecoilScaleV","Value=-0.5","Key=RecoilScaleH","Value=-0.25","",""
+"Grip_Verticle_Lv_4","垂直握把 Lv4","Quality=999",Grip,1,"Key=MaxScatterADS","Value=-0.2","","","","","","","",""
+"Magazine_Rifle_Lv_4","大口径扩容弹匣 Lv4","Quality=999",Magazine,1,"Key=Capacity","Value=1","","","","","","","",""
+"Magazine_SMG_Lv_4","小口径扩容弹匣 Lv4","Quality=999",Magazine,1,"Key=Capacity","Value=1","","","","","","","",""
+"Muzzle_L_Type_4","大口径制退器 Lv.4","Quality=999",Muzzle,3,"Key=MaxScatter","Value=-0.2","Key=MaxScatterADS","Value=-0.2","Key=BulletSpeed","Value=0.5","","","",""
+"Muzzle_Shot_Type_4","霰弹枪集束器 Lv.4","Quality=999",Muzzle,3,"Key=MaxScatter","Value=-0.2","Key=BulletDistance","Value=0.18","Key=BulletSpeed","Value=0.5","","","",""
+"Muzzle_Sniper_Type_4","狙击枪消音器 Lv.4","Quality=999",Muzzle,2,"Key=SoundRange","Value=-0.5","Key=CritDamageFactor","Value=0.4","","","","","",""
+"Muzzle_S_Type_4","小口径制退器 Lv.4","Quality=999",Muzzle,3,"Key=MaxScatter","Value=-0.2","Key=MaxScatterADS","Value=-0.2","Key=BulletSpeed","Value=0.5","","","",""
+"Scope_4X_Lv_4","4倍镜 Lv4","Quality=999",Scope,4,"Key=ADSAimDistanceFactor","Value=1.2","Key=ADSTime","Value=0.8","Key=RecoilScaleV","Value=0.7","Key=RecoilScaleH","Value=0.3","",""
+"Scope_8X_Lv_4","8倍镜 Lv4","Quality=999",Scope,4,"Key=ADSAimDistanceFactor","Value=2.5","Key=ADSTime","Value=1.3","Key=RecoilScaleV","Value=1","Key=RecoilScaleH","Value=0.3","",""
+"Scope_Digit_Lv_4","数字瞄具 Lv4","Quality=999",Scope,2,"Key=CritRate","Value=0.12","Key=Damage","Value=0.1","","","","","",""
+"Scope_Holo_Lv_4","全息瞄具 Lv4","Quality=999",Scope,2,"Key=CritRate","Value=0.12","Key=Damage","Value=0.1","","","","","",""
+"Scope_Long_Lv_4","快速瞄具 Lv4","Quality=999",Scope,2,"Key=CritRate","Value=0.12","Key=Damage","Value=0.1","","","","","",""
+"Scope_RedDot_Lv_4","红点瞄具 Lv4","Quality=999",Scope,2,"Key=CritRate","Value=0.12","Key=Damage","Value=0.1","","","","","",""
+"Stock_Rifle_Lv_4","步枪枪托 Lv4","Quality=999",Stock,1,"Key=DefaultScatter","Value=-0.4","","","","","","","",""
+"Stock_Shot_Lv_4","霰弹枪托 Lv4","Quality=999",Stock,1,"Key=DefaultScatter","Value=-0.4","","","","","","","",""
+"Stock_SMG_Lv_4","冲锋枪枪托 Lv4","Quality=999",Stock,1,"Key=DefaultScatter","Value=-0.4","","","","","","","",""
+"Stock_Sniper_Lv_4","狙击枪枪托 Lv4","Quality=999",Stock,1,"Key=DefaultScatter","Value=-0.4","","","","","","","",""
+"Tec_Lazer_Lv_4","战术激光 Lv4","Quality=999",Tec,2,"Key=DefaultScatter","Value=-0.4","Key=CritRate","Value=0.25","","","","","",""
+"Tec_Light_Lv_4","战术手电 Lv4","Quality=999",Tec,2,"Key=DefaultScatter","Value=-0.4","Key=CritDamageFactor","Value=0.4","","","","","",""
+"Magazine_Sniper_Lv_1","狙击枪弹匣 Lv1","Quality=999",Magazine,1,"Key=Capacity","Value=0.25","","","","","","","",""
+"Magazine_Sniper_Lv_2","狙击枪弹匣 Lv2","Quality=999",Magazine,1,"Key=Capacity","Value=0.5","","","","","","","",""
+"Magazine_Sniper_Lv_3","狙击枪弹匣 Lv3","Quality=999",Magazine,1,"Key=Capacity","Value=0.75","","","","","","","",""
+"Magazine_Sniper_Lv_4","狙击枪弹匣 Lv4","Quality=999",Magazine,1,"Key=Capacity","Value=1","","","","","","","",""
+"Muzzle_L_Slience_1","大口径消音器 Lv1","Quality=999",Muzzle,3,"Key=SoundRange","Value=-0.25","Key=MoveSpeedMultiplier","Value=-0.1","Key=BulletSpeed","Value=0.15","","","",""
+"Muzzle_L_Slience_2","大口径消音器 Lv2","Quality=999",Muzzle,3,"Key=SoundRange","Value=-0.35","Key=MoveSpeedMultiplier","Value=-0.05","Key=BulletSpeed","Value=0.2","","","",""
+"Muzzle_L_Slience_3","大口径消音器 Lv3","Quality=999",Muzzle,2,"Key=SoundRange","Value=-0.4","Key=BulletSpeed","Value=0.3","","","","","",""
+"Muzzle_L_Slience_4","大口径消音器 Lv4","Quality=999",Muzzle,2,"Key=SoundRange","Value=-0.5","Key=BulletSpeed","Value=0.5","","","","","",""
+"Muzzle_S_Slience_1","小口径消音器 Lv1","Quality=999",Muzzle,3,"Key=SoundRange","Value=-0.25","Key=MoveSpeedMultiplier","Value=-0.1","Key=BulletSpeed","Value=0.15","","","",""
+"Muzzle_S_Slience_2","小口径消音器 Lv2","Quality=999",Muzzle,3,"Key=SoundRange","Value=-0.35","Key=MoveSpeedMultiplier","Value=-0.05","Key=BulletSpeed","Value=0.2","","","",""
+"Muzzle_S_Slience_3","小口径消音器 Lv3","Quality=999",Muzzle,2,"Key=SoundRange","Value=-0.4","Key=BulletSpeed","Value=0.3","","","","","",""
+"Muzzle_S_Slience_4","小口径消音器 Lv4","Quality=999",Muzzle,2,"Key=SoundRange","Value=-0.5","Key=BulletSpeed","Value=0.5","","","","","",""
+"Grip_ALL_ADS_1","快速握把A","Quality=2",Grip,1,"Key=ADSTime","Value=-0.12","","","","","","","",""
+"Grip_ALL_ADS_2","快速握把B","Quality=3",Grip,2,"Key=ADSTime","Value=-0.2","Key=ShootSpeed","Value=0.05","","","","","",""
+"Grip_ALL_MOV_1","*Item_Grip_ALL_MOV_1*","Quality=999",Grip,1,"Key=MoveSpeedMultiplier","Value=0.09","","","","","","","",""
+"Grip_ALL_REC_1","垂直握把I","Quality=3",Grip,2,"Key=RecoilScaleV","Value=-0.23","Key=ShootSpeed","Value=0.05","","","","","",""
+"Grip_ALL_REC_2","水平握把I","Quality=3",Grip,2,"Key=RecoilScaleH","Value=-0.23","Key=Damage","Value=0.05","","","","","",""
+"Grip_ALL_REC_3","平衡握把","Quality=4",Grip,2,"Key=RecoilScaleV","Value=-0.23","Key=RecoilScaleH","Value=-0.23","","","","","",""
+"Grip_ALL_REC_4","垂直握把II","Quality=4",Grip,1,"Key=RecoilScaleV","Value=-0.43","","","","","","","",""
+"Grip_ALL_REC_5","水平握把II","Quality=4",Grip,1,"Key=RecoilScaleH","Value=-0.43","","","","","","","",""
+"Grip_ALL_SCA_1","腰射握把I","Quality=3",Grip,2,"Key=ScatterFactor","Value=-0.23","Key=MoveSpeedMultiplier","Value=0.05","","","","","",""
+"Grip_ALL_SCA_2","*Item_Grip_ALL_SCA_2*","Quality=999",Grip,2,"Key=ScatterGrow","Value=-0.23","Key=ScatterGrowADS","Value=-0.23","","","","","",""
+"Grip_ALL_SCA_3","腰射握把II","Quality=4",Grip,2,"Key=ScatterFactor","Value=-0.31","Key=MoveSpeedMultiplier","Value=0.05","","","","","",""
+"Muzzle_PST_REC_1","手枪制退器-均衡A","Quality=3",Muzzle,3,"Key=RecoilScaleV","Value=-0.13","Key=RecoilScaleH","Value=-0.13","Key=BulletDistance","Value=0.15","","","",""
+"Muzzle_PST_REC_2","手枪制退器-均衡B","Quality=3",Muzzle,2,"Key=RecoilScaleV","Value=-0.23","Key=RecoilScaleH","Value=-0.23","","","","","",""
+"Muzzle_PST_SIL_1","手枪消音器","Quality=2",Muzzle,3,"Key=SoundRange","Value=-0.75","Key=BulletDistance","Value=-0.1","Key=BulletSpeed","Value=-0.1","","","",""
+"Muzzle_PST_DIS_1","手枪延长枪口","Quality=3",Muzzle,3,"Key=BulletDistance","Value=0.3","Key=MoveSpeedMultiplier","Value=-0.05","Key=SoundRange","Value=0.3","","","",""
+"Muzzle_PST_SCA_1","手枪制退器-散布","Quality=2",Muzzle,1,"Key=ScatterFactorADS","Value=-0.13","","","","","","","",""
+"Muzzle_SMG_REC_1","冲锋枪制退器-均衡A","Quality=3",Muzzle,3,"Key=RecoilScaleV","Value=-0.13","Key=RecoilScaleH","Value=-0.13","Key=BulletDistance","Value=0.15","","","",""
+"Muzzle_SMG_REC_2","冲锋枪制退器-均衡B","Quality=3",Muzzle,2,"Key=RecoilScaleV","Value=-0.23","Key=RecoilScaleH","Value=-0.23","","","","","",""
+"Muzzle_SMG_REC_3","冲锋枪垂直制退器","Quality=4",Muzzle,1,"Key=RecoilScaleV","Value=-0.43","","","","","","","",""
+"Muzzle_SMG_REC_4","冲锋枪水平制退器","Quality=4",Muzzle,1,"Key=RecoilScaleH","Value=-0.43","","","","","","","",""
+"Muzzle_SMG_SCA_1","冲锋枪制退器-散布","Quality=2",Muzzle,1,"Key=ScatterFactorADS","Value=-0.13","","","","","","","",""
+"Muzzle_SMG_SCA_2","冲锋枪螺旋制退器","Quality=3",Muzzle,1,"Key=ScatterFactorADS","Value=-0.31","","","","","","","",""
+"Muzzle_SMG_SIL_1","冲锋枪消音器","Quality=2",Muzzle,3,"Key=SoundRange","Value=-0.75","Key=BulletDistance","Value=-0.1","Key=BulletSpeed","Value=-0.1","","","",""
+"Muzzle_AR_DIS_1","步枪延长枪口","Quality=3",Muzzle,3,"Key=BulletDistance","Value=0.3","Key=MoveSpeedMultiplier","Value=-0.05","Key=SoundRange","Value=0.3","","","",""
+"Muzzle_AR_REC_1","步枪制退器-均衡A","Quality=3",Muzzle,3,"Key=RecoilScaleV","Value=-0.13","Key=RecoilScaleH","Value=-0.13","Key=BulletDistance","Value=0.15","","","",""
+"Muzzle_AR_REC_2","步枪制退器-均衡B","Quality=3",Muzzle,2,"Key=RecoilScaleV","Value=-0.23","Key=RecoilScaleH","Value=-0.23","","","","","",""
+"Muzzle_AR_REC_3","步枪垂直制退器","Quality=4",Muzzle,1,"Key=RecoilScaleV","Value=-0.43","","","","","","","",""
+"Muzzle_AR_REC_4","步枪水平制退器","Quality=4",Muzzle,1,"Key=RecoilScaleH","Value=-0.43","","","","","","","",""
+"Muzzle_AR_SCA_1","步枪制退器-散布","Quality=2",Muzzle,1,"Key=ScatterFactorADS","Value=-0.13","","","","","","","",""
+"Muzzle_AR_SCA_2","步枪螺旋制退器","Quality=3",Muzzle,1,"Key=ScatterFactorADS","Value=-0.31","","","","","","","",""
+"Muzzle_AR_SIL_1","步枪消音器","Quality=2",Muzzle,3,"Key=SoundRange","Value=-0.75","Key=BulletDistance","Value=-0.1","Key=BulletSpeed","Value=-0.1","","","",""
+"Muzzle_AR_SIL_2","*Item_Muzzle_AR_SIL_2*","Quality=999",Muzzle,2,"Key=SoundRange","Value=-0.5","Key=BulletDistance","Value=0.15","","","","","",""
+"Muzzle_SNP_DIS_1","狙击枪延长枪口","Quality=3",Muzzle,3,"Key=BulletDistance","Value=0.3","Key=MoveSpeedMultiplier","Value=-0.05","Key=SoundRange","Value=0.3","","","",""
+"Muzzle_SNP_REC_1","狙击枪制退器-均衡A","Quality=3",Muzzle,3,"Key=RecoilScaleV","Value=-0.13","Key=RecoilScaleH","Value=-0.13","Key=BulletDistance","Value=0.15","","","",""
+"Muzzle_SNP_REC_2","*Item_Muzzle_SNP_REC_2*","Quality=999",Muzzle,2,"Key=RecoilScaleV","Value=-0.23","Key=RecoilScaleH","Value=-0.23","","","","","",""
+"Muzzle_SNP_REC_3","狙击枪水平制退器","Quality=4",Muzzle,1,"Key=RecoilScaleH","Value=-0.43","","","","","","","",""
+"Muzzle_SNP_SCA_1","狙击枪制退器-散布","Quality=2",Muzzle,1,"Key=ScatterFactorADS","Value=-0.13","","","","","","","",""
+"Muzzle_SNP_SCA_2","狙击枪制退器-机动","Quality=3",Muzzle,2,"Key=ScatterFactor","Value=-0.13","Key=BulletDistance","Value=0.15","","","","","",""
+"Muzzle_SNP_SIL_1","狙击枪消音器","Quality=2",Muzzle,3,"Key=SoundRange","Value=-0.75","Key=BulletDistance","Value=-0.1","Key=BulletSpeed","Value=-0.1","","","",""
+"Muzzle_SNP_SIL_2","*Item_Muzzle_SNP_SIL_2*","Quality=999",Muzzle,2,"Key=SoundRange","Value=-0.5","Key=BulletDistance","Value=0.15","","","","","",""
+"Muzzle_SNP_SIL_3","*Item_Muzzle_SNP_SIL_3*","Quality=999",Muzzle,3,"Key=SoundRange","Value=-0.3","Key=BulletDistance","Value=0.3","Key=BulletSpeed","Value=0.16","","","",""
+"Muzzle_SHT_REC_1","霰弹枪制退器-均衡A","Quality=3",Muzzle,3,"Key=RecoilScaleV","Value=-0.13","Key=RecoilScaleH","Value=-0.13","Key=BulletDistance","Value=0.15","","","",""
+"Muzzle_SHT_REC_2","*Item_Muzzle_SHT_REC_2*","Quality=999",Muzzle,2,"Key=RecoilScaleV","Value=-0.23","Key=RecoilScaleH","Value=-0.23","","","","","",""
+"Muzzle_SHT_REC_3","*Item_Muzzle_SHT_REC_3*","Quality=999",Muzzle,1,"Key=RecoilScaleV","Value=-0.43","","","","","","","",""
+"Muzzle_SHT_REC_4","*Item_Muzzle_SHT_REC_4*","Quality=999",Muzzle,1,"Key=RecoilScaleH","Value=-0.43","","","","","","","",""
+"Muzzle_SHT_SCA_1","*Item_Muzzle_SHT_SCA_1*","Quality=999",Muzzle,1,"Key=ScatterFactorADS","Value=-0.31","","","","","","","",""
+"Stock_PST_MOV_1","*Item_Stock_PST_MOV_1*","Quality=999",Stock,2,"Key=ADSTime","Value=-0.2","Key=MoveSpeedMultiplier","Value=0.05","","","","","",""
+"Stock_PST_REL_1","*Item_Stock_PST_REL_1*","Quality=999",Stock,1,"Key=MoveSpeedMultiplier","Value=0.12","","","","","","","",""
+"Stock_PST_SCA_1","*Item_Stock_PST_SCA_1*","Quality=999",Stock,1,"Key=ScatterFactor","Value=-0.13","","","","","","","",""
+"Stock_PST_SCA_2","*Item_Stock_PST_SCA_2*","Quality=999",Stock,1,"Key=ScatterFactorADS","Value=-0.13","","","","","","","",""
+"Stock_SMG_MOV_1","*Item_Stock_SMG_MOV_1*","Quality=999",Stock,2,"Key=ADSTime","Value=-0.2","Key=MoveSpeedMultiplier","Value=0.05","","","","","",""
+"Stock_SMG_REC_1","*Item_Stock_SMG_REC_1*","Quality=999",Stock,2,"Key=RecoilScaleV","Value=-0.13","Key=RecoilScaleH","Value=-0.13","","","","","",""
+"Stock_SMG_REL_1","*Item_Stock_SMG_REL_1*","Quality=999",Stock,1,"Key=MoveSpeedMultiplier","Value=0.12","","","","","","","",""
+"Stock_SMG_SCA_1","*Item_Stock_SMG_SCA_1*","Quality=999",Stock,2,"Key=MaxScatter","Value=-0.23","Key=ScatterGrow","Value=-0.23","","","","","",""
+"Stock_SMG_SCA_2","*Item_Stock_SMG_SCA_2*","Quality=999",Stock,1,"Key=ScatterFactor","Value=-0.13","","","","","","","",""
+"Stock_SMG_SCA_3","*Item_Stock_SMG_SCA_3*","Quality=999",Stock,1,"Key=ScatterFactorADS","Value=-0.13","","","","","","","",""
+"Stock_AR_MOV_1","快速枪托","Quality=3",Stock,2,"Key=ADSTime","Value=-0.2","Key=MoveSpeedMultiplier","Value=0.05","","","","","",""
+"Stock_AR_REC_1","平衡枪托I","Quality=2",Stock,2,"Key=RecoilScaleV","Value=-0.13","Key=RecoilScaleH","Value=-0.13","","","","","",""
+"Stock_AR_REC_2","平衡枪托II","Quality=3",Stock,2,"Key=RecoilScaleV","Value=-0.23","Key=RecoilScaleH","Value=-0.23","","","","","",""
+"Stock_AR_REL_1","轻型枪托","Quality=4",Stock,1,"Key=MoveSpeedMultiplier","Value=0.12","","","","","","","",""
+"Stock_AR_SCA_1","*Item_Stock_AR_SCA_1*","Quality=999",Stock,2,"Key=MaxScatter","Value=-0.23","Key=ScatterGrow","Value=-0.23","","","","","",""
+"Stock_AR_SCA_2","*Item_Stock_AR_SCA_2*","Quality=999",Stock,2,"Key=MaxScatterADS","Value=-0.23","Key=ScatterGrowADS","Value=-0.23","","","","","",""
+"Stock_AR_SCA_3","腰射枪托I","Quality=2",Stock,1,"Key=ScatterFactor","Value=-0.13","","","","","","","",""
+"Stock_AR_SCA_4","控制枪托","Quality=2",Stock,1,"Key=ScatterFactorADS","Value=-0.13","","","","","","","",""
+"Stock_AR_SCA_5","腰射枪托II","Quality=4",Stock,1,"Key=ScatterFactor","Value=-0.23","","","","","","","",""
+"Stock_AR_SCA_6","*Item_Stock_AR_SCA_6*","Quality=999",Stock,1,"Key=ScatterFactorADS","Value=-0.31","","","","","","","",""
+"Stock_SNP_REC_1","*Item_Stock_SNP_REC_1*","Quality=999",Stock,2,"Key=RecoilScaleV","Value=-0.13","Key=RecoilScaleH","Value=-0.13","","","","","",""
+"Stock_SNP_REC_2","狙击枪平衡枪托II","Quality=999",Stock,2,"Key=RecoilScaleV","Value=-0.23","Key=RecoilScaleH","Value=-0.23","","","","","",""
+"Stock_SNP_SCA_1","*Item_Stock_SNP_SCA_1*","Quality=999",Stock,2,"Key=MaxScatterADS","Value=-0.23","Key=ScatterGrowADS","Value=-0.23","","","","","",""
+"Stock_SNP_SCA_2","狙击枪控制枪托I","Quality=999",Stock,1,"Key=ScatterFactorADS","Value=-0.13","","","","","","","",""
+"Stock_SNP_SCA_3","*Item_Stock_SNP_SCA_3*","Quality=999",Stock,1,"Key=ScatterFactor","Value=-0.23","","","","","","","",""
+"Stock_SNP_SCA_4","狙击枪控制枪托II","Quality=999",Stock,1,"Key=ScatterFactorADS","Value=-0.31","","","","","","","",""
+"Stock_SHT_MOV_1","*Item_Stock_SHT_MOV_1*","Quality=999",Stock,2,"Key=ADSTime","Value=-0.2","Key=MoveSpeedMultiplier","Value=0.05","","","","","",""
+"Stock_SHT_REC_1","*Item_Stock_SHT_REC_1*","Quality=999",Stock,2,"Key=RecoilScaleV","Value=-0.23","Key=RecoilScaleH","Value=-0.23","","","","","",""
+"Stock_SHT_REL_1","*Item_Stock_SHT_REL_1*","Quality=999",Stock,1,"Key=MoveSpeedMultiplier","Value=0.12","","","","","","","",""
+"Stock_SHT_SCA_1","*Item_Stock_SHT_SCA_1*","Quality=999",Stock,2,"Key=MaxScatter","Value=-0.23","Key=ScatterGrow","Value=-0.23","","","","","",""
+"Stock_SHT_SCA_2","*Item_Stock_SHT_SCA_2*","Quality=999",Stock,1,"Key=ScatterFactorADS","Value=-0.13","","","","","","","",""
+"Stock_SHT_SCA_3","*Item_Stock_SHT_SCA_3*","Quality=999",Stock,1,"Key=ScatterFactor","Value=-0.23","","","","","","","",""
+"Stock_SHT_SCA_4","*Item_Stock_SHT_SCA_4*","Quality=999",Stock,1,"Key=ScatterFactorADS","Value=-0.31","","","","","","","",""
+"Magazine_PST_ADS_1","手枪快速弹匣I","Quality=2",Magazine,4,"Key=ADSTime","Value=-0.12","Key=ReloadTime","Value=-0.2","Key=MoveSpeedMultiplier","Value=0.05","Key=ScatterRecoverADS","Value=0.12","",""
+"Magazine_PST_ADS_2","手枪快速弹匣II","Quality=3",Magazine,4,"Key=ADSTime","Value=-0.2","Key=ReloadTime","Value=-0.3","Key=MoveSpeedMultiplier","Value=0.05","Key=ScatterRecoverADS","Value=0.08","",""
+"Magazine_PST_CAP_1","手枪扩容弹匣I","Quality=2",Magazine,1,"Key=Capacity","Value=0.5","","","","","","","",""
+"Magazine_PST_CAP_2","手枪扩容弹匣II","Quality=3",Magazine,2,"Key=Capacity","Value=1","Key=ADSTime","Value=0.1","","","","","",""
+"Magazine_PST_REL_1","*Item_Magazine_PST_REL_1*","Quality=999",Magazine,1,"Key=ReloadTime","Value=-0.12","","","","","","","",""
+"Magazine_SMG_ADS_1","冲锋枪快速弹匣","Quality=2",Magazine,4,"Key=ADSTime","Value=-0.12","Key=ReloadTime","Value=-0.2","Key=MoveSpeedMultiplier","Value=0.05","Key=ScatterRecoverADS","Value=0.12","",""
+"Magazine_SMG_CAP_1","冲锋枪扩容弹匣I","Quality=2",Magazine,1,"Key=Capacity","Value=0.5","","","","","","","",""
+"Magazine_SMG_CAP_2","冲锋枪扩容弹匣II","Quality=3",Magazine,2,"Key=Capacity","Value=1","Key=ADSTime","Value=0.1","","","","","",""
+"Magazine_SMG_CAP_3","冲锋枪扩容弹匣III","Quality=4",Magazine,3,"Key=Capacity","Value=1.5","Key=ADSTime","Value=0.2","Key=MoveSpeedMultiplier","Value=-0.05","","","",""
+"Magazine_SMG_REL_1","*Item_Magazine_SMG_REL_1*","Quality=999",Magazine,1,"Key=ReloadTime","Value=-0.12","","","","","","","",""
+"Magazine_SMG_REL_2","*Item_Magazine_SMG_REL_2*","Quality=999",Magazine,2,"Key=ReloadTime","Value=-0.12","Key=ADSTime","Value=-0.12","","","","","",""
+"Magazine_SMG_REL_3","*Item_Magazine_SMG_REL_3*","Quality=999",Magazine,1,"Key=ReloadTime","Value=-0.2","","","","","","","",""
+"Magazine_AR_ADS_1","步枪快速弹匣I","Quality=2",Magazine,4,"Key=ADSTime","Value=-0.12","Key=ReloadTime","Value=-0.2","Key=MoveSpeedMultiplier","Value=0.05","Key=ScatterRecoverADS","Value=0.12","",""
+"Magazine_AR_ADS_2","步枪快速弹匣II","Quality=3",Magazine,4,"Key=ADSTime","Value=-0.2","Key=ReloadTime","Value=-0.3","Key=MoveSpeedMultiplier","Value=0.05","Key=ScatterRecoverADS","Value=0.08","",""
+"Magazine_AR_ADS_3","*Item_Magazine_AR_ADS_3*","Quality=999",Magazine,1,"Key=ADSTime","Value=-0.25","","","","","","","",""
+"Magazine_AR_CAP_1","步枪扩容弹匣I","Quality=2",Magazine,1,"Key=Capacity","Value=0.5","","","","","","","",""
+"Magazine_AR_CAP_2","步枪扩容弹匣II","Quality=3",Magazine,2,"Key=Capacity","Value=1","Key=ADSTime","Value=0.1","","","","","",""
+"Magazine_AR_CAP_3","步枪扩容弹匣III","Quality=4",Magazine,3,"Key=Capacity","Value=1.5","Key=ADSTime","Value=0.2","Key=MoveSpeedMultiplier","Value=-0.05","","","",""
+"Magazine_AR_CAP_4","*Item_Magazine_AR_CAP_4*","Quality=999",Magazine,2,"Key=Capacity","Value=0.5","Key=ReloadTime","Value=-0.12","","","","","",""
+"Magazine_AR_REL_1","*Item_Magazine_AR_REL_1*","Quality=999",Magazine,1,"Key=ReloadTime","Value=-0.12","","","","","","","",""
+"Magazine_AR_REL_2","*Item_Magazine_AR_REL_2*","Quality=999",Magazine,2,"Key=ReloadTime","Value=-0.12","Key=ADSTime","Value=-0.12","","","","","",""
+"Magazine_AR_REL_3","*Item_Magazine_AR_REL_3*","Quality=999",Magazine,1,"Key=ReloadTime","Value=-0.2","","","","","","","",""
+"Magazine_SNP_ADS_1","狙击枪快速弹匣I","Quality=2",Magazine,4,"Key=ADSTime","Value=-0.12","Key=ReloadTime","Value=-0.2","Key=MoveSpeedMultiplier","Value=0.05","Key=ScatterRecoverADS","Value=0.12","",""
+"Magazine_SNP_ADS_2","狙击枪快速弹匣II","Quality=3",Magazine,4,"Key=ADSTime","Value=-0.2","Key=ReloadTime","Value=-0.3","Key=MoveSpeedMultiplier","Value=0.05","Key=ScatterRecoverADS","Value=0.08","",""
+"Magazine_SNP_ADS_3","*Item_Magazine_SNP_ADS_3*","Quality=999",Magazine,1,"Key=ADSTime","Value=-0.25","","","","","","","",""
+"Magazine_SNP_CAP_1","狙击枪扩容弹匣I","Quality=2",Magazine,1,"Key=Capacity","Value=0.5","","","","","","","",""
+"Magazine_SNP_CAP_2","狙击枪扩容弹匣II","Quality=3",Magazine,2,"Key=Capacity","Value=1","Key=ADSTime","Value=0.1","","","","","",""
+"Magazine_SNP_CAP_3","*Item_Magazine_SNP_CAP_3*","Quality=999",Magazine,2,"Key=Capacity","Value=0.5","Key=ReloadTime","Value=-0.12","","","","","",""
+"Magazine_SNP_REL_1","*Item_Magazine_SNP_REL_1*","Quality=999",Magazine,1,"Key=ReloadTime","Value=-0.12","","","","","","","",""
+"Magazine_SNP_REL_2","*Item_Magazine_SNP_REL_2*","Quality=999",Magazine,2,"Key=ReloadTime","Value=-0.12","Key=ADSTime","Value=-0.12","","","","","",""
+"Magazine_SHT_CAP_1","霰弹枪扩容弹匣I","Quality=2",Magazine,1,"Key=Capacity","Value=0.5","","","","","","","",""
+"Magazine_SHT_CAP_2","霰弹枪扩容弹匣II","Quality=3",Magazine,2,"Key=Capacity","Value=1","Key=ADSTime","Value=0.1","","","","","",""
+"Magazine_SHT_CAP_3","霰弹枪扩容弹匣III","Quality=999",Magazine,3,"Key=Capacity","Value=1.5","Key=ADSTime","Value=0.2","Key=MoveSpeedMultiplier","Value=-0.05","","","",""
+"Magazine_SHT_CAP_4","*Item_Magazine_SHT_CAP_4*","Quality=999",Magazine,2,"Key=Capacity","Value=0.5","Key=ReloadTime","Value=-0.12","","","","","",""
+"Magazine_SHT_REL_1","*Item_Magazine_SHT_REL_1*","Quality=999",Magazine,1,"Key=ReloadTime","Value=-0.12","","","","","","","",""
+"Magazine_SHT_REL_2","*Item_Magazine_SHT_REL_2*","Quality=999",Magazine,2,"Key=ReloadTime","Value=-0.12","Key=ADSTime","Value=-0.12","","","","","",""
+"Magazine_SHT_REL_3","霰弹枪轻型弹匣","Quality=4",Magazine,4,"Key=ADSTime","Value=-0.2","Key=ReloadTime","Value=-0.3","Key=MoveSpeedMultiplier","Value=0.05","Key=ScatterRecoverADS","Value=0.08","",""
+"Scope_AR_4X_1","步枪4倍镜","Quality=3",Scope,5,"Key=ADSAimDistanceFactor","Value=1.36","Key=BulletDistance","Value=0.05","Key=MaxScatter","Value=0.15","Key=ADSTime","Value=0.3","Key=RecoilScaleV","Value=0.7"
+"Scope_SNP_8X_1","狙击枪8倍镜","Quality=4",Scope,5,"Key=ADSAimDistanceFactor","Value=2.4","Key=BulletDistance","Value=0.1","Key=MaxScatter","Value=0.25","Key=ADSTime","Value=0.6","Key=RecoilScaleV","Value=1"
+"Scope_All_Digit_1","数字瞄具","Quality=2",Scope,2,"Key=ADSAimDistanceFactor","Value=0.16","Key=CritDamageFactor","Value=0.1","","","","","",""
+"Scope_All_Holo_1","全息瞄具","Quality=2",Scope,2,"Key=ADSAimDistanceFactor","Value=0.16","Key=CritDamageFactor","Value=0.1","","","","","",""
+"Scope_All_Long_1","快速瞄具","Quality=2",Scope,2,"Key=ADSAimDistanceFactor","Value=0.16","Key=CritDamageFactor","Value=0.1","","","","","",""
+"Scope_All_RedDot_1","红点瞄具","Quality=2",Scope,2,"Key=ADSAimDistanceFactor","Value=0.16","Key=CritDamageFactor","Value=0.1","","","","","",""
+"Scope_All_2X_1","2倍镜","Quality=3",Scope,4,"Key=ADSAimDistanceFactor","Value=0.72","Key=ADSTime","Value=0.1","Key=RecoilScaleV","Value=0.2","Key=RecoilScaleH","Value=0.08","",""
+"Tec_Laser_NON_1","*Item_Tec_Laser_NON_1*","Quality=999",Tec,0,"","","","","","","","","",""
+"Tec_Laser_ADS_1","激光-机动","Quality=3",Tec,2,"Key=ADSTime","Value=-0.12","Key=MoveSpeedMultiplier","Value=0.05","","","","","",""
+"Tec_Laser_ADS_2","激光-快反","Quality=3",Tec,4,"Key=ADSTime","Value=-0.2","Key=BulletDistance","Value=0.15","Key=MaxScatterADS","Value=-0.13","Key=MaxScatter","Value=0.2","",""
+"Tec_Laser_SCA_1","激光-基础","Quality=2",Tec,1,"Key=ScatterFactor","Value=-0.13","","","","","","","",""
+"Tec_Laser_SCA_2","激光-校准","Quality=4",Tec,1,"Key=ScatterFactor","Value=-0.23","","","","","","","",""
+"Tec_Flashlight_NON_1","战术手电","Quality=2",Tec,1,"Key=FlashLight","Value=1","","","","","","","",""
+"Muzzle_SHT_SCA_2","*Item_Muzzle_SHT_SCA_2*","Quality=999",Muzzle,1,"Key=ScatterFactorADS","Value=-0.13","","","","","","","",""
+"Muzzle_SHT_SCA_3","霰弹枪制退器-机动","Quality=3",Muzzle,2,"Key=ScatterFactor","Value=-0.13","Key=BulletDistance","Value=0.15","","","","","",""
+"Tec_Laser_CIT_1","激光-暴击","Quality=4",Tec,1,"Key=CritDamageFactor","Value=0.1","","","","","","","",""
+"Muzzle_PST_DAM_1","手枪增伤枪口","Quality=3",Muzzle,3,"Key=Damage","Value=0.1","Key=RecoilScaleV","Value=0.1","Key=RecoilScaleH","Value=0.1","","","",""
+"Muzzle_SMG_DAM_1","冲锋枪增伤枪口","Quality=3",Muzzle,3,"Key=Damage","Value=0.1","Key=RecoilScaleV","Value=0.1","Key=RecoilScaleH","Value=0.1","","","",""
+"Muzzle_AR_DAM_1","步枪增伤枪口","Quality=3",Muzzle,3,"Key=Damage","Value=0.1","Key=RecoilScaleV","Value=0.1","Key=RecoilScaleH","Value=0.1","","","",""
+"Muzzle_SNP_DAM_1","狙击枪增伤枪口","Quality=3",Muzzle,3,"Key=Damage","Value=0.1","Key=RecoilScaleV","Value=0.1","Key=RecoilScaleH","Value=0.1","","","",""
+"Muzzle_SHT_DAM_1","霰弹枪增伤枪口","Quality=3",Muzzle,3,"Key=Damage","Value=0.1","Key=RecoilScaleV","Value=0.1","Key=RecoilScaleH","Value=0.1","","","",""
+"Stock_SMG_SCA_4","冲锋枪腰射枪托II","Quality=999",Stock,1,"Key=ScatterFactor","Value=-0.23","","","","","","","",""
+"Muzzle_SHT_SIL_1","霰弹枪重型消音器","Quality=4",Muzzle,4,"Key=SoundRange","Value=-0.5","Key=ScatterFactor","Value=-0.13","Key=ScatterFactorADS","Value=-0.13","Key=MoveSpeedMultiplier","Value=-0.08","",""
+"Stock_SNP_MOV_1","狙击枪快速枪托","Quality=999",Stock,2,"Key=ADSTime","Value=-0.2","Key=MoveSpeedMultiplier","Value=0.05","","","","","",""
+"Magazine_BR_ADS_1","BR快速弹匣I","Quality=2",Magazine,4,"Key=ADSTime","Value=-0.12","Key=ReloadTime","Value=-0.2","Key=MoveSpeedMultiplier","Value=0.05","Key=ScatterRecoverADS","Value=0.12","",""
+"Magazine_BR_ADS_2","BR快速弹匣II","Quality=3",Magazine,4,"Key=ADSTime","Value=-0.2","Key=ReloadTime","Value=-0.3","Key=MoveSpeedMultiplier","Value=0.05","Key=ScatterRecoverADS","Value=0.08","",""
+"Magazine_BR_CAP_1","BR扩容弹匣I","Quality=2",Magazine,1,"Key=Capacity","Value=0.5","","","","","","","",""
+"Magazine_BR_CAP_2","BR扩容弹鼓II","Quality=3",Magazine,2,"Key=Capacity","Value=1","Key=ADSTime","Value=0.1","","","","","",""
+"Special_Energy_CubeGun_1","方块枪智能模组","Quality=95",Other,5,"Key=ScatterFactorADS","Value=17","Key=BulletSpeed","Value=-0.7","Key=CritDamageFactor","Value=-0.1","Key=TraceAbility","Value=2","Key=Capacity","Value=15"
+"Special_AR_AUG_1","StG 77半自动模组","Quality=94",Other,5,"Key=OverrideTriggerMode","Value=1","Key=Damage","Value=1","Key=CritDamageFactor","Value=0.15","Key=BulletSpeed","Value=11","Key=BulletDistance","Value=1.8"
+"Special_BR_SKS_1","SKS-45精确模组","Quality=95",Other,3,"Key=CritDamageFactor","Value=0.75","Key=BulletDistance","Value=3.1","Key=Penetrate","Value=1","","","",""
+"Special_PST_Glick_1","格力克三连发模组","Quality=94",Other,5,"Key=Damage","Value=-2","Key=ShootSpeed","Value=3","Key=BurstCount","Value=2","Key=Capacity","Value=2","Key=ScatterGrow","Value=-0.366"
+"Special_SMG_ArcadeGun_1","玩具枪伤害模组","Quality=95",Other,4,"Key=Damage","Value=5","Key=ShootSpeed","Value=11","Key=ReloadTime","Value=-0.4","Key=Capacity","Value=32","",""
+"Special_SMG_PP19Bizon_1","Bizon-2霰弹化模组","Quality=95",Other,5,"Key=Damage","Value=10","Key=ShootSpeed","Value=-7","Key=ShotCount","Value=4","Key=ShotAngle","Value=23","Key=BulletDistance","Value=-4"
+"Special_SNP_Mosin_1","Mosin-Nagant两脚架模组","Quality=94",Other,5,"Key=ShootSpeed","Value=0.5","Key=CritDamageFactor","Value=0.5","Key=BulletDistance","Value=1.2","Key=MaxScatterADS","Value=-19","Key=AdsWalkSpeedMultiplier","Value=-0.4"
+"Special_BR_M14_1","M14全自动模组","Quality=95",Other,4,"Key=OverrideTriggerMode","Value=3","Key=Capacity","Value=4","Key=Damage","Value=-4","Key=ScatterFactorADS","Value=-2.5","",""
+"Special_SHT_Candy_1","糖果枪多发模组","Quality=93",Other,4,"Key=Damage","Value=15","Key=ShotCount","Value=4","Key=ShotAngle","Value=25","Key=ArmorPiercing","Value=2.5","",""
+"Special_ARR_AHBow_1","反曲弓齐发模组","Quality=95",Other,4,"Key=Damage","Value=30","Key=ShotCount","Value=2","Key=ShotAngle","Value=15","Key=ExplosionDamageMultiplier","Value=-0.35","",""
+"Special_AR_RPD_1","RPD射速模组","Quality=95",Other,4,"Key=ShootSpeed","Value=-6","Key=Capacity","Value=45","Key=ShootSpeedGainEachShoot","Value=1.8","Key=ShootSpeedGainByShootMax","Value=24","",""
+"Special_NM_NMGun_1","生物纳米机器配件","Quality=95",Other,5,"Key=BulletSpeed","Value=-0.2","Key=CritDamageFactor","Value=-1.1","Key=ControlMindType","Value=1","Key=ControlMindTime","Value=30","Key=BuffChance","Value=-1"
+"Special_NM_NMGun_2","纳米枪机械控制模块","Quality=95",Other,5,"Key=BulletSpeed","Value=-0.2","Key=CritDamageFactor","Value=-1.1","Key=ControlMindType","Value=2","Key=ControlMindTime","Value=30","Key=BuffChance","Value=-1"
+"Special_Melee_LightSaber_1","军刀刀反模组","Quality=95",Other,3,"Key=StaminaCost","Value=3","Key=BlockBullet","Value=1","Key=AttackSpeed","Value=0.25","","","",""
+"Special_Poop_ShitGun_1","粑粑枪射程模组","Quality=93",Other,5,"Key=BulletDistance","Value=12","Key=BulletSpeed","Value=40","Key=ADSAimDistanceFactor","Value=0.35","Key=ShotAngle","Value=-15","Key=OverrideTriggerMode","Value=3"
+"Special_RKT_SnowGun_1","雪球枪强化模组","Quality=94",Other,5,"Key=Damage","Value=10","Key=ShotCount","Value=2","Key=ShotAngle","Value=15","Key=BulletSpeed","Value=-8","Key=ExplosionDamageMultiplier","Value=2"
+"Special_SHT_SnowBoss_1","BSG集束模组","Quality=95",Other,5,"Key=ShotAngle","Value=-8","Key=ScatterFactor","Value=12","Key=ScatterFactorADS","Value=10","Key=DefaultScatter","Value=-0.222","Key=DefaultScatterADS","Value=-0.322"
+"Special_SNP_TecSniper_1","TS-128脑机模组","Quality=95",Other,4,"Key=ScatterFactorADS","Value=17","Key=BulletSpeed","Value=-0.7","Key=CritDamageFactor","Value=-0.3","Key=TraceAbility","Value=2","",""
+"Special_SHT_Hand_1","土制猎枪死神模组","Quality=94",Other,5,"Key=ShotAngle","Value=335","Key=Damage","Value=50","Key=Capacity","Value=10","Key=ReloadTime","Value=-0.25","Key=ShotCount","Value=7"
+"Special_SMG_UZI_1","UZI精确射击模组","Quality=93",Other,5,"Key=CritDamageFactor","Value=1.2","Key=ShootSpeed","Value=-3.5","Key=DmgOverDistance","Value=0.2","Key=ScatterRecover","Value=0.1","Key=ScatterRecoverADS","Value=0.1"
+"Special_SNP_Balett_1","M107机动化模组","Quality=95",Other,5,"Key=ArmorPiercing","Value=1","Key=Damage","Value=-10","Key=ADSTime","Value=-0.35","Key=ReloadTime","Value=-1.2","Key=ShootSpeed","Value=1"
+"Special_SNP_M700_1","M700特化模组","Quality=95",Other,5,"Key=Damage","Value=-3.7","Key=ShootSpeed","Value=1.34","Key=BulletDistance","Value=-10.9","Key=DmgOverDistance","Value=0.425","Key=ScatterRecoverADS","Value=0.2"
+
+=== ALL ITEMS ===
+Key,Name,Type,Rarity,Tags,Slots,Weight,HasGunTag
+"Character","躯壳","Item","Quality=999","Character;DestroyOnLootBox","PrimaryWeapon;SecondaryWeapon;MeleeWeapon;Helmat;Armor;FaceMask;Headset;Backpack;Totem1;Totem2","0",False
+"0_MeleeWeapon_Template","切肉刀","Item","Quality=9","Weapon;MeleeWeapon;DontDropOnDeadInSlot","Gem","3",False
+"ArmorLV3","三级防弹衣","Item","Quality=3","Armor;Equipment;Western;Repairable","","3.57",False
+"Gem","金色五角星","Item","Quality=4","Gem;Luxury;ShowCase","","0.19",False
+"1_Rifle-A_template","GunTemplate","Item","Quality=9","Weapon;Gun","Scope;Muzzle;Grip;Stock;Tec;Mag","3",True
+"BatteryR6","R6电池","Item","Quality=1","Electric;Bait","","0.08",False
+"Bandage","止血绷带","Item","Quality=1","Medic;Healing","","0.05",False
+"BatteryPP3","PP3电池","Item","Quality=2","Electric","","0.12",False
+"BeanCan","焗豆罐头","Item","Quality=2","Food","","0.39",False
+"Biscuit","苏打饼干","Item","Quality=1","Food","","0.05",False
+"Cola","可乐","Item","Quality=4","Food;Drink","","0.36",False
+"FirstAidKit_L","大急救箱","Item","Quality=4","Medic;Healing","","1.2",False
+"FirstAidKit_M","急救箱","Item","Quality=3","Medic;Healing","","0.75",False
+"FirstAidKit_S","小急救箱","Item","Quality=2","Medic;Healing","","0.5",False
+"TunaCan_1","水浸金枪鱼罐头","Item","Quality=2","Food","","0.36",False
+"TunaCan_2","油浸金枪鱼罐头","Item","Quality=3","Food","","0.36",False
+"Aspirin","阿司匹林","Item","Quality=1","Medic;Healing","","0.03",False
+"Bleach","漂白剂","Item","Quality=1","Daily","","0.6",False
+"Cigarette","红条香烟","Item","Quality=2","Food","","0.03",False
+"Dynamite","管状炸弹","Item","Quality=1","Explosive","","0.34",False
+"DynamiteMultiple","集束管状炸弹","Item","Quality=5","Explosive","","1.22",False
+"Flashlight","手电","Item","Quality=3","Tool","","0.31",False
+"GasMask_01","防毒面具","Item","Quality=3","FaceMask;Equipment;DecorateEquipment;Repairable","","0.15",False
+"Goggle","滑雪镜","Item","Quality=1","FaceMask;Equipment;DecorateEquipment;Repairable;ShowCase","","0.18",False
+"Nail","钉子","Item","Quality=1","Tool;Material","","0.05",False
+"Vodka","伏特加","Item","Quality=3","Food;Drink","","0.68",False
+"WD40","MD40","Item","Quality=3","Tool","","0.29",False
+"Wrench","扳手","Item","Quality=2","Tool;MeleeWeapon;DontDropOnDeadInSlot","","0.41",False
+"ArmorLV1","一级防弹衣","Item","Quality=1","Armor;Equipment;Repairable","","2",False
+"ArmorLV2","二级防弹衣","Item","Quality=2","Armor;Equipment;Western;Repairable","","2.47",False
+"ArmorLV4","四级防弹衣","Item","Quality=4","Armor;Equipment;Western;Repairable","","4.29",False
+"ArmorLV5","五级防弹衣","Item","Quality=5","Armor;Equipment;Western;Repairable;ShowCase","","5.88",False
+"BackpackLV1","装饰包","Item","Quality=1","Backpack;Equipment;Repairable","","0.45",False
+"BackpackLV2","小学背包","Item","Quality=2","Backpack;Equipment;Western;Repairable","","1.08",False
+"BackpackLV3","旅行包","Item","Quality=3","Backpack;Equipment;Repairable","","2.21",False
+"BackpackLV4","生存者背包","Item","Quality=4","Backpack;Equipment;Repairable","","2.64",False
+"BackpackLV5","行军背包MAX","Item","Quality=5","Backpack;Equipment;Western;Repairable;ShowCase","","3.87",False
+"HelmatLV1","摩托头盔","Item","Quality=1","Helmat;Equipment;Repairable","","0.45",False
+"HelmatLV2","老钢盔","Item","Quality=2","Helmat;Equipment;Repairable","","0.9",False
+"HelmatLV3","特警头盔","Item","Quality=3","Helmat;Equipment;Western;Repairable","","1.2",False
+"HelmatLV4","SightPRO头盔","Item","Quality=4","Helmat;Equipment;Western;Repairable","","1.44",False
+"HelmatLV5","SCIFI面罩","Item","Quality=5","Helmat;Equipment;Western;Repairable;ShowCase","","2.4",False
+"HelmatLV6","神之电焊头","Item","Quality=6","Helmat;Equipment;Western;Repairable;ShowCase","","3.6",False
+"Wrench02","汽车扳手","Item","Quality=4","Tool;MeleeWeapon;DontDropOnDeadInSlot","","1.47",False
+"ContinerL","大扩容箱","Item","Quality=5","Continer","","40.36",False
+"ContinerM","中扩容箱","Item","Quality=4","Continer","","25.94",False
+"ContinerS","小扩容箱","Item","Quality=3","Continer","","15.62",False
+"Clock","闹钟","Item","Quality=2","Daily","","0.29",False
+"Detergent","洁厕灵","Item","Quality=1","Daily;Bait","","0.53",False
+"Drum1","红色大桶","Item","Quality=3","Daily","Fish01;Fish02;Fish03;Fish04;Fish05;Fish06","2.46",False
+"Drum2","蓝色大桶","Item","Quality=3","Daily","Fish01;Fish02;Fish03;Fish04;Fish05","2.39",False
+"Drum3","黄色大桶","Item","Quality=3","Daily","Fish01;Fish02;Fish03;Fish04;Fish05","2.6",False
+"Drum4","金属油桶","Item","Quality=4","Daily","","4.79",False
+"GolfClub","高尔夫球棒","Item","Quality=4","Daily;MeleeWeapon;DontDropOnDeadInSlot","Gem","1.42",False
+"Ink","墨水","Item","Quality=2","Daily","","0.28",False
+"Pot","锅","Item","Quality=2","Daily;Helmat;Equipment;Repairable","","1.12",False
+"Tissue","卷纸","Item","Quality=1","Daily","","0.07",False
+"Zippo","Cippo","Item","Quality=1","Daily;Bait","","0.21",False
+"PressionSencer","压力传感器","Item","Quality=4","Electric","","0.72",False
+"uPhone","uPhone手机","Item","Quality=4","Electric","","0.25",False
+"Walkie_Talkie","对讲机","Item","Quality=3","Electric","","0.47",False
+"Walkie_Talkie02","军用对讲机","Item","Quality=4","Electric","","0.68",False
+"FlashGrenade","闪光手雷","Item","Quality=2","Explosive","","0.51",False
+"Grenade","手雷","Item","Quality=2","Explosive","","0.44",False
+"Chocalate","巧克力","Item","Quality=3","Food","","0.1",False
+"EnergyStick","能量棒","Item","Quality=3","Food","","0.1",False
+"Honey","蜂蜜","Item","Quality=3","Food","","0.68",False
+"Ketchup","番茄酱","Item","Quality=2","Food","","0.51",False
+"Book","书","Item","Quality=1","Information","","0.49",False
+"Letter","信件","Item","Quality=1","Information","","0.07",False
+"Key_BlueHouse","安全屋隔间钥匙","Item","Quality=3","Key","","0.2",False
+"AirplaneToy","飞机模型","Item","Quality=1","Luxury;ShowCase","","0.88",False
+"Ball","足球","Item","Quality=1","Luxury","","0.51",False
+"BicyleToy","自行车模型","Item","Quality=2","Luxury;Collection;ShowCase","","0.9",False
+"Cannon","大炮","Item","Quality=1","Luxury;ShowCase","","0.77",False
+"Compass","指南针","Item","Quality=3","Luxury;Collection;ShowCase","","0.21",False
+"Dice 2","骰子","Item","Quality=2","Luxury;ShowCase","","0.4",False
+"Dice","骰子","Item","Quality=2","Luxury;ShowCase","","0.05",False
+"Fish","玩具鱼","Item","Quality=1","Luxury;ShowCase","","0.2",False
+"Watch","怀表","Item","Quality=4","Luxury","","0.4",False
+"Egg","鸭蛋","Item","Quality=1","Food","","0.1",False
+"Heat","铝热剂","Item","Quality=3","Tool","","0.25",False
+"Propane","丙烷","Item","Quality=3","Tool","","2.93",False
+"Rope","绳子","Item","Quality=2","Tool","","1.03",False
+"Drugs","一堆药","Item","Quality=1","Medic","","0.21",False
+"Lv","输液药品","Item","Quality=2","Medic","","0.48",False
+"Broom","扫帚","Item","Quality=99","Tool","","1",False
+"Driver","平头螺丝刀","Item","Quality=2","Tool","","0.4",False
+"ElectricSaw","电锯","Item","Quality=9","Tool","","3",False
+"GasCanL","金属桶","Item","Quality=5","Tool","","5.95",False
+"GasCanS","塑料桶","Item","Quality=4","Tool","","3",False
+"HammerL","大锤子","Item","Quality=4","Tool;MeleeWeapon;DontDropOnDeadInSlot","","6.67",False
+"HammerS","锤子","Item","Quality=2","Tool;MeleeWeapon;DontDropOnDeadInSlot","","1.07",False
+"Lantern","煤油灯","Item","Quality=4","Tool","","1.02",False
+"Shovel","铲子","Item","Quality=3","Tool;MeleeWeapon;DontDropOnDeadInSlot","","1.53",False
+"Telescope","望远镜","Item","Quality=4","Tool","","0.52",False
+"Trap","捕兽陷阱","Item","Quality=3","Explosive;Tool","","0.8",False
+"Wrench03","撬棍","Item","Quality=3","Tool;MeleeWeapon;DontDropOnDeadInSlot","","1.48",False
+"1_AccessoryTemplate","配件模板","Item","Quality=9","Accessory","","1",False
+"CowMask","奶牛面具","Item","Quality=2","Helmat;Equipment;DecorateEquipment;Repairable;ShowCase","","0.38",False
+"Hat","牛仔帽","Item","Quality=2","Helmat;Equipment;DecorateEquipment;Repairable","","0.12",False
+"CocoMilk","可可奶","Item","Quality=1","Food;Drink","","0.19",False
+"Soda","苏打水","Item","Quality=1","Food;Drink","","0.37",False
+"Waterbottle","水壶","Item","Quality=4","Food;Drink","","0.99",False
+"Whisky","威士忌","Item","Quality=5","Food;Drink","","0.71",False
+"Pen","钢笔","Item","Quality=3","Daily","","0.1",False
+"Scissors","剪刀","Item","Quality=1","Daily","","0.11",False
+"Trophy","奖杯","Item","Quality=4","Luxury;Daily;Collection","","2.03",False
+"Mike","麦克风","Item","Quality=2","Electric","","0.41",False
+"Radio","收音机","Item","Quality=2","Electric","","1.04",False
+"TOMSUNGPhone","TOMSUNG手机","Item","Quality=3","Electric","","0.31",False
+"Yogurt","酸奶","Item","Quality=3","Food","","0.25",False
+"Newspaper","报纸","Item","Quality=2","Information","","0.25",False
+"Note","笔记","Item","Quality=2","Information","","0.16",False
+"Lipstick","口红","Item","Quality=5","Luxury;ShowCase","","0.1",False
+"Ring","金戒指","Item","Quality=4","Luxury","","0.3",False
+"RingToy","花花戒指","Item","Quality=1","Luxury;Collection","","0.14",False
+"Robot","智能机器人","Item","Quality=5","Luxury","","2.09",False
+"Rocket","玩具火箭","Item","Quality=1","Luxury","","0.58",False
+"Skull","头骨饰品","Item","Quality=9","Luxury;Special","","0.5",False
+"Tambourine","手鼓","Item","Quality=1","Luxury","","0.76",False
+"Trumpet","小号","Item","Quality=4","Luxury;Collection","","2.88",False
+"Xylophone","木琴","Item","Quality=1","Luxury;Collection","","1.98",False
+"Wheel","轮胎","Item","Quality=3","Tool","","2.86",False
+"Yarn","线","Item","Quality=2","Daily","","0.2",False
+"Pumpkin","南瓜","Item","Quality=3","Helmat;Equipment;DecorateEquipment;Repairable;Food;ShowCase","","0.33",False
+"Basket","购物框","Item","Quality=2","Daily","","1",False
+"Cup","杯子","Item","Quality=1","Daily","","0.15",False
+"Cake","蛋糕","Item","Quality=3","Food","","0.2",False
+"Carrot","胡萝卜","Item","Quality=1","Food;Crop","","0.12",False
+"Bone","骨头玩具","Item","Quality=1","Luxury;ShowCase","","0.2",False
+"Heart","心","Item","Quality=4","Luxury;ShowCase","","0.35",False
+"Injection","注射器","Item","Quality=2","Medic","","0.1",False
+"Injection_A","黄针","Item","Quality=3","Injector;Medic","","0.2",False
+"HeadLantern","头灯","Item","Quality=3","Helmat;Equipment;DecorateEquipment;Repairable","","0.15",False
+"Bullet_Template","子弹模板","Item","Quality=9","Bullet","","0.03",False
+"Bullet_AR_L_Normal","L-普通弹","Item","Quality=999","Bullet","","0.02",False
+"Bullet_AR_L_Burn","L-燃烧弹","Item","Quality=999","Bullet;Element","","0.02",False
+"Bullet_AR_L_Piercing3","L-穿甲弹","Item","Quality=999","Bullet","","0.02",False
+"Bullet_AR_S_Normal","S-普通弹","Item","Quality=999","Bullet","","0.01",False
+"Bullet_AR_S_Dumdums","S-达姆弹","Item","Quality=999","Bullet","","0.01",False
+"Bullet_AR_S_Burn","S-燃烧弹","Item","Quality=999","Bullet;Element","","0.01",False
+"Bullet_SHOT_Normal","霰弹-鹿弹","Item","Quality=999","Bullet","","0.04",False
+"Quest_Letter_Explorer","探索者的信","Item","Quality=2","Quest","","0.2",False
+"Key_Dormitory103","宿舍楼103钥匙","Item","Quality=1","Key","","0.2",False
+"Key_Dormitory106","宿舍楼106钥匙","Item","Quality=2","Key","","0.2",False
+"Bullet_AR_L_Poison","L-涂毒弹","Item","Quality=999","Bullet;Element","","0.02",False
+"Bullet_AR_L_Piercing5","L-高级穿甲弹","Item","Quality=999","Bullet","","0.02",False
+"Bullet_AR_S_Piercing2","S-穿甲弹","Item","Quality=999","Bullet","","0.01",False
+"Bullet_AR_S_Piercing4","S-高级穿甲弹","Item","Quality=999","Bullet","","0.01",False
+"Bullet_SHOT_Piranha","霰弹-食人鱼","Item","Quality=999","Bullet","","0.04",False
+"Bullet_SHOT_Burn","霰弹-龙息","Item","Quality=999","Bullet;Element","","0.04",False
+"Bullet_SHOT_Piercing4","霰弹-箭形弹","Item","Quality=999","Bullet","","0.04",False
+"Bullet_SHOT_Electric","霰弹-电击","Item","Quality=999","Bullet;Element","","0.04",False
+"Bullet_Sniper_Normal","狙击-普通弹","Item","Quality=999","Bullet","","0.05",False
+"Bullet_Sniper_Piercing3","狙击-穿甲弹","Item","Quality=999","Bullet","","0.05",False
+"Bullet_Sniper_Electric","狙击-电击弹","Item","Quality=999","Bullet;Element","","0.05",False
+"Bullet_Sniper_Space","狙击-空间弹","Item","Quality=999","Bullet;Element","","0.05",False
+"Bullet_Sniper_Piercing5","狙击-高级穿甲弹","Item","Quality=999","Bullet","","0.05",False
+"Grip_AS_Lv_1","突击握把 Lv1","Item","Quality=999","Accessory;Grip","","0.4",False
+"Grip_AS_Lv_2","突击握把 Lv2","Item","Quality=999","Accessory;Grip","","0.4",False
+"Grip_AS_Lv_3","突击握把 Lv3","Item","Quality=999","Accessory;Grip","","0.4",False
+"Grip_SP_Lv_1","快拆握把 Lv1","Item","Quality=999","Accessory;Grip","","0.4",False
+"Grip_SP_Lv_2","快拆握把 Lv2","Item","Quality=999","Accessory;Grip","","0.4",False
+"Grip_SP_Lv_3","快拆握把 Lv3","Item","Quality=999","Accessory;Grip","","0.4",False
+"Grip_Verticle_Lv_1","垂直握把 Lv1","Item","Quality=999","Accessory;Grip","","0.4",False
+"Grip_Verticle_Lv_2","垂直握把 Lv2","Item","Quality=999","Accessory;Grip","","0.4",False
+"Grip_Verticle_Lv_3","垂直握把 Lv3","Item","Quality=999","Accessory;Grip","","0.4",False
+"Muzzle_L_Type_1","大口径制退器 Lv.1","Item","Quality=999","Accessory;Muzzle;GunType_AR","","0.25",False
+"Muzzle_L_Type_2","大口径制退器 Lv.2","Item","Quality=999","Accessory;Muzzle;GunType_AR","","0.25",False
+"Muzzle_L_Type_3","大口径制退器 Lv.3","Item","Quality=999","Accessory;Muzzle;GunType_AR","","0.25",False
+"Muzzle_Shot_Type_1","霰弹枪集束器 Lv.1","Item","Quality=999","Accessory;Muzzle;GunType_SHT","","0.25",False
+"Muzzle_Shot_Type_2","霰弹枪集束器 Lv.2","Item","Quality=999","Accessory;Muzzle;GunType_SHT","","0.25",False
+"Muzzle_Shot_Type_3","霰弹枪集束器 Lv.3","Item","Quality=999","Accessory;Muzzle;GunType_SHT","","0.25",False
+"Muzzle_Sniper_Type_1","狙击枪消音器 Lv.1","Item","Quality=999","Accessory;Muzzle;GunType_SNP","","0.25",False
+"Muzzle_Sniper_Type_2","狙击枪消音器 Lv.2","Item","Quality=999","Accessory;Muzzle;GunType_SNP","","0.25",False
+"Muzzle_Sniper_Type_3","狙击枪消音器 Lv.3","Item","Quality=999","Accessory;Muzzle;GunType_SNP","","0.25",False
+"Muzzle_S_Type_1","小口径制退器 Lv.1","Item","Quality=999","Accessory;Muzzle;GunType_SMG","","0.25",False
+"Muzzle_S_Type_2","小口径制退器 Lv.2","Item","Quality=999","Accessory;Muzzle;GunType_SMG","","0.25",False
+"Muzzle_S_Type_3","小口径制退器 Lv.3","Item","Quality=999","Accessory;Muzzle;GunType_SMG","","0.25",False
+"Scope_4X_Lv_1","4倍镜 Lv1","Item","Quality=999","Accessory;Scope","","0.5",False
+"Scope_4X_Lv_2","4倍镜 Lv2","Item","Quality=999","Accessory;Scope","","0.5",False
+"Scope_4X_Lv_3","4倍镜 Lv3","Item","Quality=999","Accessory;Scope","","0.5",False
+"Scope_8X_Lv_1","8倍镜 Lv1","Item","Quality=999","Accessory;Scope","","0.8",False
+"Scope_8X_Lv_2","8倍镜 Lv2","Item","Quality=999","Accessory;Scope","","0.8",False
+"Scope_8X_Lv_3","8倍镜 Lv3","Item","Quality=999","Accessory;Scope","","0.8",False
+"Scope_Digit_Lv_1","数字瞄具 Lv1","Item","Quality=999","Accessory;Scope","","0.25",False
+"Scope_Digit_Lv_2","数字瞄具 Lv2","Item","Quality=999","Accessory;Scope","","0.25",False
+"Scope_Digit_Lv_3","数字瞄具 Lv3","Item","Quality=999","Accessory;Scope","","0.25",False
+"Scope_Holo_Lv_1","全息瞄具 Lv1","Item","Quality=999","Accessory;Scope","","0.25",False
+"Scope_Holo_Lv_2","全息瞄具 Lv2","Item","Quality=999","Accessory;Scope","","0.25",False
+"Scope_Holo_Lv_3","全息瞄具 Lv3","Item","Quality=999","Accessory;Scope","","0.25",False
+"Scope_Long_Lv_1","快速瞄具 Lv1","Item","Quality=999","Accessory;Scope","","0.25",False
+"Scope_Long_Lv_2","快速瞄具 Lv2","Item","Quality=999","Accessory;Scope","","0.25",False
+"Scope_Long_Lv_3","快速瞄具 Lv3","Item","Quality=999","Accessory;Scope","","0.25",False
+"Scope_RedDot_Lv_1","红点瞄具 Lv1","Item","Quality=999","Accessory;Scope","","0.25",False
+"Scope_RedDot_Lv_2","红点瞄具 Lv2","Item","Quality=999","Accessory;Scope","","0.25",False
+"Scope_RedDot_Lv_3","红点瞄具 Lv3","Item","Quality=999","Accessory;Scope","","0.25",False
+"Stock_Rifle_Lv_1","步枪枪托 Lv1","Item","Quality=999","Accessory;Stock;GunType_AR","","0.7",False
+"Stock_Rifle_Lv_2","步枪枪托 Lv2","Item","Quality=999","Accessory;Stock;GunType_AR","","0.7",False
+"Stock_Rifle_Lv_3","步枪枪托 Lv3","Item","Quality=999","Accessory;Stock;GunType_AR","","0.7",False
+"Stock_Shot_Lv_1","霰弹枪托 Lv1","Item","Quality=999","Accessory;Stock;GunType_SHT","","0.7",False
+"Stock_Shot_Lv_2","霰弹枪托 Lv2","Item","Quality=999","Accessory;Stock;GunType_SHT","","0.7",False
+"Stock_Shot_Lv_3","霰弹枪托 Lv3","Item","Quality=999","Accessory;Stock;GunType_SHT","","0.7",False
+"Stock_SMG_Lv_1","冲锋枪枪托 Lv1","Item","Quality=999","Accessory;Stock;GunType_SMG","","0.7",False
+"Stock_SMG_Lv_2","冲锋枪枪托 Lv2","Item","Quality=999","Accessory;Stock;GunType_SMG","","0.7",False
+"Stock_SMG_Lv_3","冲锋枪枪托 Lv3","Item","Quality=999","Accessory;Stock;GunType_SMG","","0.7",False
+"Stock_Sniper_Lv_1","狙击枪枪托 Lv1","Item","Quality=999","Accessory;Stock;GunType_SNP","","0.7",False
+"Stock_Sniper_Lv_2","狙击枪枪托 Lv2","Item","Quality=999","Accessory;Stock;GunType_SNP","","0.7",False
+"Stock_Sniper_Lv_3","狙击枪枪托 Lv3","Item","Quality=999","Accessory;Stock;GunType_SNP","","0.7",False
+"Tec_Lazer_Lv_1","战术激光 Lv1","Item","Quality=999","Accessory;TecEquip","","0.15",False
+"Tec_Lazer_Lv_2","战术激光 Lv2","Item","Quality=999","Accessory;TecEquip","","0.15",False
+"Tec_Lazer_Lv_3","战术激光 Lv3","Item","Quality=999","Accessory;TecEquip","","0.15",False
+"Tec_Light_Lv_1","战术手电 Lv1","Item","Quality=999","Accessory;TecEquip","","0.15",False
+"Tec_Light_Lv_2","战术手电 Lv2","Item","Quality=999","Accessory;TecEquip","","0.15",False
+"Tec_Light_Lv_3","战术手电 Lv3","Item","Quality=999","Accessory;TecEquip","","0.15",False
+"Magazine_Rifle_Lv_1","大口径扩容弹匣 Lv1","Item","Quality=999","Accessory;Magazine;GunType_AR","","0.5",False
+"Magazine_Rifle_Lv_2","大口径扩容弹匣 Lv2","Item","Quality=999","Accessory;Magazine;GunType_AR","","0.5",False
+"Magazine_Rifle_Lv_3","大口径扩容弹匣 Lv3","Item","Quality=999","Accessory;Magazine;GunType_AR","","0.25",False
+"Magazine_SMG_Lv_1","小口径扩容弹匣 Lv1","Item","Quality=999","Accessory;Magazine;GunType_SMG","","0.25",False
+"Magazine_SMG_Lv_2","小口径扩容弹匣 Lv2","Item","Quality=999","Accessory;Magazine;GunType_SMG","","0.25",False
+"Magazine_SMG_Lv_3","小口径扩容弹匣 Lv3","Item","Quality=999","Accessory;Magazine;GunType_SMG","","0.25",False
+"L_AK102_Lv_2","AK-103","Item","Quality=4","Weapon;Gun;GunType_AR;Repairable","Scope;Muzzle;Grip;Stock;Tec;Mag","3.4",True
+"L_AK47_Lv_2","AK-47","Item","Quality=3","Weapon;Gun;GunType_AR;Repairable","Scope;Muzzle;Grip;Mag","4.3",True
+"L_MF_Lv_2","MF","Item","Quality=3","Weapon;Gun;GunType_AR;Western;Repairable","Scope;Muzzle;Grip;Stock;Tec;Mag","2.85",True
+"L_RPK_Lv_2","RPK","Item","Quality=5","Weapon;Gun;GunType_AR;Repairable","Scope;Muzzle;Grip;Stock;Tec;Mag","5.8",True
+"Sniper_VPO","VPO-101","Item","Quality=3","Weapon;Gun;GunType_SNP;Repairable","Scope;Muzzle;Tec;Mag","4.41",True
+"Shot_Hand_Lv_2","土制猎枪","Item","Quality=1","Weapon;Gun;GunType_SHT;Repairable","Special","2.1",True
+"Shot_MP155_Lv_2","MP-155","Item","Quality=2","Weapon;Gun;GunType_SHT;Repairable","Scope;Muzzle;Stock;Tec","3.8",True
+"S_AK74_Lv_2","AK-74U","Item","Quality=2","Weapon;Gun;GunType_SMG;Repairable","Scope;Muzzle;Mag","2.71",True
+"S_GLick_Lv_2","格力克","Item","Quality=2","Weapon;Gun;GunType_PST;Western;Repairable","Muzzle;Special","0.65",True
+"S_MMG_Lv_2","MMG","Item","Quality=3","Weapon;Gun;GunType_AR;Western;Repairable","Scope;Muzzle;Stock;Mag","3.1",True
+"S_MP7_Lv_2","MP7","Item","Quality=3","Weapon;Gun;GunType_SMG;Western;Repairable","Scope;Muzzle;Grip;Tec;Mag","1.8",True
+"S_UAK45_Lv_2","UP-45","Item","Quality=2","Weapon;Gun;GunType_SMG;Repairable","Muzzle;Stock","3.49",True
+"S_UZI_Lv_2","UZI","Item","Quality=3","Weapon;Gun;GunType_SMG;Western;Repairable","Scope;Tec;Mag;Special","2.7",True
+"Grip_AS_Lv_4","突击握把 Lv4","Item","Quality=999","Accessory;Grip","","0.4",False
+"Grip_SP_Lv_4","快拆握把 Lv4","Item","Quality=999","Accessory;Grip","","0.4",False
+"Grip_Verticle_Lv_4","垂直握把 Lv4","Item","Quality=999","Accessory;Grip","","0.4",False
+"Magazine_Rifle_Lv_4","大口径扩容弹匣 Lv4","Item","Quality=999","Accessory;Magazine;GunType_AR","","0.25",False
+"Magazine_SMG_Lv_4","小口径扩容弹匣 Lv4","Item","Quality=999","Accessory;Magazine;GunType_SMG","","0.25",False
+"Muzzle_L_Type_4","大口径制退器 Lv.4","Item","Quality=999","Accessory;Muzzle;GunType_AR","","0.25",False
+"Muzzle_Shot_Type_4","霰弹枪集束器 Lv.4","Item","Quality=999","Accessory;Muzzle;GunType_SHT","","0.25",False
+"Muzzle_Sniper_Type_4","狙击枪消音器 Lv.4","Item","Quality=999","Accessory;Muzzle;GunType_SNP","","0.25",False
+"Muzzle_S_Type_4","小口径制退器 Lv.4","Item","Quality=999","Accessory;Muzzle;GunType_SMG","","0.25",False
+"Scope_4X_Lv_4","4倍镜 Lv4","Item","Quality=999","Accessory;Scope","","0.5",False
+"Scope_8X_Lv_4","8倍镜 Lv4","Item","Quality=999","Accessory;Scope","","0.8",False
+"Scope_Digit_Lv_4","数字瞄具 Lv4","Item","Quality=999","Accessory;Scope","","0.25",False
+"Scope_Holo_Lv_4","全息瞄具 Lv4","Item","Quality=999","Accessory;Scope","","0.25",False
+"Scope_Long_Lv_4","快速瞄具 Lv4","Item","Quality=999","Accessory;Scope","","0.25",False
+"Scope_RedDot_Lv_4","红点瞄具 Lv4","Item","Quality=999","Accessory;Scope","","0.25",False
+"Stock_Rifle_Lv_4","步枪枪托 Lv4","Item","Quality=999","Accessory;Stock;GunType_AR","","0.7",False
+"Stock_Shot_Lv_4","霰弹枪托 Lv4","Item","Quality=999","Accessory;Stock;GunType_SHT","","0.7",False
+"Stock_SMG_Lv_4","冲锋枪枪托 Lv4","Item","Quality=999","Accessory;Stock;GunType_SMG","","0.7",False
+"Stock_Sniper_Lv_4","狙击枪枪托 Lv4","Item","Quality=999","Accessory;Stock;GunType_SNP","","0.7",False
+"Tec_Lazer_Lv_4","战术激光 Lv4","Item","Quality=999","Accessory;TecEquip","","0.15",False
+"Tec_Light_Lv_4","战术手电 Lv4","Item","Quality=999","Accessory;TecEquip","","0.15",False
+"1_Blueprint","蓝图模板","Item","Quality=9","Formula;Formula_Blueprint","","0.4",False
+"BP_AK102","蓝图：AK-103","Item","Quality=4","Formula;Formula_Blueprint","","0.1",False
+"BP_AK47","蓝图：AK-47","Item","Quality=3","Formula;Formula_Blueprint","","0.1",False
+"BP_AK74U","蓝图：AK-74U","Item","Quality=2","Formula;Formula_Blueprint","","0.1",False
+"BP_HAND","蓝图：土制猎枪","Item","Quality=1","Formula;Formula_Blueprint","","0.1",False
+"BP_MF","蓝图：MF","Item","Quality=3","Formula;Formula_Blueprint","","0.1",False
+"BP_MMG","蓝图：MMG","Item","Quality=4","Formula;Formula_Blueprint","","0.1",False
+"BP_MP155","蓝图：MP-155","Item","Quality=2","Formula;Formula_Blueprint","","0.1",False
+"BP_MP7","蓝图：MP7","Item","Quality=4","Formula;Formula_Blueprint","","0.1",False
+"BP_RPK","蓝图：RPK","Item","Quality=5","Formula;Formula_Blueprint","","0.1",False
+"BP_VPO","蓝图：VPO-101","Item","Quality=6","Formula;Formula_Blueprint","","0.1",False
+"BP_UAK45","蓝图：UAK-45","Item","Quality=3","Formula;Formula_Blueprint","","0.1",False
+"BP_UZI","蓝图：UZI","Item","Quality=4","Formula;Formula_Blueprint","","0.1",False
+"HardDrive","移动硬盘","Item","Quality=3","Electric;Computer","","0.19",False
+"Quest_HardDrive_Dormitory","移动硬盘：宿舍楼","Item","Quality=2","Quest","","0.2",False
+"Quest_HardDrive_GasStation","移动硬盘：加油站录像","Item","Quality=2","Quest","","0.2",False
+"FloppyDisk","J-Lab软盘","Item","Quality=4","Electric;Computer","","0.1",False
+"1_EnemyGun_Template","枪","Item","Quality=9","Weapon;Gun","Scope;Muzzle;Grip;Tec;Mag;Stock","5",True
+"EGun_SHOT_Storm_NoGraphic","???","Item","Quality=9","Weapon;Gun;DestroyOnLootBox","","4",True
+"EGun_AR_Storm_NoGraphic","???","Item","Quality=9","Weapon;Gun;DestroyOnLootBox","","4",True
+"PigKnife","切肉刀","Item","Quality=1","Weapon;MeleeWeapon;DontDropOnDeadInSlot","","0.65",False
+"Axe","战斧","Item","Quality=5","Weapon;MeleeWeapon;DontDropOnDeadInSlot;Special","Gem","3",False
+"1_Armor_Template","一级防弹衣","Item","Quality=9","Armor;Equipment","","3",False
+"ColdCore","冷核碎片","Item","Quality=2","Special","","0.2",False
+"FlamingCore","赤核碎片","Item","Quality=2","Special","","0.2",False
+"EGun_Magic","???","Item","Quality=9","Weapon;Gun;DestroyOnLootBox","","4",True
+"EGun_SMG_Storm_NoGraphic","???","Item","Quality=9","Weapon;Gun;DestroyOnLootBox","","4",True
+"Key_Card_Factory","工厂门禁卡","Item","Quality=3","Key","","0.2",False
+"Key_Card_Factory_Uncrack","工厂门禁卡(加密)","Item","Quality=6","Quest","","0.2",False
+"BP_Weapon_0_Basic","武器蓝图：基础","Item","Quality=99","Formula;Formula_Blueprint","","0.3",False
+"BP_Weapon_2_Pro","武器蓝图：专业","Item","Quality=99","Formula;Formula_Blueprint","","0.3",False
+"BP_Weapon_1_Advanced","武器蓝图：进阶","Item","Quality=99","Formula;Formula_Blueprint","","0.3",False
+"BP_Weapon_3_Ultimate","武器蓝图：终极","Item","Quality=99","Formula;Formula_Blueprint","","0.3",False
+"Totem_Armor 2","图腾:甲胄 Ⅱ","Item","Quality=3","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_Armor","图腾:甲胄 Ⅰ","Item","Quality=1","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_GunDamage 2","图腾:进击 Ⅱ","Item","Quality=4","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_GunDamage","图腾:进击 Ⅰ","Item","Quality=2","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_MeleeAttack 2","图腾:战士 II","Item","Quality=3","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_MeleeAttack","图腾:战士 I","Item","Quality=2","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_Speed 2","图腾:轻盈 Ⅱ","Item","Quality=4","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_Strong 3","图腾:健壮 Ⅲ","Item","Quality=4","Totem;DontDropOnDeadInSlot","","0.3",False
+"Bullet_Rocket","火箭弹 Lv1","Item","Quality=5","Bullet","","0.8",False
+"Rocket_RPG_Lv_1","RPG-7","Item","Quality=6","Weapon;Gun;GunType_Rocket;Repairable","","6.3",True
+"GPU","显示卡","Item","Quality=5","Electric;Computer;ComputerParts_GPU;ShowCase","","1.5",False
+"PowerBank","充电宝","Item","Quality=3","Electric","","0.41",False
+"InformationFiles","情报文件","Item","Quality=5","Information","","0.19",False
+"LEDX","LEDX皮肤透照仪","Item","Quality=5","Medic;ShowCase","","0.81",False
+"Bolt","螺栓","Item","Quality=1","Tool;Material","","0.15",False
+"Bulb","灯泡","Item","Quality=2","Tool","","0.11",False
+"Bulb2","节能灯","Item","Quality=3","Tool","","0.3",False
+"Nut","螺母","Item","Quality=1","Tool;Material","","0.14",False
+"Cable","电源线","Item","Quality=2","Electric;Computer","","0.29",False
+"Cables","电线","Item","Quality=1","Electric;Computer","","0.08",False
+"CDDriver","CD驱动器","Item","Quality=2","Electric;Computer","","0.5",False
+"CircuitBoard","电路板","Item","Quality=2","Electric;Computer","","0.41",False
+"ElectricParts","电子元件","Item","Quality=1","Electric;Computer","","0.07",False
+"EnemyGun_Spider_Rifle","???","Item","Quality=9","Weapon;Gun;DestroyOnLootBox","","4",True
+"EnemyGun_Spider_Ring","???","Item","Quality=9","Weapon;Gun;DestroyOnLootBox","","4",True
+"FishingRod","破旧鱼竿","Item","Quality=1","Tool;Weapon;MeleeWeapon;Special","Bait","0.2",False
+"Bait1","*Item_Bait1*","Item","Quality=93","Bait","","0.3",False
+"Bait2","*Item_Bait2*","Item","Quality=94","Bait","","0.3",False
+"Fish1","一级鱼","Item","Quality=92","Fish","","2",False
+"Fish2","二级鱼","Item","Quality=93","Fish","","2",False
+"Bait3","*Item_Bait3*","Item","Quality=95","Bait","","0.3",False
+"Fish3","三级鱼","Item","Quality=94","Fish","","2",False
+"Bullet_AR_S_Poison","S-涂毒弹","Item","Quality=999","Bullet;Element","","0.01",False
+"Bullet_AR_S_Electric","S-电击弹","Item","Quality=999","Bullet;Element","","0.01",False
+"Bullet_AR_L_Electric","L-电击弹","Item","Quality=999","Bullet;Element","","0.02",False
+"Bullet_AR_L_Space","L-空间弹","Item","Quality=999","Bullet;Element","","0.02",False
+"Bullet_AR_S_Space","S-空间弹","Item","Quality=999","Bullet;Element","","0.01",False
+"Bullet_SHOT_Piercing2","霰弹-穿甲弹","Item","Quality=999","Bullet","","0.04",False
+"AnimalWeapon","空手","Item","Quality=9","Weapon;MeleeWeapon;DestroyOnLootBox","Gem","3",False
+"A_Bow_Lv_1","劣质弓","Item","Quality=1","Weapon;Gun;GunType_ARR;Repairable","","0.5",True
+"Bullet_Arrow_Normal","木箭矢","Item","Quality=999","Bullet","","0.1",False
+"Key_GroundZero_GHouse","灰房子钥匙","Item","Quality=2","Key","","0.2",False
+"Key_GroundZero_Storage","杂物围栏钥匙","Item","Quality=2","Key","","0.2",False
+"Wood","木料","Item","Quality=1","Tool","","0.41",False
+"MetalSlice","金属片","Item","Quality=1","Tool;Material","","0.2",False
+"Bullet_AR_L_Rusted","L-过期子弹","Item","Quality=999","Bullet","","0.02",False
+"Bullet_AR_S_Rusted","S-生锈子弹","Item","Quality=999","Bullet","","0.01",False
+"WoodStick","木棍","Item","Quality=1","Weapon;MeleeWeapon;DontDropOnDeadInSlot","","0.5",False
+"Quest_Letter_EquipmentMercent","老朋友的信","Item","Quality=2","Quest","","0.2",False
+"WeaponParts","武器零件","Item","Quality=1","Tool","","0.38",False
+"Feather","虚化的羽毛","Item","Quality=2","Special","","0.02",False
+"Totem_PhysicResist","图腾:抗物 Ⅰ","Item","Quality=2","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_FinalDash","图腾：马拉松 Ⅰ","Item","Quality=2","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_Hunger","图腾：饥饿大师","Item","Quality=3","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_Stamina","图腾：耐力","Item","Quality=3","Totem;DontDropOnDeadInSlot","","0.3",False
+"Quest_Blueprint_TeleporterMachine","传送装置图纸","Item","Quality=2","Quest","","0.2",False
+"Formula_Template","配方：MD40","Item","Quality=99","Formula;Formula_Normal","","0.2",False
+"Quest_HardDrive_GroundZero_Signal","农场镇传送密钥","Item","Quality=2","Quest","","0.2",False
+"BP_RPG","蓝图：RPG发射器","Item","Quality=6","Formula;Formula_Blueprint","","0.1",False
+"Formula_Trap","配方：捕兽夹","Item","Quality=99","Formula;Formula_Blueprint","","0.2",False
+"Formula_WD40","配方：MD40","Item","Quality=99","Formula;Formula_Blueprint","","0.2",False
+"ArmorCai","背带衣","Item","Quality=9","Armor;Equipment;Repairable;ShowCase","","0.98",False
+"Basketball","T.H篮球","Item","Quality=3","Daily","","0.52",False
+"Formula_ArmorCai","配方：背带衣","Item","Quality=99","Formula;Formula_Blueprint","","0.2",False
+"Formula_Wrench03","配方：撬棍","Item","Quality=99","Formula;Formula_Blueprint","","0.2",False
+"Formula_Cable","配方：电源线","Item","Quality=99","Formula;Formula_Blueprint","","0.2",False
+"Key_Machine","机械钥匙","Item","Quality=1","Key","","0.2",False
+"Quest_Watch","怀表","Item","Quality=4","Quest","","0.5",False
+"Quest_List_GroundZeroGoods","货物清单","Item","Quality=2","Quest","","0.2",False
+"Formula_CircuitBoard","配方：电路板","Item","Quality=99","Formula;Formula_Blueprint","","0.2",False
+"BitCoin","0.2BTC","Item","Quality=5","Luxury;ShowCase","","0.05",False
+"Quest_Letter_InShop","神秘留言","Item","Quality=9","Special","","0.1",False
+"Bullet_Energy_S","小型能量弹","Item","Quality=999","Bullet","","0.01",False
+"Energy_CubeGun","方块枪","Item","Quality=9","Weapon;Gun;GunType_PWS;Special;Repairable","Special","2",True
+"BP_CubeGun","蓝图：方块枪","Item","Quality=6","Formula;Formula_Blueprint","","0.1",False
+"BP_Bullet_Energy_S","蓝图：小型能量弹药","Item","Quality=6","Formula;Formula_Blueprint","","0.1",False
+"ComputeCore","计算核心","Item","Quality=2","Special","","1.5",False
+"Jinitaimei","黑色针剂","Item","Quality=6","Injector;Medic","","0.21",False
+"Formula_Jinitaimei","配方：黑色药剂","Item","Quality=99","Formula;Formula_Medic","","0.2",False
+"BitcoinMiner","比特币矿机","Item","Quality=2","Special","GPU_Slot_01;GPU_Slot_02;GPU_Slot_03;GPU_Slot_04;GPU_Slot_05;GPU_Slot_06;GPU_Slot_07;GPU_Slot_08;GPU_Slot_09;GPU_Slot_10;GPU_Slot_11;GPU_Slot_12","1.5",False
+"Injection_Weight","负重针","Item","Quality=3","Injector;Medic","","0.21",False
+"Bullet_Arrow_Explosion","爆炸箭","Item","Quality=999","Bullet;Element","","0.25",False
+"BP_ArrowExplosion","蓝图：爆炸箭","Item","Quality=6","Formula;Formula_Blueprint","","0.1",False
+"BP_GPU_Potato","蓝图：土豆显卡","Item","Quality=6","Formula;Formula_Blueprint","","0.1",False
+"GPU_Potato","土豆显卡","Item","Quality=9","Electric;Computer;ComputerParts_GPU","","1.2",False
+"Potato","土豆","Item","Quality=1","Food;Crop","","0.18",False
+"Bullet_SHOT_Rusted","霰弹-破烂","Item","Quality=999","Bullet","","0.04",False
+"BP_GasMask","蓝图：防毒面具","Item","Quality=99","Formula;Formula_Blueprint","","0.1",False
+"Bullet_Sniper_Rusted","狙击-劣质子弹","Item","Quality=999","Bullet","","0.05",False
+"Sniper_Balett","M107","Item","Quality=6","Weapon;Gun;GunType_MAG;Western;Repairable;LockInDemo","Scope;Muzzle;Grip;Stock;Tec;Mag;Special","14",True
+"Injection_ElecResist","电抗性针","Item","Quality=3","Injector;Medic","","0.19",False
+"Injection_PainResist","镇痛剂","Item","Quality=3","Injector;Medic","","0.21",False
+"Formula_Injection_ElecResist","配方：电抗性针","Item","Quality=99","Formula;Formula_Medic","","0.2",False
+"Formula_Injection_PainResist","配方：镇痛剂","Item","Quality=99","Formula;Formula_Medic","","0.2",False
+"Magazine_Sniper_Lv_1","狙击枪弹匣 Lv1","Item","Quality=999","Accessory;Magazine;GunType_SNP","","0.25",False
+"Magazine_Sniper_Lv_2","狙击枪弹匣 Lv2","Item","Quality=999","Accessory;Magazine;GunType_SNP","","0.25",False
+"Magazine_Sniper_Lv_3","狙击枪弹匣 Lv3","Item","Quality=999","Accessory;Magazine;GunType_SNP","","0.25",False
+"Magazine_Sniper_Lv_4","狙击枪弹匣 Lv4","Item","Quality=999","Accessory;Magazine;GunType_SNP","","0.25",False
+"Muzzle_L_Slience_1","大口径消音器 Lv1","Item","Quality=999","Accessory;Muzzle;GunType_AR","","0.25",False
+"Muzzle_L_Slience_2","大口径消音器 Lv2","Item","Quality=999","Accessory;Muzzle;GunType_AR","","0.25",False
+"Muzzle_L_Slience_3","大口径消音器 Lv3","Item","Quality=999","Accessory;Muzzle;GunType_AR","","0.25",False
+"Muzzle_L_Slience_4","大口径消音器 Lv4","Item","Quality=999","Accessory;Muzzle;GunType_AR","","0.25",False
+"Muzzle_S_Slience_1","小口径消音器 Lv1","Item","Quality=999","Accessory;Muzzle;GunType_SMG","","0.25",False
+"Muzzle_S_Slience_2","小口径消音器 Lv2","Item","Quality=999","Accessory;Muzzle;GunType_SMG","","0.25",False
+"Muzzle_S_Slience_3","小口径消音器 Lv3","Item","Quality=999","Accessory;Muzzle;GunType_SMG","","0.25",False
+"Muzzle_S_Slience_4","小口径消音器 Lv4","Item","Quality=999","Accessory;Muzzle;GunType_SMG","","0.25",False
+"Note_BlackMarket","黑市联络笔记","Item","Quality=3","Information","","0.12",False
+"UDisk","加密U盘","Item","Quality=3","Information","","0.14",False
+"Key_HiddenWarehouse_Cellar","地窖钥匙","Item","Quality=2","Key","","0.2",False
+"Quest_Letter_HiddenWarehouse_Explorer","隐居者的信","Item","Quality=2","Quest","","0.2",False
+"Water","瓶装水","Item","Quality=2","Food;Drink","","0.5",False
+"PowerOfWishlist","愿望单之力","Item","Quality=5","Luxury;Daily;Gem;Collection","","1.99",False
+"Totem_ElecResist 2","图腾:抗电 Ⅱ","Item","Quality=4","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_ElecResist","图腾:抗电 Ⅰ","Item","Quality=3","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_Efficiency 2","图腾:效率 Ⅱ","Item","Quality=2","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_GunControl 3","图腾:控枪 Ⅲ","Item","Quality=3","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_Reload","图腾：战术换弹","Item","Quality=4","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_Ninja 2","图腾:忍者 Ⅱ","Item","Quality=2","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_Ninja","图腾:忍者 Ⅰ","Item","Quality=1","Totem;DontDropOnDeadInSlot","","0.3",False
+"Sniper_VPO_Deng","VPO-劳登改","Item","Quality=9","Weapon;Gun;GunType_SNP;Repairable","Scope;Muzzle;Tec;Mag","4.65",True
+"Injection_HotBlood","热血针剂","Item","Quality=4","Injector;Medic","","0.21",False
+"Formula_Injection_HotBlood","配方：热血针剂","Item","Quality=99","Formula;Formula_Medic","","0.2",False
+"Key_GasStation_Warehouse","废弃加油站钥匙","Item","Quality=1","Key","","0.2",False
+"Key_RedWareHosue_Warehouse","厂区办公室钥匙","Item","Quality=1","Key","","0.2",False
+"Key_SmallRoom_HiddenWarehouse","小隔间钥匙","Item","Quality=1","Key","","0.2",False
+"Key_HiddenWarehouse_Cellar_Wire","地窖围栏钥匙","Item","Quality=3","Key","","0.2",False
+"RedBag","红包","Item","Quality=3","Luxury;Daily","","0.1",False
+"LuckyNote_1","小纸条","Item","Quality=9","Special","","0.01",False
+"NewYear_AncientCoins","铜钱串","Item","Quality=5","Luxury","","0.21",False
+"NewYear_ChineseKnot","中国结","Item","Quality=4","Luxury;Daily;ShowCase","","0.2",False
+"NewYear_Lantern","红灯笼","Item","Quality=2","Luxury;Daily;ShowCase","","0.5",False
+"Dumpling","饺子","Item","Quality=2","Food","","0.08",False
+"S_GLick_Low","烂格力克","Item","Quality=0","Weapon;Gun;GunType_PST;Western;Repairable","","0.65",True
+"Cash","现金","Item","Quality=1","Cash;NotForSell","","0",False
+"Grip_ALL_ADS_1","快速握把A","Item","Quality=2","Accessory;Grip","","0.1",False
+"Grip_ALL_ADS_2","快速握把B","Item","Quality=3","Accessory;Grip","","0.125",False
+"Grip_ALL_MOV_1","*Item_Grip_ALL_MOV_1*","Item","Quality=999","Accessory;Grip","","0.4",False
+"Grip_ALL_REC_1","垂直握把I","Item","Quality=3","Accessory;Grip","","0.15",False
+"Grip_ALL_REC_2","水平握把I","Item","Quality=3","Accessory;Grip","","0.15",False
+"Grip_ALL_REC_3","平衡握把","Item","Quality=4","Accessory;Grip","","0.194",False
+"Grip_ALL_REC_4","垂直握把II","Item","Quality=4","Accessory;Grip","","0.233",False
+"Grip_ALL_REC_5","水平握把II","Item","Quality=4","Accessory;Grip","","0.233",False
+"Grip_ALL_SCA_1","腰射握把I","Item","Quality=3","Accessory;Grip","","0.125",False
+"Grip_ALL_SCA_2","*Item_Grip_ALL_SCA_2*","Item","Quality=999","Accessory;Grip","","0.4",False
+"Grip_ALL_SCA_3","腰射握把II","Item","Quality=4","Accessory;Grip","","0.155",False
+"Muzzle_PST_REC_1","手枪制退器-均衡A","Item","Quality=3","Accessory;Muzzle;GunType_PST","","0.1",False
+"Muzzle_PST_REC_2","手枪制退器-均衡B","Item","Quality=3","Accessory;Muzzle;GunType_PST","","0.1",False
+"Muzzle_PST_SIL_1","手枪消音器","Item","Quality=2","Accessory;Muzzle;GunType_PST","","0.25",False
+"Muzzle_PST_DIS_1","手枪延长枪口","Item","Quality=3","Accessory;Muzzle;GunType_PST","","0.25",False
+"Muzzle_PST_SCA_1","手枪制退器-散布","Item","Quality=2","Accessory;Muzzle;GunType_PST","","0.1",False
+"Muzzle_SMG_REC_1","冲锋枪制退器-均衡A","Item","Quality=3","Accessory;Muzzle;GunType_SMG","","0.125",False
+"Muzzle_SMG_REC_2","冲锋枪制退器-均衡B","Item","Quality=3","Accessory;Muzzle;GunType_SMG","","0.125",False
+"Muzzle_SMG_REC_3","冲锋枪垂直制退器","Item","Quality=4","Accessory;Muzzle;GunType_SMG","","0.194",False
+"Muzzle_SMG_REC_4","冲锋枪水平制退器","Item","Quality=4","Accessory;Muzzle;GunType_SMG","","0.194",False
+"Muzzle_SMG_SCA_1","冲锋枪制退器-散布","Item","Quality=2","Accessory;Muzzle;GunType_SMG","","0.12",False
+"Muzzle_SMG_SCA_2","冲锋枪螺旋制退器","Item","Quality=3","Accessory;Muzzle;GunType_SMG","","0.15",False
+"Muzzle_SMG_SIL_1","冲锋枪消音器","Item","Quality=2","Accessory;Muzzle;GunType_SMG","","0.4",False
+"Muzzle_AR_DIS_1","步枪延长枪口","Item","Quality=3","Accessory;Muzzle;GunType_AR","","0.583",False
+"Muzzle_AR_REC_1","步枪制退器-均衡A","Item","Quality=3","Accessory;Muzzle;GunType_AR","","0.167",False
+"Muzzle_AR_REC_2","步枪制退器-均衡B","Item","Quality=3","Accessory;Muzzle;GunType_AR","","0.167",False
+"Muzzle_AR_REC_3","步枪垂直制退器","Item","Quality=4","Accessory;Muzzle;GunType_AR","","0.233",False
+"Muzzle_AR_REC_4","步枪水平制退器","Item","Quality=4","Accessory;Muzzle;GunType_AR","","0.233",False
+"Muzzle_AR_SCA_1","步枪制退器-散布","Item","Quality=2","Accessory;Muzzle;GunType_AR","","0.15",False
+"Muzzle_AR_SCA_2","步枪螺旋制退器","Item","Quality=3","Accessory;Muzzle;GunType_AR","","0.208",False
+"Muzzle_AR_SIL_1","步枪消音器","Item","Quality=2","Accessory;Muzzle;GunType_AR","","0.6",False
+"Muzzle_AR_SIL_2","*Item_Muzzle_AR_SIL_2*","Item","Quality=999","Accessory;Muzzle;GunType_AR","","0.25",False
+"Muzzle_SNP_DIS_1","狙击枪延长枪口","Item","Quality=3","Accessory;Muzzle;GunType_SNP","","1.25",False
+"Muzzle_SNP_REC_1","狙击枪制退器-均衡A","Item","Quality=3","Accessory;Muzzle;GunType_SNP","","0.25",False
+"Muzzle_SNP_REC_2","*Item_Muzzle_SNP_REC_2*","Item","Quality=999","Accessory;Muzzle;GunType_SNP","","0.25",False
+"Muzzle_SNP_REC_3","狙击枪水平制退器","Item","Quality=4","Accessory;Muzzle;GunType_SNP","","0.31",False
+"Muzzle_SNP_SCA_1","狙击枪制退器-散布","Item","Quality=2","Accessory;Muzzle;GunType_SNP","","0.2",False
+"Muzzle_SNP_SCA_2","狙击枪制退器-机动","Item","Quality=3","Accessory;Muzzle;GunType_SNP","","0.208",False
+"Muzzle_SNP_SIL_1","狙击枪消音器","Item","Quality=2","Accessory;Muzzle;GunType_SNP","","1.2",False
+"Muzzle_SNP_SIL_2","*Item_Muzzle_SNP_SIL_2*","Item","Quality=999","Accessory;Muzzle;GunType_SNP","","0.25",False
+"Muzzle_SNP_SIL_3","*Item_Muzzle_SNP_SIL_3*","Item","Quality=999","Accessory;Muzzle;GunType_SNP","","0.25",False
+"Muzzle_SHT_REC_1","霰弹枪制退器-均衡A","Item","Quality=3","Accessory;Muzzle;GunType_SHT","","0.25",False
+"Muzzle_SHT_REC_2","*Item_Muzzle_SHT_REC_2*","Item","Quality=999","Accessory;Muzzle;GunType_SHT","","0.25",False
+"Muzzle_SHT_REC_3","*Item_Muzzle_SHT_REC_3*","Item","Quality=999","Accessory;Muzzle;GunType_SHT","","0.25",False
+"Muzzle_SHT_REC_4","*Item_Muzzle_SHT_REC_4*","Item","Quality=999","Accessory;Muzzle;GunType_SHT","","0.25",False
+"Muzzle_SHT_SCA_1","*Item_Muzzle_SHT_SCA_1*","Item","Quality=999","Accessory;Muzzle;GunType_SHT","","0.25",False
+"Stock_PST_MOV_1","*Item_Stock_PST_MOV_1*","Item","Quality=999","Accessory;Stock;GunType_PST","","0.7",False
+"Stock_PST_REL_1","*Item_Stock_PST_REL_1*","Item","Quality=999","Accessory;Stock;GunType_PST","","0.7",False
+"Stock_PST_SCA_1","*Item_Stock_PST_SCA_1*","Item","Quality=999","Accessory;Stock;GunType_PST","","0.7",False
+"Stock_PST_SCA_2","*Item_Stock_PST_SCA_2*","Item","Quality=999","Accessory;Stock;GunType_PST","","0.7",False
+"Stock_SMG_MOV_1","*Item_Stock_SMG_MOV_1*","Item","Quality=999","Accessory;Stock;GunType_SMG","","0.7",False
+"Stock_SMG_REC_1","*Item_Stock_SMG_REC_1*","Item","Quality=999","Accessory;Stock;GunType_SMG","","0.7",False
+"Stock_SMG_REL_1","*Item_Stock_SMG_REL_1*","Item","Quality=999","Accessory;Stock;GunType_SMG","","0.7",False
+"Stock_SMG_SCA_1","*Item_Stock_SMG_SCA_1*","Item","Quality=999","Accessory;Stock;GunType_SMG","","0.7",False
+"Stock_SMG_SCA_2","*Item_Stock_SMG_SCA_2*","Item","Quality=999","Accessory;Stock;GunType_SMG","","0.7",False
+"Stock_SMG_SCA_3","*Item_Stock_SMG_SCA_3*","Item","Quality=999","Accessory;Stock;GunType_SMG","","0.7",False
+"Stock_AR_MOV_1","快速枪托","Item","Quality=3","Accessory;Stock;GunType_AR","","0.333",False
+"Stock_AR_REC_1","平衡枪托I","Item","Quality=2","Accessory;Stock;GunType_AR","","0.3",False
+"Stock_AR_REC_2","平衡枪托II","Item","Quality=3","Accessory;Stock;GunType_AR","","0.333",False
+"Stock_AR_REL_1","轻型枪托","Item","Quality=4","Accessory;Stock;GunType_AR","","0.388",False
+"Stock_AR_SCA_1","*Item_Stock_AR_SCA_1*","Item","Quality=999","Accessory;Stock;GunType_AR","","0.7",False
+"Stock_AR_SCA_2","*Item_Stock_AR_SCA_2*","Item","Quality=999","Accessory;Stock;GunType_AR","","0.7",False
+"Stock_AR_SCA_3","腰射枪托I","Item","Quality=2","Accessory;Stock;GunType_AR","","0.2",False
+"Stock_AR_SCA_4","控制枪托","Item","Quality=2","Accessory;Stock;GunType_AR","","0.2",False
+"Stock_AR_SCA_5","腰射枪托II","Item","Quality=4","Accessory;Stock;GunType_AR","","0.465",False
+"Stock_AR_SCA_6","*Item_Stock_AR_SCA_6*","Item","Quality=999","Accessory;Stock;GunType_AR","","0.7",False
+"Stock_SNP_REC_1","*Item_Stock_SNP_REC_1*","Item","Quality=999","Accessory;Stock;GunType_SNP","","0.7",False
+"Stock_SNP_REC_2","狙击枪平衡枪托II","Item","Quality=999","Accessory;Stock;GunType_SNP","","0.7",False
+"Stock_SNP_SCA_1","*Item_Stock_SNP_SCA_1*","Item","Quality=999","Accessory;Stock;GunType_SNP","","0.7",False
+"Stock_SNP_SCA_2","狙击枪控制枪托I","Item","Quality=999","Accessory;Stock;GunType_SNP","","0.7",False
+"Stock_SNP_SCA_3","*Item_Stock_SNP_SCA_3*","Item","Quality=999","Accessory;Stock;GunType_SNP","","0.7",False
+"Stock_SNP_SCA_4","狙击枪控制枪托II","Item","Quality=999","Accessory;Stock;GunType_SNP","","0.7",False
+"Stock_SHT_MOV_1","*Item_Stock_SHT_MOV_1*","Item","Quality=999","Accessory;Stock;GunType_SHT","","0.7",False
+"Stock_SHT_REC_1","*Item_Stock_SHT_REC_1*","Item","Quality=999","Accessory;Stock;GunType_SHT","","0.7",False
+"Stock_SHT_REL_1","*Item_Stock_SHT_REL_1*","Item","Quality=999","Accessory;Stock;GunType_SHT","","0.7",False
+"Stock_SHT_SCA_1","*Item_Stock_SHT_SCA_1*","Item","Quality=999","Accessory;Stock;GunType_SHT","","0.7",False
+"Stock_SHT_SCA_2","*Item_Stock_SHT_SCA_2*","Item","Quality=999","Accessory;Stock;GunType_SHT","","0.7",False
+"Stock_SHT_SCA_3","*Item_Stock_SHT_SCA_3*","Item","Quality=999","Accessory;Stock;GunType_SHT","","0.7",False
+"Stock_SHT_SCA_4","*Item_Stock_SHT_SCA_4*","Item","Quality=999","Accessory;Stock;GunType_SHT","","0.7",False
+"Magazine_PST_ADS_1","手枪快速弹匣I","Item","Quality=2","Accessory;Magazine;GunType_PST","","0.1",False
+"Magazine_PST_ADS_2","手枪快速弹匣II","Item","Quality=3","Accessory;Magazine;GunType_PST","","0.125",False
+"Magazine_PST_CAP_1","手枪扩容弹匣I","Item","Quality=2","Accessory;Magazine;GunType_PST","","0.12",False
+"Magazine_PST_CAP_2","手枪扩容弹匣II","Item","Quality=3","Accessory;Magazine;GunType_PST","","0.15",False
+"Magazine_PST_REL_1","*Item_Magazine_PST_REL_1*","Item","Quality=999","Accessory;Magazine;GunType_PST","","0.5",False
+"Magazine_SMG_ADS_1","冲锋枪快速弹匣","Item","Quality=2","Accessory;Magazine;GunType_SMG","","0.1",False
+"Magazine_SMG_CAP_1","冲锋枪扩容弹匣I","Item","Quality=2","Accessory;Magazine;GunType_SMG","","0.2",False
+"Magazine_SMG_CAP_2","冲锋枪扩容弹匣II","Item","Quality=3","Accessory;Magazine;GunType_SMG","","0.25",False
+"Magazine_SMG_CAP_3","冲锋枪扩容弹匣III","Item","Quality=4","Accessory;Magazine;GunType_SMG","","0.388",False
+"Magazine_SMG_REL_1","*Item_Magazine_SMG_REL_1*","Item","Quality=999","Accessory;Magazine;GunType_SMG","","0.5",False
+"Magazine_SMG_REL_2","*Item_Magazine_SMG_REL_2*","Item","Quality=999","Accessory;Magazine;GunType_SMG","","0.5",False
+"Magazine_SMG_REL_3","*Item_Magazine_SMG_REL_3*","Item","Quality=999","Accessory;Magazine;GunType_SMG","","0.5",False
+"Magazine_AR_ADS_1","步枪快速弹匣I","Item","Quality=2","Accessory;Magazine;GunType_AR","","0.12",False
+"Magazine_AR_ADS_2","步枪快速弹匣II","Item","Quality=3","Accessory;Magazine;GunType_AR","","0.15",False
+"Magazine_AR_ADS_3","*Item_Magazine_AR_ADS_3*","Item","Quality=999","Accessory;Magazine;GunType_AR","","0.5",False
+"Magazine_AR_CAP_1","步枪扩容弹匣I","Item","Quality=2","Accessory;Magazine;GunType_AR","","0.25",False
+"Magazine_AR_CAP_2","步枪扩容弹匣II","Item","Quality=3","Accessory;Magazine;GunType_AR","","0.292",False
+"Magazine_AR_CAP_3","步枪扩容弹匣III","Item","Quality=4","Accessory;Magazine;GunType_AR","","0.31",False
+"Magazine_AR_CAP_4","*Item_Magazine_AR_CAP_4*","Item","Quality=999","Accessory;Magazine;GunType_AR","","0.5",False
+"Magazine_AR_REL_1","*Item_Magazine_AR_REL_1*","Item","Quality=999","Accessory;Magazine;GunType_AR","","0.5",False
+"Magazine_AR_REL_2","*Item_Magazine_AR_REL_2*","Item","Quality=999","Accessory;Magazine;GunType_AR","","0.5",False
+"Magazine_AR_REL_3","*Item_Magazine_AR_REL_3*","Item","Quality=999","Accessory;Magazine;GunType_AR","","0.5",False
+"Magazine_SNP_ADS_1","狙击枪快速弹匣I","Item","Quality=2","Accessory;Magazine;GunType_SNP","","0.14",False
+"Magazine_SNP_ADS_2","狙击枪快速弹匣II","Item","Quality=3","Accessory;Magazine;GunType_SNP","","0.15",False
+"Magazine_SNP_ADS_3","*Item_Magazine_SNP_ADS_3*","Item","Quality=999","Accessory;Magazine;GunType_SNP","","0.5",False
+"Magazine_SNP_CAP_1","狙击枪扩容弹匣I","Item","Quality=2","Accessory;Magazine;GunType_SNP","","0.2",False
+"Magazine_SNP_CAP_2","狙击枪扩容弹匣II","Item","Quality=3","Accessory;Magazine;GunType_SNP","","0.25",False
+"Magazine_SNP_CAP_3","*Item_Magazine_SNP_CAP_3*","Item","Quality=999","Accessory;Magazine;GunType_SNP","","0.5",False
+"Magazine_SNP_REL_1","*Item_Magazine_SNP_REL_1*","Item","Quality=999","Accessory;Magazine;GunType_SNP","","0.5",False
+"Magazine_SNP_REL_2","*Item_Magazine_SNP_REL_2*","Item","Quality=999","Accessory;Magazine;GunType_SNP","","0.5",False
+"Magazine_SHT_CAP_1","霰弹枪扩容弹匣I","Item","Quality=2","Accessory;Magazine;GunType_SHT","","0.5",False
+"Magazine_SHT_CAP_2","霰弹枪扩容弹匣II","Item","Quality=3","Accessory;Magazine;GunType_SHT","","0.5",False
+"Magazine_SHT_CAP_3","霰弹枪扩容弹匣III","Item","Quality=999","Accessory;Magazine;GunType_SHT","","0.5",False
+"Magazine_SHT_CAP_4","*Item_Magazine_SHT_CAP_4*","Item","Quality=999","Accessory;Magazine;GunType_SHT","","0.5",False
+"Magazine_SHT_REL_1","*Item_Magazine_SHT_REL_1*","Item","Quality=999","Accessory;Magazine;GunType_SHT","","0.5",False
+"Magazine_SHT_REL_2","*Item_Magazine_SHT_REL_2*","Item","Quality=999","Accessory;Magazine;GunType_SHT","","0.5",False
+"Magazine_SHT_REL_3","霰弹枪轻型弹匣","Item","Quality=4","Accessory;Magazine;GunType_SHT","","0.5",False
+"Scope_AR_4X_1","步枪4倍镜","Item","Quality=3","Accessory;Scope","","0.333",False
+"Scope_SNP_8X_1","狙击枪8倍镜","Item","Quality=4","Accessory;Scope;GunType_SNP","","0.543",False
+"Scope_All_Digit_1","数字瞄具","Item","Quality=2","Accessory;Scope","","0.2",False
+"Scope_All_Holo_1","全息瞄具","Item","Quality=2","Accessory;Scope","","0.2",False
+"Scope_All_Long_1","快速瞄具","Item","Quality=2","Accessory;Scope","","0.15",False
+"Scope_All_RedDot_1","红点瞄具","Item","Quality=2","Accessory;Scope","","0.1",False
+"Scope_All_2X_1","2倍镜","Item","Quality=3","Accessory;Scope","","0.25",False
+"Tec_Laser_NON_1","*Item_Tec_Laser_NON_1*","Item","Quality=999","Accessory;TecEquip","","0.25",False
+"Tec_Laser_ADS_1","激光-机动","Item","Quality=3","Accessory;TecEquip","","0.067",False
+"Tec_Laser_ADS_2","激光-快反","Item","Quality=3","Accessory;TecEquip","","0.067",False
+"Tec_Laser_SCA_1","激光-基础","Item","Quality=2","Accessory;TecEquip","","0.05",False
+"Tec_Laser_SCA_2","激光-校准","Item","Quality=4","Accessory;TecEquip","","0.116",False
+"Tec_Flashlight_NON_1","战术手电","Item","Quality=2","Accessory;TecEquip","","0.1",False
+"Muzzle_SHT_SCA_2","*Item_Muzzle_SHT_SCA_2*","Item","Quality=999","Accessory;Muzzle;GunType_SHT","","0.25",False
+"Muzzle_SHT_SCA_3","霰弹枪制退器-机动","Item","Quality=3","Accessory;Muzzle;GunType_SHT","","0.233",False
+"Bullet_SMG_Rusted","S-生锈弹","Item","Quality=1","Bullet","","0.01",False
+"Bullet_SMG_Normal","S-普通弹","Item","Quality=2","Bullet","","0.01",False
+"Bullet_SMG_Burn","S-燃烧弹","Item","Quality=999","Bullet;Element","","0.01",False
+"Bullet_SMG_Piercing3","S-穿甲弹","Item","Quality=3","Bullet","","0.01",False
+"Bullet_SMG_Piercing5","S-高级穿甲弹","Item","Quality=4","Bullet","","0.01",False
+"Bullet_SMG_Poison","S-毒性弹","Item","Quality=999","Bullet;Element","","0.01",False
+"Bullet_SMG_Electric","S-感电弹","Item","Quality=999","Bullet;Element","","0.01",False
+"Bullet_SMG_Space","S-空间弹","Item","Quality=999","Bullet;Element","","0.01",False
+"Bullet_SMG_Dumdums","S-肉伤弹","Item","Quality=999","Bullet;Element","","0.01",False
+"Bullet_AR_Rusted","AR-生锈弹","Item","Quality=1","Bullet","","0.02",False
+"Bullet_AR_Normal","AR-普通弹","Item","Quality=2","Bullet","","0.02",False
+"Bullet_AR_Burn","AR-燃烧弹","Item","Quality=999","Bullet;Element","","0.02",False
+"Bullet_AR_Piercing3","AR-穿甲弹","Item","Quality=3","Bullet","","0.02",False
+"Bullet_AR_Piercing5","AR-高级穿甲弹","Item","Quality=4","Bullet","","0.02",False
+"Bullet_AR_Poison","AR-毒性弹","Item","Quality=999","Bullet;Element","","0.02",False
+"Bullet_AR_Electric","AR-感电弹","Item","Quality=999","Bullet;Element","","0.02",False
+"Bullet_AR_Space","AR-空间弹","Item","Quality=999","Bullet;Element","","0.02",False
+"Bullet_AR_Dumdums","AR-肉伤弹","Item","Quality=999","Bullet","","0.02",False
+"Bullet_BR_Rusted","L-生锈弹","Item","Quality=1","Bullet","","0.03",False
+"Bullet_BR_Normal","L-普通弹","Item","Quality=2","Bullet","","0.03",False
+"Bullet_BR_Burn","L-燃烧弹","Item","Quality=999","Bullet;Element","","0.03",False
+"Bullet_BR_Piercing3","L-穿甲弹","Item","Quality=3","Bullet","","0.03",False
+"Bullet_BR_Piercing5","L-高级穿甲弹","Item","Quality=4","Bullet","","0.03",False
+"Bullet_BR_Poison","L-毒性弹","Item","Quality=999","Bullet;Element","","0.03",False
+"Bullet_BR_Electric","L-感电弹","Item","Quality=999","Bullet;Element","","0.03",False
+"Bullet_BR_Space","L-空间弹","Item","Quality=999","Bullet;Element","","0.03",False
+"Bullet_BR_Dumdums","L-肉伤弹","Item","Quality=999","Bullet","","0.03",False
+"Bullet_SNP_Rusted","生锈狙击弹","Item","Quality=1","Bullet","","0.05",False
+"Bullet_SNP_Normal","普通狙击弹","Item","Quality=2","Bullet","","0.05",False
+"Bullet_SNP_Burn","燃烧狙击弹","Item","Quality=999","Bullet;Element","","0.05",False
+"Bullet_SNP_Piercing3","中级穿甲狙击弹","Item","Quality=999","Bullet","","0.05",False
+"Bullet_SNP_Piercing5","高级穿甲狙击弹","Item","Quality=999","Bullet","","0.05",False
+"Bullet_SNP_Poison","毒性狙击弹","Item","Quality=999","Bullet;Element","","0.05",False
+"Bullet_SNP_Electric","感电狙击弹","Item","Quality=999","Bullet;Element","","0.05",False
+"Bullet_SNP_Space","空间狙击弹","Item","Quality=999","Bullet;Element","","0.05",False
+"Bullet_SNP_Dumdums","肉伤狙击弹","Item","Quality=999","Bullet","","0.05",False
+"Bullet_SHT_Rusted","生锈霰弹","Item","Quality=1","Bullet","","0.04",False
+"Bullet_SHT_Normal","普通霰弹","Item","Quality=2","Bullet","","0.04",False
+"Bullet_SHT_Burn","燃烧霰弹","Item","Quality=999","Bullet;Element","","0.04",False
+"Bullet_SHT_Piercing3","穿甲霰弹","Item","Quality=3","Bullet","","0.04",False
+"Bullet_SHT_Piercing5","高级穿甲霰弹","Item","Quality=4","Bullet","","0.04",False
+"Bullet_SHT_Poison","毒性霰弹","Item","Quality=999","Bullet;Element","","0.04",False
+"Bullet_SHT_Electric","感电霰弹","Item","Quality=999","Bullet;Element","","0.04",False
+"Bullet_SHT_Space","空间霰弹","Item","Quality=999","Bullet;Element","","0.04",False
+"Bullet_SHT_Dumdums","肉伤霰弹","Item","Quality=999","Bullet;Element","","0.04",False
+"Bullet_MAG_Rusted","MAG-生锈弹","Item","Quality=999","Bullet","","0.06",False
+"Bullet_MAG_Normal","MAG-普通弹","Item","Quality=2","Bullet","","0.06",False
+"Bullet_MAG_Burn","MAG-燃烧弹","Item","Quality=999","Bullet;Element","","0.06",False
+"Bullet_MAG_Piercing3","MAG-中级穿甲弹","Item","Quality=999","Bullet","","0.06",False
+"Bullet_MAG_Piercing5","MAG-高级穿甲弹","Item","Quality=999","Bullet","","0.06",False
+"Bullet_MAG_Poison","MAG-毒性弹","Item","Quality=999","Bullet;Element","","0.06",False
+"Bullet_MAG_Electric","MAG-感电弹","Item","Quality=999","Bullet;Element","","0.06",False
+"Bullet_MAG_Space","MAG-空间弹","Item","Quality=999","Bullet;Element","","0.06",False
+"Bullet_MAG_Dumdums","MAG-肉伤弹","Item","Quality=999","Bullet","","0.06",False
+"Bullet_ARR_Normal","木矢","Item","Quality=1","Bullet","","0.1",False
+"Bullet_ARR_Explosion","爆炸矢","Item","Quality=4","Bullet;Element","","0.25",False
+"Bullet_PWS_S","小能量弹","Item","Quality=9","Bullet","","0.01",False
+"Tec_Laser_CIT_1","激光-暴击","Item","Quality=4","Accessory;TecEquip","","0.116",False
+"AR_ADAR_Normal","ADAR 2-15","Item","Quality=2","Weapon;Gun;GunType_AR;Western;Repairable","Scope;Muzzle;Grip;Stock;Mag","2.879",True
+"AR_AUGA1_Normal","StG 77","Item","Quality=3","Weapon;Gun;GunType_AR;Western;Repairable","Muzzle;Grip;Tec;Mag;Special","3.6",True
+"AR_AUGA3_Normal","StG 77A3","Item","Quality=3","Weapon;Gun;GunType_AR;Western;Repairable","Scope;Muzzle;Grip;Tec;Mag;Special","3.7",True
+"SMG_MP5_Normal","MP5","Item","Quality=4","Weapon;Gun;GunType_SMG;Western;Repairable;LockInDemo","Scope;Muzzle;Grip;Stock;Tec;Mag","2.54",True
+"BR_SKS_Normal","SKS-45","Item","Quality=2","Weapon;Gun;GunType_BR;Repairable","Scope;Muzzle;Stock;Special","3.65",True
+"SHT_TOZ66_Normal","TOZ-66","Item","Quality=1","Weapon;Gun;GunType_SHT;Repairable","Grip;Stock","2.715",True
+"SHT_TOZ106_Normal","TOZ-106","Item","Quality=1","Weapon;Gun;GunType_SHT;Repairable","Muzzle;Grip;Stock","2.5",True
+"AR_VPO136_Normal","VPO-136","Item","Quality=1","Weapon;Gun;GunType_AR;Repairable","Scope;Muzzle;Mag","3.575",True
+"SmokeGrenade","烟雾弹","Item","Quality=3","Explosive","","0.48",False
+"WeaponPartsLv2","中级武器零件","Item","Quality=2","Tool","","0.5",False
+"WeaponPartsLv3","高级武器零件","Item","Quality=4","Tool","","0.71",False
+"BP_ADAR","蓝图：ADAR 2-15","Item","Quality=2","Formula;Formula_Blueprint","","0.1",False
+"BP_AUGA1","蓝图：StG 77","Item","Quality=3","Formula;Formula_Blueprint","","0.1",False
+"BP_AUGA3","蓝图：StG 77A3","Item","Quality=3","Formula;Formula_Blueprint","","0.1",False
+"BP_MP5","蓝图：MP5","Item","Quality=3","Formula;Formula_Blueprint","","0.1",False
+"BP_SKS","蓝图：SKS","Item","Quality=2","Formula;Formula_Blueprint","","0.1",False
+"BP_TOZ66","蓝图：TOZ-66","Item","Quality=1","Formula;Formula_Blueprint","","0.1",False
+"BP_TOZ106","蓝图：TOZ-106","Item","Quality=1","Formula;Formula_Blueprint","","0.1",False
+"BP_VPO136","蓝图：VPO-136","Item","Quality=1","Formula;Formula_Blueprint","","0.1",False
+"BP_Bullet_BR_Normal","蓝图：普通重型弹","Item","Quality=2","Formula;Formula_Blueprint","","0.1",False
+"BP_Bullet_SNP_Normal","蓝图：普通狙击弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Bullet_SHT_Normal","蓝图：普通霰弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Bullet_MAG_Normal","蓝图：MAG-普通弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"HeadsetLV1","耳机","Item","Quality=2","Headset;Equipment","","0.42",False
+"BR_VSS_Normal","VSS","Item","Quality=5","Weapon;Gun;GunType_BR;Repairable;LockInDemo","Scope;Grip;Stock;Tec;Mag","3.1",True
+"AR_ASVAL_Normal","AS Val","Item","Quality=5","Weapon;Gun;GunType_AR;Repairable;LockInDemo","Scope;Grip;Stock;Tec;Mag","2.5",True
+"AR_DTMDR556_Normal","DT MDR-556","Item","Quality=4","Weapon;Gun;GunType_AR;Western;Repairable","Scope;Muzzle;Tec;Mag","4.4",True
+"BR_DTMDR762_Normal","DT MDR-762","Item","Quality=5","Weapon;Gun;GunType_BR;Western;Repairable;LockInDemo","Scope;Muzzle;Grip;Tec;Mag","4.6",True
+"Bullet_SMG_Piercing2","S-低级穿甲弹","Item","Quality=999","Bullet","","0.01",False
+"Bullet_SMG_Piercing4","S-中级穿甲弹","Item","Quality=999","Bullet","","0.01",False
+"Bullet_SMG_Piercing6","S-高级穿甲弹","Item","Quality=999","Bullet","","0.01",False
+"Bullet_SMG_Break","S-特种弹","Item","Quality=5","Bullet;Element","","0.01",False
+"Bullet_AR_Piercing2","AR-低级穿甲弹","Item","Quality=999","Bullet","","0.02",False
+"Bullet_AR_Piercing4","AR-中级穿甲弹","Item","Quality=999","Bullet","","0.02",False
+"Bullet_AR_Piercing6","AR-特种穿甲弹","Item","Quality=5","Bullet","","0.02",False
+"Bullet_AR_Break","AR-碎甲弹","Item","Quality=999","Bullet;Element","","0.02",False
+"Bullet_BR_Piercing2","L-低级穿甲弹","Item","Quality=999","Bullet","","0.03",False
+"Bullet_BR_Piercing4","L-中级穿甲弹","Item","Quality=999","Bullet","","0.03",False
+"Bullet_BR_Piercing6","L-特种穿甲弹","Item","Quality=5","Bullet","","0.03",False
+"Bullet_BR_Break","L-碎甲弹","Item","Quality=999","Bullet;Element","","0.03",False
+"Bullet_SNP_Piercing2","穿甲狙击弹","Item","Quality=3","Bullet","","0.05",False
+"Bullet_SNP_Piercing4","高级穿甲狙击弹","Item","Quality=4","Bullet","","0.05",False
+"Bullet_SNP_Piercing6","特种穿甲狙击弹","Item","Quality=5","Bullet","","0.05",False
+"Bullet_SNP_Break","碎甲狙击弹","Item","Quality=999","Bullet;Element","","0.05",False
+"Bullet_SHT_Piercing2","低级穿甲霰弹","Item","Quality=999","Bullet","","0.04",False
+"Bullet_SHT_Piercing4","中级穿甲霰弹","Item","Quality=999","Bullet","","0.04",False
+"Bullet_SHT_Piercing6","高级穿甲霰弹","Item","Quality=999","Bullet","","0.04",False
+"Bullet_SHT_Break","特种霰弹","Item","Quality=5","Bullet;Element","","0.04",False
+"Bullet_MAG_Piercing2","MAG-穿甲弹","Item","Quality=3","Bullet","","0.06",False
+"Bullet_MAG_Piercing4","MAG-高级穿甲弹","Item","Quality=4","Bullet","","0.06",False
+"Bullet_MAG_Piercing6","MAG-特种穿甲弹","Item","Quality=5","Bullet","","0.06",False
+"Bullet_MAG_Break","MAG-碎甲弹","Item","Quality=999","Bullet;Element","","0.06",False
+"Muzzle_PST_DAM_1","手枪增伤枪口","Item","Quality=3","Accessory;Muzzle;GunType_PST","","0.125",False
+"Muzzle_SMG_DAM_1","冲锋枪增伤枪口","Item","Quality=3","Accessory;Muzzle;GunType_SMG","","0.167",False
+"Muzzle_AR_DAM_1","步枪增伤枪口","Item","Quality=3","Accessory;Muzzle;GunType_AR","","0.208",False
+"Muzzle_SNP_DAM_1","狙击枪增伤枪口","Item","Quality=3","Accessory;Muzzle;GunType_SNP","","0.25",False
+"Muzzle_SHT_DAM_1","霰弹枪增伤枪口","Item","Quality=3","Accessory;Muzzle;GunType_SHT","","0.267",False
+"Stock_SMG_SCA_4","冲锋枪腰射枪托II","Item","Quality=999","Accessory;Stock;GunType_SMG","","0.7",False
+"NightVisionGoggles","GPNVG-18夜视仪","Item","Quality=5","FaceMask;Equipment;ShowCase","","0.88",False
+"ThermalVisionGoggles","T-7热成像目镜","Item","Quality=6","FaceMask;Equipment;ShowCase","","0.92",False
+"SMG_MP7_Electric","带电MP7","Item","Quality=9","Weapon;Gun;GunType_SMG;Western;Repairable","Scope;Muzzle;Grip;Tec;Mag","1.8",True
+"SMG_PP19Bizon_Normal","Bizon-2","Item","Quality=3","Weapon;Gun;GunType_SMG;Repairable","Scope;Muzzle;Grip;Stock;Tec;Special","3.1",True
+"SMG_PPSH_Normal","PPSh","Item","Quality=2","Weapon;Gun;GunType_SMG;Repairable","Scope;Grip;Stock;Mag","3.4",True
+"SMG_SR3M_Normal","SR-3M","Item","Quality=3","Weapon;Gun;GunType_SMG;Repairable;LockInDemo","Muzzle;Stock;Tec;Mag","2.7",True
+"SMG_Vector9_Normal","Vector","Item","Quality=3","Weapon;Gun;GunType_SMG;Western;Repairable","Scope;Muzzle;Stock;Tec;Mag","2.18",True
+"Formula_FirstAidKit_M","配方：急救箱","Item","Quality=99","Formula;Formula_Medic","","0",False
+"WhiteGown","白大褂","Item","Quality=9","Armor;Equipment;Repairable;ShowCase","","0.8",False
+"Glass","黑色眼镜","Item","Quality=2","FaceMask;Equipment;DecorateEquipment","","0.08",False
+"GlassShiny","闪光的眼镜","Item","Quality=4","FaceMask;Equipment;DecorateEquipment","","0.1",False
+"fiber","有机纤维","Item","Quality=2","Tool;Material","","0.2",False
+"SunGlass","太阳镜","Item","Quality=4","FaceMask;Equipment;DecorateEquipment;Luxury;ShowCase","","0.11",False
+"Quest_Letter_LifeSupportClue","维生系统线索","Item","Quality=2","Quest","","0.1",False
+"Marker","标记器","Item","Quality=2","Electric","","0.52",False
+"Quest_AirCirculationUnit","空气循环单元","Item","Quality=6","Quest;Sticky","","3",False
+"ComputingUnit","高性能计算单元","Item","Quality=6","Special","","4",False
+"BP_ComputingUnit","蓝图：高性能计算单元","Item","Quality=0","Formula;Formula_Blueprint","","0.1",False
+"Quest_HugeMotherBoard","大型主板","Item","Quality=6","Quest","","0.3",False
+"Quest_DogCollar","爱狗的项圈","Item","Quality=9999","Quest","","0.5",False
+"Quest_Blueprint_Thrusters_Encrypted","飞船推进器图纸（加密）","Item","Quality=6","Quest","","0.2",False
+"Key_Card_JLabLv1","J-Lab一级凭证","Item","Quality=3","SpecialKey;Key;LockInDemo","","0.2",False
+"Key_Card_JLabLv2","J-Lab二级凭证","Item","Quality=7","SpecialKey;Key;LockInDemo","","0.2",False
+"Key_Card_JLabLv3","J-Lab三级凭证","Item","Quality=9","SpecialKey;Key;LockInDemo","","0.2",False
+"Quest_ResearchDocument_Thrusters","矢量推进器研究日志","Item","Quality=2","Quest","","0.2",False
+"Key_Eyeball_Jlab","矿长的虹膜信息","Item","Quality=3","Key;Special;SpecialKey","","0.2",False
+"Key_ThrusterResearcherHome","工棚钥匙","Item","Quality=3","Key;LockInDemo","","0.2",False
+"Quest_Blueprint_NavigationSystem","导航系统图纸","Item","Quality=6","Quest","","0.2",False
+"Quest_StarMap1","星图","Item","Quality=2","Quest","","0.2",False
+"Quest_StarMap2","星图碎片Part2","Item","Quality=2","Quest","","0.2",False
+"Quest_StarMap3","星图碎片Part3","Item","Quality=2","Quest","","0.2",False
+"Plastics","聚乙烯片","Item","Quality=1","Tool;Special","","0.02",False
+"DuctTape","胶带","Item","Quality=1","Daily","","0.2",False
+"Quest_Blueprint_DefenceShield_BlackMarket","宇宙级防御力场蓝图（加密）","Item","Quality=6","Quest","","0.2",False
+"TransformDevice","能量重塑装置","Item","Quality=999","Special","","1.5",False
+"EnergyBall","能源球","Item","Quality=999","Special","","0.2",False
+"EggWhiteEnergyPieces","蛋清能源碎片","Item","Quality=2","Special","","0.2",False
+"PoliceStick","警棍","Item","Quality=1","Weapon;MeleeWeapon;DontDropOnDeadInSlot","","0.78",False
+"Quest_Blueprint_ComputingUnit_Encrypted","高性能计算单元蓝图（加密）","Item","Quality=6","Quest","","0.2",False
+"Quest_Power_ComputingUnit","5000w电源","Item","Quality=5","Quest","","1",False
+"Muzzle_SHT_SIL_1","霰弹枪重型消音器","Item","Quality=4","Accessory;Muzzle;GunType_SHT","","1.395",False
+"Stock_SNP_MOV_1","狙击枪快速枪托","Item","Quality=999","Accessory;Stock;GunType_SNP","","0.7",False
+"Quest_Cooling_ComputingUnit","大型散热器","Item","Quality=5","Quest","","1",False
+"Key_Farm_JLabStaffHome","家门钥匙01","Item","Quality=2","Key;LockInDemo","","0.2",False
+"Sniper_M700_Normal","M700","Item","Quality=4","Weapon;Gun;GunType_SNP;Western;Repairable","Scope;Grip;Stock;Tec;Mag;Special","4",True
+"Sniper_Mosin_Normal","Mosin-Nagant","Item","Quality=4","Weapon;Gun;GunType_SNP;Repairable","Scope;Muzzle;Special","3.92",True
+"Sniper_SV98_Normal","SV98","Item","Quality=5","Weapon;Gun;GunType_SNP;Western;Repairable","Scope;Muzzle;Grip;Stock;Mag","3.82",True
+"PST_TT33_Normal","TT-33","Item","Quality=0","Weapon;Gun;GunType_PST;Repairable","Muzzle;Mag","0.854",True
+"PST_PM_Normal","PM","Item","Quality=1","Weapon;Gun;GunType_PST;Repairable","Tec;Mag","0.83",True
+"MAG_Desert_Normal","沙漠之鹰","Item","Quality=4","Weapon;Gun;GunType_MAG;Western;Repairable","Scope;Muzzle;Tec;Mag","2",True
+"BR_M1A_Normal","M1A","Item","Quality=4","Weapon;Gun;GunType_BR;Western;Repairable","Scope;Muzzle;Grip;Stock;Tec;Mag","4.25",True
+"BR_M14_Normal","M14","Item","Quality=5","Weapon;Gun;GunType_BR;Western;Repairable;LockInDemo","Scope;Muzzle;Grip;Mag;Special","4.75",True
+"AR_MCXSpear_Normal","MCX Spear","Item","Quality=6","Weapon;Gun;GunType_BR;Western;Repairable;LockInDemo","Scope;Muzzle;Grip;Stock;Tec;Mag","3.45",True
+"ArmorLV1Fire","一级防火服","Item","Quality=999","Armor;Equipment;Repairable;LockInDemo","","2",False
+"Jacket","皮夹克","Item","Quality=999","Armor;Equipment;Repairable","","0.8",False
+"Formula_Injection_A","配方：黄针","Item","Quality=3","Formula;Formula_Medic","","0",False
+"Formula_Injection_Weight","配方：负重针","Item","Quality=3","Formula;Formula_Medic","","0",False
+"Key_HiddenWarehouse_RBHouse","民房钥匙","Item","Quality=2","Key","","0.2",False
+"BP_ThermalVisionGoggles","蓝图：T-7热成像目镜","Item","Quality=6","Formula;Formula_Blueprint","","0.1",False
+"Injection_StoneSkin","硬化针","Item","Quality=3","Injector;Medic","","0.2",False
+"Injection_Stamina","持久针","Item","Quality=3","Injector;Medic","","0.2",False
+"UVBulb2","紫外灯","Item","Quality=2","Tool","","0.36",False
+"Injection_MeleeDamage","近战针","Item","Quality=3","Injector;Medic","","0.2",False
+"Key_Card_Yellow","J-Lab门禁卡（黄）","Item","Quality=7","Key;ColorCard;LockInDemo;ShowCase","","0.2",False
+"Key_Card_Red","J-Lab门禁卡（红）","Item","Quality=7","Key;ColorCard;LockInDemo;ShowCase","","0.2",False
+"Key_Card_Green","J-Lab门禁卡（绿）","Item","Quality=7","Key;ColorCard;LockInDemo;ShowCase","","0.2",False
+"Key_Card_Blue","J-Lab门禁卡（蓝）","Item","Quality=7","Key;ColorCard;LockInDemo;ShowCase","","0.2",False
+"BP_VSS","蓝图：VSS","Item","Quality=5","Formula;Formula_Blueprint","","0.1",False
+"BP_ASVAL","蓝图：AS Val","Item","Quality=5","Formula;Formula_Blueprint","","0.1",False
+"BP_DTMDR556","蓝图：DT MDR-556","Item","Quality=4","Formula;Formula_Blueprint","","0.1",False
+"BP_DTMDR762","蓝图：DT MDR-762","Item","Quality=5","Formula;Formula_Blueprint","","0.1",False
+"BP_MP7_Electric","蓝图：带电MP7","Item","Quality=5","Formula;Formula_Blueprint","","0.1",False
+"BP_PP19Bizon","蓝图：Bizon-2","Item","Quality=3","Formula;Formula_Blueprint","","0.1",False
+"BP_PPSH","蓝图：PPSh","Item","Quality=2","Formula;Formula_Blueprint","","0.1",False
+"BP_SR3M","蓝图：SR-3M","Item","Quality=3","Formula;Formula_Blueprint","","0.1",False
+"BP_Vector9","蓝图：Vector","Item","Quality=3","Formula;Formula_Blueprint","","0.1",False
+"BP_M700","蓝图：M700","Item","Quality=4","Formula;Formula_Blueprint","","0.1",False
+"BP_Mosin","蓝图：Mosin-Nagant","Item","Quality=4","Formula;Formula_Blueprint","","0.1",False
+"BP_SV98","蓝图：SV98","Item","Quality=5","Formula;Formula_Blueprint","","0.1",False
+"BP_TT33","蓝图：TT-33","Item","Quality=0","Formula;Formula_Blueprint","","0.1",False
+"BP_PM","蓝图：PM","Item","Quality=1","Formula;Formula_Blueprint","","0",False
+"BP_Desert","蓝图：沙漠之鹰","Item","Quality=4","Formula;Formula_Blueprint","","0.1",False
+"BP_M1A","蓝图：M1A","Item","Quality=4","Formula;Formula_Blueprint","","0.1",False
+"BP_M14","蓝图：M14","Item","Quality=5","Formula;Formula_Blueprint","","0.1",False
+"BP_MCXSpear","蓝图：MCX Spear","Item","Quality=6","Formula;Formula_Blueprint","","0.1",False
+"Quest_BlueprintPieces_MF_1","MF蓝图碎片1","Item","Quality=4","Quest","","0.2",False
+"Quest_BlueprintPieces_MF_2","MF蓝图碎片2","Item","Quality=4","Quest","","0.2",False
+"Quest_BlueprintPieces_MF_3","MF蓝图碎片3","Item","Quality=4","Quest","","0.2",False
+"Key_Card_ SouthFactory","南厂区钥匙卡","Item","Quality=4","Key","","0.2",False
+"Key_MysteryX","神秘钥匙X","Item","Quality=6","SpecialKey;Key","","0.2",False
+"Key_MysteryO","神秘钥匙O","Item","Quality=6","SpecialKey;Key","","0.2",False
+"Key_MysteryZ","神秘Z钥匙","Item","Quality=9","SpecialKey;Key","","0.2",False
+"BP_NightVisionGoggles","蓝图：夜视仪","Item","Quality=5","Formula;Formula_Blueprint","","0.1",False
+"Key_Farm_SuperMarketSmallRoom","超市隔间钥匙","Item","Quality=4","Key;LockInDemo","","0.2",False
+"Key_Farm_RestaurantSmallRoom","餐厅隔间钥匙","Item","Quality=3","Key;LockInDemo","","0.2",False
+"UniversalGlueA","万能胶A","Item","Quality=3","Daily;Tool","","0.42",False
+"UniversalGlueB","万能胶B","Item","Quality=3","Daily;Tool","","0.38",False
+"Quest_DeliverBox_DestoryOnBase","快递","Item","Quality=1","Quest;DestroyInBase","","0.2",False
+"KeyRing","钥匙包","Item","Quality=5","Continer","Key1;Key2;Key3;Key4;Key5;Key6;Key7;Key8","0.73",False
+"Magazine_BR_ADS_1","BR快速弹匣I","Item","Quality=2","Accessory;Magazine;GunType_BR","","0.13",False
+"Magazine_BR_ADS_2","BR快速弹匣II","Item","Quality=3","Accessory;Magazine;GunType_BR","","0.15",False
+"Magazine_BR_CAP_1","BR扩容弹匣I","Item","Quality=2","Accessory;Magazine;GunType_BR","","0.18",False
+"Magazine_BR_CAP_2","BR扩容弹鼓II","Item","Quality=3","Accessory;Magazine;GunType_BR","","0.583",False
+"Xing","麻布头套","Item","Quality=2","FaceMask;Equipment;DecorateEquipment;Repairable","","0.3",False
+"Formula_UVBulb2","配方：紫外灯","Item","Quality=99","Formula;Formula_Blueprint","","0.2",False
+"Formula_Drum1","配方：红色大桶","Item","Quality=99","Formula;Formula_Blueprint","","0.2",False
+"Formula_Drum2","配方：蓝色大桶","Item","Quality=99","Formula;Formula_Blueprint","","0.2",False
+"Formula_Drum3","配方：黄色大桶","Item","Quality=99","Formula;Formula_Blueprint","","0.2",False
+"Formula_Drum4","配方：金属油桶","Item","Quality=99","Formula;Formula_Blueprint","","0.2",False
+"Blindfold","遮眼布","Item","Quality=4","FaceMask;Equipment;DecorateEquipment;Repairable","","0.1",False
+"BoatTicket","船票","Item","Quality=4","SpecialKey;Key;LockInDemo","","0.1",False
+"Bullet_Enemy_Piercing1","*Item_Bullet_Enemy_Piercing1*","Item","Quality=1","Bullet;DestroyOnLootBox","","0.02",False
+"Bullet_Enemy_Piercing2","*Item_Bullet_Enemy_Piercing2*","Item","Quality=2","Bullet;DestroyOnLootBox","","0.02",False
+"Bullet_Enemy_Piercing3","*Item_Bullet_Enemy_Piercing3*","Item","Quality=3","Bullet;DestroyOnLootBox","","0.02",False
+"Bullet_Enemy_Piercing4","*Item_Bullet_Enemy_Piercing4*","Item","Quality=4","Bullet;DestroyOnLootBox","","0.02",False
+"Bullet_Enemy_Piercing5","*Item_Bullet_Enemy_Piercing5*","Item","Quality=5","Bullet;DestroyOnLootBox","","0.02",False
+"Bullet_Enemy_Piercing6","*Item_Bullet_Enemy_Piercing6*","Item","Quality=6","Bullet;DestroyOnLootBox","","0.02",False
+"Injection_StormProtection1","弱效空间风暴防护针","Item","Quality=4","Injector;Medic","","0.2",False
+"Injection_StormProtection2","测试用空间风暴防护针","Item","Quality=999","Injector;Medic","","0.2",False
+"ArmorLV4StormProtection","空间防护服","Item","Quality=5","Armor;Equipment;Special;Repairable;ShowCase","","6.6",False
+"HelmatLV3StormProtection","空间防护头盔","Item","Quality=5","Helmat;Equipment;Special;Repairable;ShowCase","","3.1",False
+"SpaceCrystal","空间晶体","Item","Quality=9","Special","","0.5",False
+"WeaponPartsPolluted","被污染的武器零件","Item","Quality=9","Tool","","0.3",False
+"AR_AK47_Fire","带火AK-47","Item","Quality=9","Weapon;Gun;GunType_AR;Special;Repairable","Scope;Muzzle;Grip;Stock;Tec;Mag","4.3",True
+"BP_AR_AK47_Fire","蓝图：带火AK47","Item","Quality=5","Formula;Formula_Blueprint","","0.2",False
+"GunPowder","火药","Item","Quality=1","Special","","0.002",False
+"Formula_Dynamite","配方：管状炸弹","Item","Quality=99","Formula;Formula_Blueprint","","0.1",False
+"Formula_DynamiteMultiple","配方：集束管状炸弹","Item","Quality=99","Formula;Formula_Blueprint","","0.1",False
+"BP_GLick","蓝图：Glick","Item","Quality=0","Formula;Formula_Blueprint","","0",False
+"DemoChallengeTicket","挑战船票","Item","Quality=6","SpecialKey;Key","","0.1",False
+"ARR_BurstBow_Normal","连珠弓","Item","Quality=7","Weapon;Gun;GunType_ARR;Repairable","","3",True
+"Bullet_ARR_Piercing2","低级穿甲箭","Item","Quality=4","Bullet","","0.1",False
+"Bullet_ARR_Piercing4","中级穿甲箭","Item","Quality=6","Bullet","","0.1",False
+"Injection_RecoilControl","强翅针","Item","Quality=5","Injector;Medic","","0.2",False
+"Formula_WeaponPartsPolluted","配方：被污染的武器零件","Item","Quality=99","Formula;Formula_Blueprint","","0",False
+"Formula_ContinerL","配方：大扩容箱","Item","Quality=99","Formula;Formula_Blueprint","","0.1",False
+"Injection_Healing","恢复针","Item","Quality=2","Injector;Medic","","0.2",False
+"SHT_MP155M_Normal","MP-155 ULTIMA","Item","Quality=7","Weapon;Gun;GunType_SHT;Special;Repairable","Scope;Muzzle;Stock;Tec","3.3",True
+"BP_MP155M","蓝图：MP-155 ULTIMA","Item","Quality=7","Formula;Formula_Blueprint","","0.1",False
+"mushroom","蘑菇","Item","Quality=7","Food","","0.1",False
+"EGun_Magic_Ring","???","Item","Quality=9","Weapon;Gun;DestroyOnLootBox","","4",True
+"PaperBoxArmor","*Item_PaperBoxArmor*","Item","Quality=999","Armor;Continer;Repairable","","0.4",False
+"PaperBox","纸箱子","Item","Quality=2","Continer","","0.3",False
+"InjectionBag","注射器收纳包","Item","Quality=9","Medic;Continer","Injection1;Injection2;Injection3;Injection4;Injection5;Injection6","0.5",False
+"ProteinPowder","蛋白粉","Item","Quality=3","Food","","1.02",False
+"Formula_ProteinPowder","配方：蛋白粉","Item","Quality=99","Formula;Formula_Blueprint","","0.2",False
+"ArmorLV6","六级防弹衣","Item","Quality=6","Armor;Equipment;Western;Repairable;ShowCase","","7.61",False
+"Key_Card_Black","J-Lab门禁卡（黑）","Item","Quality=7","Key;ColorCard;LockInDemo;ShowCase","","0.2",False
+"Key_Card_Purple","J-Lab门禁卡（紫）","Item","Quality=7","Key;ColorCard;LockInDemo;ShowCase","","0.2",False
+"Apple","苹果","Item","Quality=2","Crop;Food","","0.18",False
+"Helmat_Vida","维达头盔","Item","Quality=9","Helmat;Equipment;Western;Repairable;Special;ShowCase","","2.14",False
+"BlackDogTag","狗牌","Item","Quality=2","Special","","0.15",False
+"Helmat_Roadblock","路障头盔","Item","Quality=7","Helmat;Equipment;Western;Repairable;ShowCase","","3.8",False
+"EnemyGun_RoadBlock_Rifle","???","Item","Quality=9","Weapon;Gun;DestroyOnLootBox","","4",True
+"AnimalWeapon_Invisable","空手","Item","Quality=9","Weapon;MeleeWeapon;DestroyOnLootBox","Gem","3",False
+"Armor_SBossPhysical_ResPoison","噗咙防弹衣","Item","Quality=7","Armor;Equipment;Special;Repairable;ShowCase","","6.2",False
+"Helmat_SBossPhysical_ResPoison","噗咙头盔","Item","Quality=7","Helmat;Equipment;Special;Repairable;ShowCase","","1.8",False
+"Armor_SBossPoison_LowDurResFire","咕噜防弹衣","Item","Quality=7","Armor;Equipment;Special;Repairable;ShowCase","","6.2",False
+"Helmat_SBossPoison_LowDurResFire","咕噜头盔","Item","Quality=7","Helmat;Equipment;Special;Repairable;ShowCase","","1.8",False
+"EGun_StormBoss_1_BreakArmor","???","Item","Quality=9","Weapon;Gun;DestroyOnLootBox","","4",True
+"EGun_StormBoss_2_Poison","*Item_EGun_StormBoss_2_Poison*","Item","Quality=9","Weapon;Gun;DestroyOnLootBox","","4",True
+"EGun_StormBoss_3_Fire","*Item_EGun_StormBoss_3_Fire*","Item","Quality=9","Weapon;Gun;DestroyOnLootBox","","4",True
+"EGun_StormBoss_4_Electric","*Item_EGun_StormBoss_4_Electric*","Item","Quality=9","Weapon;Gun;DestroyOnLootBox","","4",True
+"EGun_StormBoss_5_Space","???","Item","Quality=9","Weapon;Gun;DestroyOnLootBox","Tec","4",True
+"Armor_SBossFire_ResElec","啪啦防弹衣","Item","Quality=7","Armor;Equipment;Special;Repairable;ShowCase","","6.2",False
+"Armor_SBossElec_ResSpace","比利防弹衣","Item","Quality=7","Armor;Equipment;Special;Repairable;ShowCase","","6.2",False
+"Armor_SBossSpace","口口防弹衣","Item","Quality=7","Armor;Equipment;Special;Repairable;ShowCase","","6.2",False
+"Helmat_SBossFire_ResElec","啪啦头盔","Item","Quality=7","Helmat;Equipment;Special;Repairable;ShowCase","","1.8",False
+"Helmat_SBossElec_ResSpace","比利头盔","Item","Quality=7","Helmat;Equipment;Special;Repairable;ShowCase","","1.8",False
+"Helmat_SBossSpace","口口头盔","Item","Quality=7","Helmat;Equipment;Special;Repairable;ShowCase","","1.8",False
+"PST_StormBoss_Poison","咕噜枪","Item","Quality=9","Weapon;Gun;GunType_PST;Special;Repairable","Tec","0.52",True
+"BR_Storm_Space","风暴枪","Item","Quality=9","Weapon;Gun;GunType_BR;Special;Repairable;LockInDemo","Tec","2.76",True
+"MG_StormBoss_Fire","啪啦枪","Item","Quality=9","Weapon;Gun;GunType_AR;Special;Repairable","Tec","4.64",True
+"SHT_StormBoss_Elec","比利枪","Item","Quality=9","Weapon;Gun;GunType_SHT;Special;Repairable","Tec","2.64",True
+"Bullet_PWL_L","大型能量弹","Item","Quality=9","Bullet","","0.02",False
+"TestSeed","测试种子","Item","Quality=999","Seed","","0.05",False
+"ArmorLV5StormProtection","空间防护服终极版","Item","Quality=7","Armor;Equipment;Special;Repairable;ShowCase","","6.6",False
+"HelmatLV5StormProtection","空间防护头盔最终版","Item","Quality=7","Helmat;Equipment;Special;Repairable;ShowCase","","3.1",False
+"Cartridge_Snake","蛇形武装","Item","Quality=4","MiniGame;Cartridge;Special","","0.15",False
+"FutureConsole","未来主机","Item","Quality=6","MiniGame;GamingConsole;Special","Cartridge;FcController;GraphicsCard","0.7",False
+"GameTable","*Item_GameTable*","Item","Quality=999","MiniGame;Special","Monitor;Console","0",False
+"MonochromeMonitor","黑白显示器","Item","Quality=3","MiniGame;Monitor;Special","","5.8",False
+"AcceleratorCard","加速卡","Item","Quality=0","MiniGame;Special","","0",False
+"Cartridge_BubblePop","碳酸危鸭","Item","Quality=4","MiniGame;Cartridge;Special","","0.15",False
+"Cartridge_FactoryPanicShock","*Item_Cartridge_FactoryPanicShock*","Item","Quality=999","MiniGame;Cartridge;Special","","0.15",False
+"Cartridge_GoldMiner","鸭鸭矿工","Item","Quality=4","MiniGame;Cartridge;Special","","0.15",False
+"ColorMonitor","彩色显示器","Item","Quality=5","MiniGame;Monitor;Special","","6.1",False
+"EGun_Magic_Ring_Mushroom","???","Item","Quality=9","Weapon;Gun;DestroyOnLootBox","","4",True
+"Stone","小石头","Item","Quality=1","Tool;Daily","","0.1",False
+"ToxGrenade","毒雾弹","Item","Quality=4","Explosive","","0.53",False
+"Helmat_Soda_battery1","*Item_Helmat_Soda_battery1*","Item","Quality=93","Helmat;Equipment;Repairable","","1.75",False
+"Helmat_Soda_battery2","*Item_Helmat_Soda_battery2*","Item","Quality=94","Helmat;Equipment;Repairable","","3.1",False
+"Helmat_Soda_Bucket","罐子头盔","Item","Quality=92","Helmat;Equipment;Repairable","","0.8",False
+"Helmat_Soda_Displayer","*Item_Helmat_Soda_Displayer*","Item","Quality=94","Helmat;Equipment;Repairable","","3.9",False
+"Shit","粑粑","Item","Quality=1","Shit;ShowCase","","0.2",False
+"Shit_Fly","粑粑","Item","Quality=99","Special;DestroyOnLootBox","","0.1",False
+"Shit_FlyBoss","粑粑","Item","Quality=99","Special;DestroyOnLootBox","","0.1",False
+"FireGrenade","燃烧弹","Item","Quality=4","Explosive","","0.53",False
+"ElecGrenade","电击手雷","Item","Quality=4","Explosive","","0.53",False
+"Poop_ShitGun_Poison","噗噗枪","Item","Quality=9","Weapon;Gun;GunType_PST;Special;Repairable","Scope;Muzzle;Grip;Stock;Tec;Special","0.52",True
+"Bullet_Poop_Normal","粑粑弹","Item","Quality=9","Bullet","","0.02",False
+"Backpack_Fly_Wing","蝇蝇翅膀","Item","Quality=4","Backpack;Equipment;Special;Repairable;ShowCase","","0.35",False
+"Poop_ShotShitGun_Poison","噗噗喷","Item","Quality=9","Weapon;Gun;GunType_SHT;Special;Repairable","Scope;Grip;Stock;Tec;Special","2.64",True
+"Totem_Armor 3","图腾:甲胄 Ⅲ","Item","Quality=5","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_Attack 2","图腾:攻击 II","Item","Quality=999","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_Attack 3","图腾:攻击 Ⅲ","Item","Quality=999","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_Attack","图腾:攻击 I","Item","Quality=999","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_ElecResist 3","图腾:抗电 Ⅲ","Item","Quality=5","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_FinalDash 2","图腾：马拉松 Ⅱ","Item","Quality=3","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_FinalDash 3","图腾：马拉松 Ⅲ","Item","Quality=4","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_FireResist 2","图腾:抗火 Ⅱ","Item","Quality=4","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_FireResist 3","图腾:抗火 Ⅲ","Item","Quality=5","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_FireResist","图腾:抗火 Ⅰ","Item","Quality=3","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_GunDamage 3","图腾:进击 Ⅲ","Item","Quality=5","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_Healing 2","图腾:恢复 Ⅱ","Item","Quality=3","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_Healing 3","图腾:恢复 Ⅲ","Item","Quality=4","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_Healing","图腾:恢复 Ⅰ","Item","Quality=2","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_MaxHealth 2","图腾:生命 Ⅱ","Item","Quality=2","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_MaxHealth 3","图腾:生命 Ⅲ","Item","Quality=5","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_MaxHealth","图腾:生命 Ⅰ","Item","Quality=1","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_Ninja 3","图腾:忍者 Ⅲ","Item","Quality=3","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_PhysicResist 2","图腾:抗物 Ⅱ","Item","Quality=4","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_PhysicResist 3","图腾:抗物 Ⅲ","Item","Quality=5","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_PoisonResist 2","图腾:抗毒 Ⅱ","Item","Quality=4","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_PoisonResist 3","图腾:抗毒 Ⅲ","Item","Quality=5","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_PoisonResist","图腾:抗毒 Ⅰ","Item","Quality=3","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_SpaceResist 2","图腾:抗空间 Ⅱ","Item","Quality=4","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_SpaceResist 3","图腾:抗空间 Ⅲ","Item","Quality=5","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_SpaceResist","图腾:抗空间 Ⅰ","Item","Quality=3","Totem;DontDropOnDeadInSlot","","0.3",False
+"FaceMask_Fly_Eye","蝇蝇眼镜","Item","Quality=4","FaceMask;Equipment;Special;DecorateEquipment;Repairable;ShowCase","","0.12",False
+"Totem_Efficiency 3","图腾:效率 Ⅲ","Item","Quality=3","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_Efficiency","图腾:效率 Ⅰ","Item","Quality=1","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_GunControl 2","图腾:控枪 Ⅱ","Item","Quality=2","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_GunControl 3_N","图腾:控枪 Ⅲ","Item","Quality=999","Totem;DontDropOnDeadInSlot;Special","","0.3",False
+"Totem_GunControl","图腾:控枪 Ⅰ","Item","Quality=1","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_GunCritDamage 2","图腾:爆头 Ⅱ","Item","Quality=3","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_GunCritDamage 3","图腾:爆头 Ⅲ","Item","Quality=4","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_GunCritDamage","图腾:爆头 Ⅰ","Item","Quality=1","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_GunDistance 2","图腾:狙击 Ⅱ","Item","Quality=2","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_GunDistance 3","图腾:狙击 Ⅲ","Item","Quality=3","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_GunDistance","图腾:狙击 Ⅰ","Item","Quality=1","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_MeleeAttack 3","图腾:战士 Ⅲ","Item","Quality=4","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_MeleeCritRate 2","图腾:狂战 Ⅱ","Item","Quality=3","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_MeleeCritRate 3","图腾:狂战 Ⅲ","Item","Quality=4","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_MeleeCritRate","图腾:狂战 Ⅰ","Item","Quality=1","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_SenseRange 2","图腾:感知 Ⅱ","Item","Quality=2","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_SenseRange 3","图腾:感知 Ⅲ","Item","Quality=3","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_SenseRange","图腾:感知 Ⅰ","Item","Quality=1","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_Speed 3","图腾:轻盈Ⅲ","Item","Quality=5","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_Speed","图腾:轻盈 Ⅰ","Item","Quality=2","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_Strong 2","图腾:健壮 Ⅱ","Item","Quality=3","Totem;DontDropOnDeadInSlot","","0.3",False
+"Totem_Strong","图腾:健壮 Ⅰ","Item","Quality=2","Totem;DontDropOnDeadInSlot","","0.3",False
+"Aritichoke","洋蓟","Item","Quality=995","Crop","","0.18",False
+"Aubergine","茄子","Item","Quality=992","Crop","","0.25",False
+"Banana","香蕉","Item","Quality=992","Crop","","0.13",False
+"Cauliflower","花椰菜","Item","Quality=993","Crop","","0.35",False
+"Cherry","樱桃","Item","Quality=995","Crop","","0.22",False
+"Chilli","辣椒","Item","Quality=993","Crop","","0.05",False
+"Coconut","椰子","Item","Quality=995","Crop","","0.9",False
+"Corn","玉米","Item","Quality=992","Crop","","0.22",False
+"Cucumber","黄瓜","Item","Quality=992","Crop","","0.18",False
+"Garlic","大蒜","Item","Quality=991","Crop","","0.06",False
+"Grape","葡萄","Item","Quality=993","Crop","","0.35",False
+"Leek","韭葱","Item","Quality=995","Crop","","0.18",False
+"Lemon","柠檬","Item","Quality=994","Crop","","0.06",False
+"Mango","芒果","Item","Quality=994","Crop","","0.25",False
+"Onion","洋葱","Item","Quality=991","Crop","","0.18",False
+"Orange","橘子","Item","Quality=4","Food","","0.18",False
+"Pear","梨","Item","Quality=993","Crop","","0.18",False
+"Pineapple","菠萝","Item","Quality=994","Crop","","0.4",False
+"Starfruit","杨桃","Item","Quality=995","Crop","","0.25",False
+"Strawberry","草莓","Item","Quality=994","Crop","","0.22",False
+"Tomato","西红柿","Item","Quality=991","Crop","","0.13",False
+"Watermelon","西瓜","Item","Quality=994","Crop","","1.6",False
+"Seed_Apple","苹果的种子","Item","Quality=992","Seed","","0.05",False
+"Seed_Aritichoke","洋蓟的种子","Item","Quality=995","Seed","","0.05",False
+"Seed_Aubergine","茄子的种子","Item","Quality=992","Seed","","0.05",False
+"Seed_Banana","香蕉的种子","Item","Quality=992","Seed","","0.05",False
+"Seed_Carrot","胡萝卜的种子","Item","Quality=991","Seed","","0.05",False
+"Seed_Cauliflower","花椰菜的种子","Item","Quality=993","Seed","","0.05",False
+"Seed_Cherry","樱桃的种子","Item","Quality=995","Seed","","0.05",False
+"Seed_Chilli","辣椒的种子","Item","Quality=993","Seed","","0.05",False
+"Seed_Coconut","椰子的种子","Item","Quality=995","Seed","","0.05",False
+"Seed_Corn","玉米的种子","Item","Quality=992","Seed","","0.05",False
+"Seed_Cucumber","黄瓜的种子","Item","Quality=992","Seed","","0.05",False
+"Seed_Garlic","大蒜的种子","Item","Quality=991","Seed","","0.05",False
+"Seed_Grape","葡萄的种子","Item","Quality=993","Seed","","0.05",False
+"Seed_Leek","韭葱的种子","Item","Quality=995","Seed","","0.05",False
+"Seed_Lemon","柠檬的种子","Item","Quality=994","Seed","","0.05",False
+"Seed_Mango","芒果的种子","Item","Quality=994","Seed","","0.05",False
+"Seed_Onion","洋葱的种子","Item","Quality=991","Seed","","0.05",False
+"Seed_Orange","橙子的种子","Item","Quality=993","Seed","","0.05",False
+"Seed_Pear","梨的种子","Item","Quality=993","Seed","","0.05",False
+"Seed_Pineapple","菠萝的种子","Item","Quality=994","Seed","","0.05",False
+"Seed_Potato","土豆的种子","Item","Quality=991","Seed","","0.05",False
+"Seed_Pumpkin","南瓜的种子","Item","Quality=993","Seed","","0.05",False
+"Seed_Starfruit","杨桃的种子","Item","Quality=995","Seed","","0.05",False
+"Seed_Strawberry","草莓的种子","Item","Quality=994","Seed","","0.05",False
+"Seed_Tomato","西红柿的种子","Item","Quality=991","Seed","","0.05",False
+"Seed_Watermelon","西瓜的种子","Item","Quality=994","Seed","","0.05",False
+"Key_GroundZero_NavigationBoss","保险箱钥匙","Item","Quality=2","SpecialKey;Key;Special","","0.2",False
+"Quest_DefenceShield","防御力场发生器","Item","Quality=6","Quest","","8.6",False
+"Quest_DeliverBox_DestoryOnBase_881","快递","Item","Quality=3","Quest;DestroyInBase","","1.68",False
+"Quest_DeliverBox_DestoryOnBase_882","快递","Item","Quality=3","Quest;DestroyInBase","","5.5",False
+"Quest_DeliverBox_DestoryOnBase_883","快递","Item","Quality=3","Quest;DestroyInBase","","3.3",False
+"Quest_DeliverBox_DestoryOnBase_884","快递","Item","Quality=3","Quest;DestroyInBase","","10",False
+"Quest_DeliverBox_DestoryOnBase_885","快递","Item","Quality=3","Quest;DestroyInBase","","2.5",False
+"Quest_DeliverBox_DestoryOnBase_886","快递","Item","Quality=3","Quest;DestroyInBase","","8",False
+"Quest_DeliverBox_DestoryOnBase_885_2","快递","Item","Quality=3","Quest;DestroyInBase","","2",False
+"Quest_DeliverBox_DestoryOnBase_887","快递","Item","Quality=3","Quest;DestroyInBase","","8",False
+"AR_AK47_Quest","特制AK47","Item","Quality=999","Weapon;Gun;GunType_AR;Repairable;DestroyInBase","","4.3",True
+"AR_AUGA3_Quest","特制StG 77A3","Item","Quality=999","Weapon;Gun;GunType_AR;Western;Repairable","","3.7",True
+"BR_M14_Quest","特制M14","Item","Quality=999","Weapon;Gun;GunType_BR;Western;Repairable;LockInDemo","","4.75",True
+"PST_Glick_Quest","特制格力克","Item","Quality=999","Weapon;Gun;GunType_PST;Western;Repairable;DestroyInBase","","0.65",True
+"SHT_MP155_Quest","特制MP-155","Item","Quality=999","Weapon;Gun;GunType_SHT;Repairable","","3.8",True
+"SMG_SR3M_Quest","特制SR-3M","Item","Quality=999","Weapon;Gun;GunType_SMG;Repairable;LockInDemo","","2.7",True
+"Sniper_Mosin_Quest","特制Mosin-Nagant","Item","Quality=999","Weapon;Gun;GunType_SNP;Repairable","","3.92",True
+"Quest_Letter_StudentList","毕业生名单","Item","Quality=2","Quest","","0.1",False
+"Key_Farm_HeadMasterRoom","校长室钥匙","Item","Quality=4","Key","","0.2",False
+"Quest_NBDetergent","特种洁厕灵","Item","Quality=1","Quest","","0.53",False
+"Quest_Farm_SpecialDrugs_1","腿疼特效药","Item","Quality=1","Quest","","0.21",False
+"Quest_Farm_SpecialDrugs_2","手疼特效药","Item","Quality=1","Quest","","0.21",False
+"Quest_Farm_SpecialDrugs_3","头疼特效药","Item","Quality=1","Quest","","0.21",False
+"Quest_Farm_SpecialDrugs_4","特效止疼药","Item","Quality=1","Quest","","0.21",False
+"Quest_Farm_SpecialDrugs_5","强效蛋白粉","Item","Quality=1","Quest","","0.21",False
+"Injection_FireResist","火抗性针","Item","Quality=3","Injector;Medic","","0.19",False
+"Injection_PoisonResist","毒抗性针","Item","Quality=3","Injector;Medic","","0.19",False
+"Injection_SpaceResist","空间抗性针","Item","Quality=3","Injector;Medic","","0.19",False
+"Quest_HeavyWheel","沉重的轮胎","Item","Quality=1","Quest;DestroyInBase","","28.6",False
+"Bat","棒球棍","Item","Quality=3","Weapon;MeleeWeapon;DontDropOnDeadInSlot;Special","","0.5",False
+"NailBat","带钉棒球棍","Item","Quality=5","Weapon;MeleeWeapon;DontDropOnDeadInSlot;Special","","0.5",False
+"BP_Bullet_Poop_Normal","蓝图：屎弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"Armor_FireLandProtect","石棉工作服","Item","Quality=3","Armor;Equipment;Special;Repairable;LockInDemo","","4.5",False
+"Helmat_FireLandProtect","石棉工作头盔","Item","Quality=3","Helmat;Equipment;Special;Repairable;LockInDemo","","1.6",False
+"Armor_ElecLandProtect","橡胶工作服","Item","Quality=3","Armor;Equipment;Special;Repairable;LockInDemo","","4.5",False
+"Backpack_SBossElec_ResSpace","比利背包","Item","Quality=7","Backpack;Equipment;Special;Repairable;ShowCase","","2.95",False
+"Backpack_SBossFire_ResElec","啪啦背包","Item","Quality=7","Backpack;Equipment;Special;Repairable;ShowCase","","2.95",False
+"Backpack_SBossPoison_LowDurResFire","咕噜背包","Item","Quality=7","Backpack;Equipment;Special;Repairable;ShowCase","","2.95",False
+"Helmat_Egg","碎蛋壳","Item","Quality=2","Helmat;Equipment;DecorateEquipment;ShowCase","","0.05",False
+"Key_Apartment102","员工公寓102钥匙","Item","Quality=2","Key","","0.2",False
+"Key_Apartment105","员工公寓105钥匙","Item","Quality=3","Key","","0.2",False
+"Key_Apartment101","员工公寓101钥匙","Item","Quality=3","Key","","0.2",False
+"Key_Dormitory101","宿舍楼101钥匙","Item","Quality=3","Key","","0.2",False
+"FutureConsoleController","未来控制器","Item","Quality=6","MiniGame;FcController;Special","","0.15",False
+"SHT_TOZ66_Fire","TOZ-66龙息","Item","Quality=9","Weapon;Gun;GunType_SHT;Special;Repairable","Grip;Stock","2.715",True
+"GPUSLI","显示卡SLI","Item","Quality=7","ComputerParts_GPU;Special","","4.5",False
+"BP_GPUSLI","显示卡SLI","Item","Quality=5","Formula;Formula_Blueprint","","0.1",False
+"Quest_916_ElectricParts_Ming","一堆电子零件","Item","Quality=3","Quest;Special","","1.7",False
+"Armor_FC","高手护甲","Item","Quality=6","Armor;Equipment;Special;Repairable;LockInDemo;ShowCase","","4.5",False
+"BP_ColorMonitor","蓝图：彩色显示器","Item","Quality=6","Formula;Formula_Blueprint","","0.1",False
+"FishingRod_LV2","好钓竿","Item","Quality=3","Tool;Weapon;MeleeWeapon;Special","Bait","0.3",False
+"FishingRod_LV3","厉害钓竿","Item","Quality=4","Tool;Weapon;MeleeWeapon;Special","Bait","0.4",False
+"Fish_Black_Snapper","绿鲷鱼","Item","Quality=992","Fish;Fish_Special;Fish_OnlyDay;Fish_OnlySunDay","","0.77",False
+"Fish_Blue_Damselfish","蓝雀鲷鱼","Item","Quality=2","Fish;Fish_Special","","0.2",False
+"Fish_Blue_Jack_Mackerel","青南乳鱼","Item","Quality=3","Fish;Fish_OnlyRainDay;Fish_Special","","0.45",False
+"Fish_Blue_Mackerel","蓝鲭鱼","Item","Quality=991","Fish","","0.45",False
+"Fish_Blue_Marlin","蓝枪鱼","Item","Quality=994","Fish;Fish_OnlyDay;Fish_OnlySunDay;Fish_Special","","7.07",False
+"Fish_Blue_Sailfish","蓝旗鱼","Item","Quality=994","Fish;Fish_OnlyNight;Fish_OnlyStorm","","5.48",False
+"Fish_Blue_Tang","蓝吊鱼","Item","Quality=992","Fish","","0.45",False
+"Fish_Brown_and_White_Grunt","棕白石鲈","Item","Quality=3","Fish","","0.89",False
+"Fish_Brown_Mullet","棕梭鱼","Item","Quality=992","Fish;Fish_OnlyDay;Fish_OnlyRainDay;Fish_Special","","1",False
+"Fish_Brown_Sardine","棕沙丁鱼","Item","Quality=1","Fish","","0.14",False
+"Fish_Golden_Fish","黄金鱼","Item","Quality=996","Fish;Fish_OnlyDay;Fish_OnlyStorm;Fish_Special","","0.71",False
+"Fish_Green_Cod","绿胖头鱼","Item","Quality=993","Fish;Fish_OnlyNight","","0.89",False
+"Fish_Green_Triggerfish","绿背鳙鱼","Item","Quality=3","Fish;Fish_OnlyNight;Fish_OnlyRainDay","","0.55",False
+"Fish_Green_Yellow_Porcupinefish","绿黄鲀","Item","Quality=993","Fish;Fish_OnlyNight;Fish_OnlyRainDay;Fish_Special","","0.84",False
+"Fish_Grey_Catshark","蓝猫鲨鱼","Item","Quality=995","Fish;Fish_OnlyDay;Fish_OnlyStorm;Fish_Special","","1",False
+"Fish_Orange_Greenfin_Fish","橙青鳍鱼","Item","Quality=994","Fish;Fish_OnlyDay;Fish_OnlyStorm","","0.63",False
+"Fish_Orange_Squirrelfish","橙金鳞鱼","Item","Quality=994","Fish","","0.55",False
+"Fish_Pink_Clownfish","粉金鱼","Item","Quality=1","Fish;Fish_OnlyNight","","0.17",False
+"Fish_Purple_Damselfish","紫雀鲷鱼","Item","Quality=2","Fish;Fish_OnlyNight","","0.22",False
+"Fish_Redfin_Flamefish","粉鳍火焰鱼","Item","Quality=994","Fish;Fish_OnlyNight;Fish_OnlyRainDay;Fish_Special","","0.55",False
+"Fish_Redfin_Snapper","红鳍鲷鱼","Item","Quality=992","Fish","","0.71",False
+"Fish_Red_Banded_Fish","红九间鱼","Item","Quality=2","Fish;Fish_OnlyDay","","0.17",False
+"Fish_Red_Goldfish","红金鱼","Item","Quality=1","Fish;Fish_OnlyDay","","0.22",False
+"Fish_Red_Grouper","大眼红鱼","Item","Quality=3","Fish;Fish_Special;Fish_OnlySunDay","","1",False
+"Fish_Red_Spotted_Grouper","红斑鱼","Item","Quality=995","Fish;Fish_OnlyNight;Fish_OnlyStorm;Fish_Special","","0.89",False
+"Fish_White_Angelfish","白燕鱼","Item","Quality=992","Fish;Fish_OnlyNight;Fish_OnlySunDay;Fish_Special","","0.28",False
+"Fish_White_Cod","大头金鱼","Item","Quality=1","Fish","","0.71",False
+"Fish_White_Perch","白扁鱼","Item","Quality=2","Fish;Fish_OnlyRainDay","","0.77",False
+"Fish_Yellow_Green_Snapper","黄绿鲷","Item","Quality=994","Fish;Fish_OnlyNight;Fish_OnlySunDay;Fish_Special","","0.77",False
+"Fish_Yellow_Porcupinefish","绿刺豚","Item","Quality=2","Fish;Fish_Special","","0.89",False
+"BP_SHT_TOZ66_Fire","蓝图：TOZ-66龙息","Item","Quality=7","Formula;Formula_Blueprint","","0.1",False
+"PST_Glick_Space","空间格力克","Item","Quality=7","Weapon;Gun;GunType_PST;Western;Repairable","Muzzle;Tec;Mag;Special","0.65",True
+"Backpack_FC","高手背包","Item","Quality=6","Backpack;Equipment;Special;Repairable;LockInDemo;ShowCase","","2.95",False
+"ArtichokeFloret","洋蓟瓣","Item","Quality=95","Bait","","0.3",False
+"CornKernel","玉米粒","Item","Quality=95","Bait","","0.3",False
+"DicedMango","芒果丁","Item","Quality=95","Bait","","0.3",False
+"Earthworm","蚯蚓","Item","Quality=1","Bait;Earthworm","","0.3",False
+"GrapeGrain","葡萄粒","Item","Quality=95","Bait","","0.3",False
+"Helmat_PeakedCap","鸭舌帽","Item","Quality=5","Helmat;Equipment;Special;DecorateEquipment;Repairable;ShowCase","","0.22",False
+"ArmorLV5_3","五级重型防弹衣","Item","Quality=5","Armor;Equipment;Repairable;ShowCase","","8.57",False
+"ArmorLV4_3","四级重型防弹衣","Item","Quality=4","Armor;Equipment;Repairable","","6.66",False
+"ArmorLV3_2","三级重型防弹衣","Item","Quality=3","Armor;Equipment;Repairable","","6.33",False
+"ArmorLV4_2","四级作战防弹衣","Item","Quality=4","Armor;Equipment;Western;Repairable","","3.78",False
+"ArmorLV5_2","五级作战防弹衣","Item","Quality=5","Armor;Equipment;Western;Repairable;ShowCase","","7.9",False
+"ArmorLV3_3","三级作战防弹衣","Item","Quality=3","Armor;Equipment;Western;Repairable","","5.19",False
+"HelmatLV1_2","坦克头盔","Item","Quality=1","Helmat;Equipment;Repairable","","0.4",False
+"HelmatLV2_2","二级轻型头盔","Item","Quality=2","Helmat;Equipment;Repairable","","1.13",False
+"HelmatLV3_2","三级轻型头盔","Item","Quality=3","Helmat;Equipment;Repairable","","1.5",False
+"HelmatLV3_UN","维和头盔","Item","Quality=3","Helmat;Equipment;Western;Repairable","","1.38",False
+"HelmatLV4_2","四级防弹头盔","Item","Quality=4","Helmat;Equipment;Western;Repairable","","1.66",False
+"HelmatLV5_1Hear","五级轻型头盔","Item","Quality=5","Helmat;Equipment;Repairable;ShowCase","","2.18",False
+"HelmatLV5_2","五级作战头盔","Item","Quality=5","Helmat;Equipment;Western;Repairable;ShowCase","","2.76",False
+"Key_HiddenWarehouse_Cellar_Fork","地窖岔路钥匙","Item","Quality=5","Key","","0.2",False
+"Key_Defense_System","防空系统密钥","Item","Quality=7","SpecialKey;Key;LockInDemo;Special","","0.2",False
+"Grenade_SpaceBoss","???","Item","Quality=9","Special;DestroyOnLootBox","","0.1",False
+"Grenade_SpaceBoss_2","???","Item","Quality=9","Special;DestroyOnLootBox","","0.1",False
+"FishingBait","鱼饵","Item","Quality=2","Bait","","0.3",False
+"BP_ElecGrenade","蓝图：电击手雷","Item","Quality=1","Formula;Formula_Blueprint","","0.1",False
+"BP_FireGrenade","蓝图：燃烧弹","Item","Quality=1","Formula;Formula_Blueprint","","0.1",False
+"BP_ToxGrenade","蓝图：毒雾弹","Item","Quality=1","Formula;Formula_Blueprint","","0.1",False
+"Aquarium","水族箱","Item","Quality=2","Special","GPU_Slot_01;GPU_Slot_02;GPU_Slot_03;GPU_Slot_04;GPU_Slot_05;GPU_Slot_06;GPU_Slot_07;GPU_Slot_08;GPU_Slot_09;GPU_Slot_10;GPU_Slot_11;GPU_Slot_12","1.5",False
+"BP_BR_Storm_Space","蓝图：风暴枪","Item","Quality=7","Formula;Formula_Blueprint","","0.1",False
+"Formula_FishingBait","配方：鱼饵","Item","Quality=99","Formula;Formula_Blueprint","","0.2",False
+"BP_Bullet_PWL_L","蓝图：大型能量弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"Bullet_PWS_H","强化小能量弹","Item","Quality=9","Bullet","","0.01",False
+"ArmorLV1StormProtection","风暴工作服","Item","Quality=3","Armor;Equipment;Special;Repairable","","4.9",False
+"Quest_Blueprint_ShipSpace","神秘飞船图纸","Item","Quality=4","Quest","","0.2",False
+"BlueCube","蓝色方块","Item","Quality=3","Special;SoulCube","","0",False
+"Backpack_Cubbe","方块收集装置","Item","Quality=7","Backpack;Equipment;Special;Repairable;ShowCase","SoulCube","3.95",False
+"BP_FishingRod_LV2","蓝图：好钓竿","Item","Quality=6","Formula;Formula_Blueprint","","0.1",False
+"BP_FishingRod_LV3","蓝图：厉害钓竿","Item","Quality=6","Formula;Formula_Blueprint","","0.1",False
+"Key_JLab_MiniGameCartriage","J-Lab放映室钥匙","Item","Quality=5","Key;LockInDemo","","0.2",False
+"fiber_Lv2","高级有机纤维","Item","Quality=3","Tool;Material","","0.24",False
+"fiber_Lv3","顶级有机纤维","Item","Quality=4","Tool;Material","","0.28",False
+"Knife_01_Blade","小直刀","Item","Quality=2","Weapon;MeleeWeapon;DontDropOnDeadInSlot;Special","","0.5",False
+"Knife_02_Short","木柄短刀","Item","Quality=1","Weapon;MeleeWeapon;DontDropOnDeadInSlot;Special","","0.55",False
+"Knife_03_Knuckle","指虎刀","Item","Quality=5","Weapon;MeleeWeapon;DontDropOnDeadInSlot;Special","Gem","0.4",False
+"Knife_04_Karambit","爪刀","Item","Quality=6","Weapon;MeleeWeapon;DontDropOnDeadInSlot;Special","Gem","0.38",False
+"Knife_06_Gurkhakukri","廓尔喀弯刀","Item","Quality=4","Weapon;MeleeWeapon;DontDropOnDeadInSlot;Special","Gem","0.88",False
+"Knife_07_Bayonet","战术刺刀","Item","Quality=1","Weapon;MeleeWeapon;DontDropOnDeadInSlot;Special","","0.53",False
+"KnifeBox","战术刀具箱","Item","Quality=5","Luxury;Special","","27.02",False
+"Formula_KnifeBox","配方：战术刀具箱","Item","Quality=99","Formula;Formula_Blueprint","","0.1",False
+"CandyCan","自制糖果","Item","Quality=3","Food","","0.44",False
+"Candy","棒棒糖","Item","Quality=1","Food","","0.05",False
+"PeaceStar","和平星","Item","Quality=5","Gem;Luxury;Special","","0.29",False
+"FakePeaceStar","和平星","Item","Quality=1","Luxury;Special","","0.29",False
+"GunPowderLv5","高级火药","Item","Quality=995","Special","","0.003",False
+"BP_Bullet_AR_Piercing6","蓝图：AR-特种穿甲弹","Item","Quality=0","Formula;Formula_Blueprint","","0.1",False
+"BP_Bullet_BR_Piercing6","蓝图：L-特种穿甲弹","Item","Quality=0","Formula;Formula_Blueprint","","0.1",False
+"BP_Bullet_MAG_Piercing6","蓝图：MAG-特种穿甲弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Bullet_SHT_Break","蓝图：特种霰弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Bullet_SMG_Break","蓝图：S-特种弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Bullet_SNP_Piercing6","特种穿甲狙击弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"Key_Farm_NorthFactoryRoom","北厂区小屋钥匙","Item","Quality=3","Key","","0.2",False
+"GunPowder_Blue","罐装火药","Item","Quality=3","Special","","0.45",False
+"GunPowder_Green","罐装火药","Item","Quality=3","Special","","0.45",False
+"GunPowder_Red","罐装火药","Item","Quality=4","Special","","0.45",False
+"BP_Bullet_SNP_Piercing2","蓝图：穿甲狙击弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Bullet_AR_Piercing3","蓝图：AR-穿甲弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Bullet_AR_Piercing5","蓝图：AR-高级穿甲弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Bullet_BR_Piercing3","蓝图：L-穿甲弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Bullet_BR_Piercing5","蓝图：L-高级穿甲弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Bullet_MAG_Piercing2","蓝图：MAG-穿甲弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Bullet_MAG_Piercing4","蓝图：MAG-高级穿甲弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Bullet_SHT_Piercing3","蓝图：穿甲霰弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Bullet_SHT_Piercing5","蓝图：高级穿甲霰弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Bullet_SMG_Piercing3","蓝图：S-穿甲弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Bullet_SMG_Piercing5","蓝图：S-高级穿甲弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Bullet_SNP_Piercing4","蓝图：高级穿甲狙击弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"SaltedFish","战术咸鱼","Item","Quality=6","MeleeWeapon;DontDropOnDeadInSlot;Special","Gem;Gem1","0.7",False
+"ButcherKnife","猪肉刀","Item","Quality=5","Weapon;MeleeWeapon;DontDropOnDeadInSlot","","2.15",False
+"SMG_ArcadeGun_Normal","玩具枪","Item","Quality=9","Weapon;Gun;GunType_SMG;Western;Repairable;Special;LockInDemo","Special","0.8",True
+"Formula_Cola","配方：可乐","Item","Quality=9","Formula;Formula_Blueprint","","0.2",False
+"HelmatLV1StormProtection","风暴工作头盔","Item","Quality=3","Helmat;Equipment;Special;Repairable","","1.9",False
+"Quest_DefenceShield_Text","防御力场操作说明","Item","Quality=4","Quest","","0.2",False
+"BP_ArmorLV5","蓝图：五级防弹衣","Item","Quality=7","Formula;Formula_Blueprint","","0.1",False
+"BP_ArmorLV5StormProtection","蓝图：空间防护服终极版","Item","Quality=7","Formula;Formula_Blueprint","","0.1",False
+"BP_ArmorLV5_2","蓝图：五级作战防弹衣","Item","Quality=7","Formula;Formula_Blueprint","","0.1",False
+"BP_ArmorLV5_3","蓝图：五级重型防弹衣","Item","Quality=7","Formula;Formula_Blueprint","","0.1",False
+"BP_ArmorLV6","蓝图：六级防弹衣","Item","Quality=7","Formula;Formula_Blueprint","","0.1",False
+"BP_BackpackLV5","蓝图：行军背包MAX","Item","Quality=7","Formula;Formula_Blueprint","","0.1",False
+"BP_HelmatLV5","蓝图：SCIFI面罩","Item","Quality=7","Formula;Formula_Blueprint","","0.1",False
+"BP_HelmatLV5StormProtection","蓝图：空间防护头盔最终版","Item","Quality=7","Formula;Formula_Blueprint","","0.1",False
+"BP_HelmatLV5_1Hear","蓝图：五级轻型头盔","Item","Quality=7","Formula;Formula_Blueprint","","0.1",False
+"BP_HelmatLV5_2","蓝图：五级作战头盔","Item","Quality=7","Formula;Formula_Blueprint","","0.1",False
+"BP_HelmatLV6","蓝图：神之电焊头","Item","Quality=7","Formula;Formula_Blueprint","","0.1",False
+"Key_Farm_Nursing_Computer","疗养院机房钥匙","Item","Quality=2","Key","","0.2",False
+"Key_Farm_Nursing_Restaurant","疗养院餐厅钥匙","Item","Quality=3","Key","","0.2",False
+"Key_Farm_Nursing_Room_1","疗养院房间钥匙-1","Item","Quality=2","Key","","0.2",False
+"Key_Farm_Nursing_Room_2","疗养院房间钥匙-2","Item","Quality=3","Key","","0.2",False
+"Accelerator","加速器","Item","Quality=3","JLab","","2.2",False
+"ConcentratedSlurry","浓缩浆质","Item","Quality=9","Special","","1.5",False
+"CrystalBattery","晶体电池","Item","Quality=999","Special","","1.5",False
+"CrystalFiltrationUnit","晶体过滤单元","Item","Quality=2","JLab","","1.2",False
+"CrystalBooster","晶体增压器","Item","Quality=2","JLab","","1.8",False
+"BulkSpaceCrystal","大块空间晶体","Item","Quality=9","Special","","1.5",False
+"SpaceEye","风暴眼","Item","Quality=9","Special","","0.2",False
+"Formula_ConcentratedSlurry","配方：浓缩浆质","Item","Quality=9","Formula;Formula_Blueprint","","0.2",False
+"AR_MF_Poison","MF-毒液","Item","Quality=9","Weapon;Gun;GunType_AR;Western;Repairable","Scope;Muzzle;Grip;Stock;Tec;Mag","3.85",True
+"EGun_Magic_Red","???","Item","Quality=9","Weapon;Gun;DestroyOnLootBox","","1.82",True
+"BP_AR_MF_Poison","蓝图：MF-毒液","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"CarBattery","汽车电池","Item","Quality=5","Tool","","18.46",False
+"RedEye","???","Item","Quality=2","Special;DestroyInBase","","0.25",False
+"Splint","骨夹板","Item","Quality=1","Medic;Healing;AdvancedDebuffMode","","0.3",False
+"SplintAdvanced","高级骨夹板","Item","Quality=3","Medic;Healing;AdvancedDebuffMode","","0.8",False
+"SurgicalKit","手术包","Item","Quality=3","Medic;Healing;AdvancedDebuffMode","","0.5",False
+"SurgicalKitL","增强手术包","Item","Quality=4","Medic;Healing;AdvancedDebuffMode","","1",False
+"Injection_BleedResist","止血针","Item","Quality=2","Injector;Medic","","0.21",False
+"SmallAxe","斧子","Item","Quality=1","Weapon;MeleeWeapon;DontDropOnDeadInSlot","","0.96",False
+"Armor_Football_1","休闲套装","Item","Quality=9","Armor;Equipment;Repairable;ShowCase","","0.7",False
+"Armor_Football_2","运动背心","Item","Quality=9","Armor;Equipment;Repairable;ShowCase","","0.4",False
+"FackMask_Football_Glass","金丝眼镜","Item","Quality=9","FaceMask;Equipment;DecorateEquipment;ShowCase","","0.05",False
+"HeadsetLV2","橘子耳机","Item","Quality=4","Headset;Equipment","","0.48",False
+"GoldBadge","纯金徽章","Item","Quality=6","Luxury;Gem","","2.38",False
+"Crown","皇冠","Item","Quality=7","Luxury;Helmat;DecorateEquipment;ShowCase","","21.66",False
+"ToteBag","手提袋","Item","Quality=4","Luxury;Daily;NotNested;ShowCase","AnyThing","0.24",False
+"MoonShine","灵魂私酒","Item","Quality=6","Food;Drink;ShowCase","","0.78",False
+"ShitBall","粪球","Item","Quality=1","Shit","","0.2",False
+"EGun_AR_Storm_Virus","???","Item","Quality=9","Weapon;Gun;DestroyOnLootBox","","4",True
+"Kazoo","卡祖笛","Item","Quality=3","Luxury","","0.15",False
+"SHT_Candy_Ghost","糖果枪","Item","Quality=9","Weapon;Gun;GunType_SHT;Special;Repairable","Scope;Tec;Special","2.04",True
+"Helmat_PumpkinLight","南瓜灯","Item","Quality=3","Helmat;Equipment;DecorateEquipment;Special;Repairable;Food;ShowCase","","0.44",False
+"Bullet_Candy_Ghost","糖豆子弹","Item","Quality=9","Bullet;Special","","0.01",False
+"PsychicSubstance","灵能物质","Item","Quality=4","Special","","0",False
+"SHT_TOZ106_Ghost","灵能枪","Item","Quality=9","Weapon;Gun;GunType_SHT;Special;Repairable","Scope;Muzzle;Grip;Stock;Tec","2.5",True
+"BP_Bullet_Candy_Ghost","蓝图：糖豆子弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"ToyBell","玩具铃铛","Item","Quality=4","Luxury","","0.61",False
+"BP_SHT_Candy_Ghost","蓝图：糖果枪","Item","Quality=3","Formula;Formula_Blueprint","","0.1",False
+"BP_SHT_TOZ106_Ghost","蓝图：灵能枪","Item","Quality=3","Formula;Formula_Blueprint","","0.1",False
+"GhostBat","灵能棍","Item","Quality=9","Weapon;MeleeWeapon;DontDropOnDeadInSlot;Special;DestroyOnLootBox","","1.67",False
+"Backpack_Pumpkin_Jack","杰克背包","Item","Quality=4","Backpack;Equipment;DecorateEquipment;Special;Repairable;ShowCase","","0.22",False
+"BP_Backpack_Pumpkin_Jack","蓝图：杰克背包","Item","Quality=3","Formula;Formula_Blueprint","","0.1",False
+"BP_Helmat_PumpkinLight","蓝图：南瓜灯","Item","Quality=3","Formula;Formula_Blueprint","","0.1",False
+"Quest_Camera_Jeff","杰夫的照相机","Item","Quality=4","Quest","","1.4",False
+"CoinBlade","铜钱剑","Item","Quality=9","Weapon;MeleeWeapon;DontDropOnDeadInSlot;Special","","0.66",False
+"BP_CoinBlade","蓝图：铜钱剑","Item","Quality=5","Formula;Formula_Blueprint","","0",False
+"Helmat_WitchHat","巫师帽","Item","Quality=9","Helmat;Equipment;DecorateEquipment;Special;Repairable;ShowCase","","0.51",False
+"Armor_WitchCloth","巫师服","Item","Quality=9","Armor;Equipment;DecorateEquipment;Special;Repairable;ShowCase","","1.97",False
+"Wand","烧火棍","Item","Quality=9","Weapon;MeleeWeapon;DontDropOnDeadInSlot;Special","Gem","0.71",False
+"GhostBat_Player","灵能棍","Item","Quality=9","Weapon;MeleeWeapon;DontDropOnDeadInSlot;Special","","1.67",False
+"Totem_GhostResist","护身符","Item","Quality=9","Totem;DontDropOnDeadInSlot;Special","","0.3",False
+"AnimalWeapon_StormClimb","空手","Item","Quality=9","Weapon;MeleeWeapon;DestroyOnLootBox","Gem","3",False
+"GiantSwordFish","大剑鱼","Item","Quality=6","MeleeWeapon;DontDropOnDeadInSlot;Special","Gem;Gem1","0.7",False
+"DarkCarrot","黑萝卜","Item","Quality=9","Food","","0.16",False
+"Formula_DarkCarrot","配方：黑萝卜","Item","Quality=9","Formula;Formula_Blueprint","","0.2",False
+"MoYuToy","阿鸭","Item","Quality=4","Collection;ShowCase","","0.23",False
+"AR_MK47_Normal","MK-47","Item","Quality=5","Weapon;Gun;GunType_AR;Repairable","Scope;Muzzle;Grip;Stock;Tec;Mag","3.22",True
+"AR_RPD_Normal","RPD","Item","Quality=5","Weapon;Gun;GunType_AR;Repairable","Scope;Muzzle;Grip;Stock;Tec;Special","7.5",True
+"Helmat_Cone","雪糕筒","Item","Quality=91","Helmat;Equipment;Repairable","","0.71",False
+"ARR_CrossBow_Normal","十字弩","Item","Quality=9","Weapon;Gun;GunType_ARR;Repairable","","2.11",True
+"Special_Energy_CubeGun_1","方块枪智能模组","Item","Quality=95","Accessory;Special;SpecialAcc;Acc_CubeGun","","0.31",False
+"Special_AR_AUG_1","StG 77半自动模组","Item","Quality=94","Accessory;Special;SpecialAcc;Acc_Aug","","0.14",False
+"Special_BR_SKS_1","SKS-45精确模组","Item","Quality=95","Accessory;Special;SpecialAcc;Acc_SKS","","0.11",False
+"Special_PST_Glick_1","格力克三连发模组","Item","Quality=94","Accessory;Special;SpecialAcc;Acc_Glick","","0.16",False
+"Special_SMG_ArcadeGun_1","玩具枪伤害模组","Item","Quality=95","Accessory;Special;SpecialAcc;Acc_ArcadeGun","","0.36",False
+"Special_SMG_PP19Bizon_1","Bizon-2霰弹化模组","Item","Quality=95","Accessory;Special;SpecialAcc;Acc_PP19Bizon","","0.23",False
+"Special_SNP_Mosin_1","Mosin-Nagant两脚架模组","Item","Quality=94","Accessory;Special;SpecialAcc;Acc_Mosin","","0.76",False
+"Special_BR_M14_1","M14全自动模组","Item","Quality=95","Accessory;Special;SpecialAcc;Acc_M14","","0.41",False
+"ARR_AHBow_Ice","冰原反曲弓","Item","Quality=9","Weapon;Gun;GunType_ARR;Repairable","Special","1.96",True
+"ARR_AHBow_Normal","反曲弓","Item","Quality=9","Weapon;Gun;GunType_ARR;Repairable","Special","1.77",True
+"AR_RPD_Ice","RPD-凛冬","Item","Quality=9","Weapon;Gun;GunType_AR;Repairable","Scope;Muzzle;Grip;Stock;Tec;Special","7.5",True
+"RKT_SnowGun_Ice","雪球枪","Item","Quality=9","Weapon;Gun;GunType_SHT;Special;Repairable","Scope;Tec;Special","2.24",True
+"SMG_SR3M_Ice","霜冻SR-3M","Item","Quality=9","Weapon;Gun;GunType_SMG;Repairable;LockInDemo","Muzzle;Stock;Tec;Mag","2.7",True
+"IceBlade","寒冰剑","Item","Quality=9","Weapon;MeleeWeapon;DontDropOnDeadInSlot;Special;Bullet","Gem","1.26",False
+"Bullet_Snow_Ice","雪球子弹","Item","Quality=9","Bullet;Special","","0.01",False
+"Special_SHT_Candy_1","糖果枪多发模组","Item","Quality=93","Accessory;Special;SpecialAcc;Acc_Candy","","0.28",False
+"Special_ARR_AHBow_1","反曲弓齐发模组","Item","Quality=95","Accessory;Special;SpecialAcc;Acc_AHBow","","0.65",False
+"ArmorLV1_Snow","棉袄","Item","Quality=1","Armor;Equipment;SnowLand;Special;Repairable","","2.29",False
+"ArmorLV2_Snow","二级雪地防弹衣","Item","Quality=2","Armor;Equipment;SnowLand;Special;Repairable","","2.9",False
+"ArmorLV3_Snow","三级雪地防弹衣","Item","Quality=3","Armor;Equipment;SnowLand;Special;Repairable","","5.73",False
+"ArmorLV4_Snow","四级雪地防弹衣","Item","Quality=4","Armor;Equipment;SnowLand;Special;Repairable","","4.41",False
+"ArmorLV4_SnowBoss","防冻装甲","Item","Quality=95","Armor;Equipment;Special;Repairable;ShowCase","Special1;Special2","6.66",False
+"HelmatLV1_Snow","毛帽","Item","Quality=1","Helmat;Equipment;SnowLand;Special;Repairable","","0.74",False
+"HelmatLV2_Snow","二级雪地头盔","Item","Quality=2","Helmat;Equipment;SnowLand;Special;Repairable","","1.56",False
+"HelmatLV3_Snow","三级雪地头盔","Item","Quality=3","Helmat;Equipment;SnowLand;Special;Repairable","","2.04",False
+"HelmatLV4_Snow","四级雪地头盔","Item","Quality=4","Helmat;Equipment;SnowLand;Special;Repairable","","2.29",False
+"HelmatLV4_SnowBoss","抗冻头盔","Item","Quality=95","Helmat;Equipment;Western;Special;Repairable;ShowCase","","1.66",False
+"BP_ARR_AHBow_Ice","蓝图：冰原反曲弓","Item","Quality=3","Formula;Formula_Blueprint","","0.1",False
+"BP_ARR_AHBow_Normal","蓝图：反曲弓","Item","Quality=3","Formula;Formula_Blueprint","","0.1",False
+"BP_ARR_CrossBow_Normal","蓝图：十字弩","Item","Quality=3","Formula;Formula_Blueprint","","0.1",False
+"BP_AR_MK47_Normal","蓝图：MK-47","Item","Quality=3","Formula;Formula_Blueprint","","0.1",False
+"BP_AR_RPD_Ice","蓝图：RPD-凛冬","Item","Quality=3","Formula;Formula_Blueprint","","0.1",False
+"BP_AR_RPD_Normal","蓝图：RPD","Item","Quality=3","Formula;Formula_Blueprint","","0.1",False
+"BP_IceBlade","蓝图：寒冰剑","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_RKT_SnowGun_Ice","蓝图：雪球枪","Item","Quality=3","Formula;Formula_Blueprint","","0.1",False
+"BP_SMG_SR3M_Ice","蓝图：霜冻SR-3M","Item","Quality=3","Formula;Formula_Blueprint","","0.1",False
+"BP_Bullet_Snow_Ice","蓝图：雪球子弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_ArmorLV1_Snow","蓝图：棉袄","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_ArmorLV2_Snow","蓝图：二级雪地防弹衣","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_ArmorLV3_Snow","蓝图：三级雪地防弹衣","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_ArmorLV4_Snow","蓝图：四级雪地防弹衣","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_ArmorLV4_SnowBoss","蓝图：防冻装甲","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_HelmatLV1_Snow","蓝图：毛帽","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_HelmatLV2_Snow","蓝图：二级雪地头盔","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_HelmatLV3_Snow","蓝图：三级雪地头盔","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_HelmatLV4_Snow","蓝图：四级雪地头盔","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_HelmatLV4_SnowBoss","蓝图：抗冻头盔","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Special_ARR_AHBow_1","蓝图：反曲弓齐发模组","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Special_AR_AUG_1","蓝图：StG 77半自动模组","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Special_BR_M14_1","蓝图：M14全自动模组","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Special_BR_SKS_1","蓝图：SKS-45精确模组","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Special_Energy_CubeGun_1","蓝图：方块枪智能模组","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Special_PST_Glick_1","蓝图：格力克三连发模组","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Special_SHT_Candy_1","蓝图：糖果枪多发模组","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Special_SMG_ArcadeGun_1","蓝图：玩具枪伤害模组","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Special_SMG_PP19Bizon_1","蓝图：Bizon-2霰弹化模组","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_Special_SNP_Mosin_1","蓝图：Mosin-Nagant两脚架","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"Pelt","毛皮","Item","Quality=92","Tool;Pelt","","0.2",False
+"Pelt_Lv2","高级毛皮","Item","Quality=93","Tool;Pelt","","0.2",False
+"Pelt_Lv3","顶级毛皮","Item","Quality=95","Tool;Pelt","","0.2",False
+"IceCrystal","冰霜结晶","Item","Quality=9","Special","","0.5",False
+"SnowBall","雪球","Item","Quality=9","Bullet;Special;SnowBall","","0.2",False
+"SnowLandTicket","零度挑战船票","Item","Quality=5","SpecialKey;Key;LockInDemo","","0.1",False
+"SHT_SnowBoss_Ice","BSG-I","Item","Quality=9","Weapon;Gun;GunType_SHT;Special;Repairable","Tec;Mag;Special","2.64",True
+"SHT_SnowBoss_Fire","BSG-F","Item","Quality=9","Weapon;Gun;GunType_SHT;Special;Repairable","Tec;Mag;Special","2.64",True
+"AtomicClock","原子钟","Item","Quality=96","Electric;Computer;JLab","","3.12",False
+"Matryoshka_1","套娃","Item","Quality=96","Daily;Matryoshka_1","Matryoshka","2.6",False
+"Matryoshka_2","套娃","Item","Quality=96","Daily;Matryoshka_1","Matryoshka","2.6",False
+"Matryoshka_3","套娃","Item","Quality=96","Daily;Matryoshka_1","Matryoshka","2.6",False
+"Matryoshka_4","套娃","Item","Quality=96","Daily;Matryoshka_1","Matryoshka","2.6",False
+"Matryoshka_5","套娃","Item","Quality=96","Daily;Matryoshka_1","","2.6",False
+"ArmorLV3StormProtection","三级风暴工作服","Item","Quality=4","Armor;Equipment;Special;Repairable","","6.7",False
+"AR_MMG_Ice","MMG-冰锋","Item","Quality=9","Weapon;Gun;GunType_AR;Western;Repairable","Scope;Muzzle;Stock;Tec;Mag","3.1",True
+"BP_Key_MysteryZ","蓝图：神秘钥匙Z","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_AR_MMG_Ice","蓝图：MMG-冰锋","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"Key_SnowChallenge_TEU","集装箱钥匙","Item","Quality=9","Key;Special","","0.2",False
+"IceGrenade","寒霜弹","Item","Quality=4","Explosive","","0.53",False
+"ArmorLV3_Black","三级防弹衣","Item","Quality=93","Armor;Equipment;Western;Special;Repairable","","3.57",False
+"HelmatLV2_Black","煤球头套","Item","Quality=92","Helmat;Equipment;Special;Repairable;ShowCase","","0.57",False
+"Special_AR_RPD_1","RPD射速模组","Item","Quality=95","Accessory;Special;SpecialAcc;Acc_RPD","","0.38",False
+"BP_Special_AR_RPD_1","蓝图：RPD射速模组","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"FrostbiteOintment","冻伤膏","Item","Quality=4","Medic","","0.32",False
+"Key_JLab_StormZone","实验室传送区钥匙","Item","Quality=9","Key;Special","","0.2",False
+"Bullet_Rocket_H","火箭弹 Lv2","Item","Quality=7","Bullet","","0.8",False
+"EGun_Turret_MG","机枪炮台","Item","Quality=9","Weapon;Gun;DestroyOnLootBox","Tec","4",True
+"BaseDeco_Test","基地装饰：新年","Item","Quality=2","Base_Deco","","0.11",False
+"BaseWallPaper_Test","壁纸：温馨","Item","Quality=2","Base_WallPaper","","0.11",False
+"BaseDeco_Halloween","基地装饰：南瓜","Item","Quality=2","Base_Deco","","0.11",False
+"BaseWallPaper_White","壁纸：JLab","Item","Quality=2","Base_WallPaper","","0.11",False
+"Helmat_Killa","Maska-1SCh KE","Item","Quality=9","Helmat;Equipment;Western;Repairable;Special;ShowCase","","2.14",False
+"Helmat_Tagilla",""UBEY"","Item","Quality=9","Helmat;Equipment;Western;Repairable;Special;ShowCase","","2.14",False
+"ArmorLV5_Killa","6B13 Killa","Item","Quality=9","Armor;Equipment;Repairable;ShowCase","","8.57",False
+"ArmorLV5_Tagilla","AVS TE","Item","Quality=9","Armor;Equipment;Western;Repairable;ShowCase","","7.9",False
+"Hammer_Tagilla","Superfors DB 2020","Item","Quality=9","MeleeWeapon;DontDropOnDeadInSlot;DestroyOnLootBox","","6.67",False
+"Figurine_Killa","Killa模型","Item","Quality=5","Collection;ShowCase","","0.46",False
+"Figurine_Tagilla","Tagilla模型","Item","Quality=5","Collection;ShowCase","","0.44",False
+"SHT_AA12_Normal","AA-12","Item","Quality=9","Weapon;Gun;GunType_SHT;Special;Repairable","Scope;Muzzle;Grip;Tec;Mag","2.5",True
+"Helmat_Tagilla_Basaka",""ZABEY"","Item","Quality=9","Helmat;Equipment;Western;Repairable;Special;ShowCase","","2.14",False
+"BaseWallPaper_NewYear","壁纸：新年","Item","Quality=2","Base_WallPaper","","0.11",False
+"BaseWallPaper_Rock","壁纸：岩石","Item","Quality=2","Base_WallPaper","","0.11",False
+"BaseWallPaper_Warehouse","壁纸：仓库","Item","Quality=2","Base_WallPaper","","0.11",False
+"BaseDeco_Snow","基地装饰：雪","Item","Quality=2","Base_Deco","","0.11",False
+"BoomCar","炸弹小车","Item","Quality=6","Explosive;Special","","0.21",False
+"Shit_Gold","金粑粑","Item","Quality=999","Shit;ShowCase;Special","","1.1",False
+"Quest_633_FireWork","烟花","Item","Quality=3","Quest;Special","","1.88",False
+"Hammer_Tagilla_Player","Superfors DB 2020","Item","Quality=9","MeleeWeapon;DontDropOnDeadInSlot","","6.67",False
+"NM_NMGun_Elec","纳米枪","Item","Quality=9","Weapon;Gun;GunType_PST;Western;Repairable","Tec;Special","0.65",True
+"Ticket_SnowMilitaryBase","实验区船票","Item","Quality=9","SpecialKey;Key;LockInDemo","","0.1",False
+"Special_NM_NMGun_1","生物纳米机器配件","Item","Quality=95","Accessory;Special;SpecialAcc;Acc_NMGun","","0.55",False
+"Quest_Letter_EquipmentMercent 1","老朋友的信","Item","Quality=2","Quest","","0.2",False
+"Injection_Tagilla","Tagilla药剂","Item","Quality=3","Injector;Medic;Special","","0.2",False
+"Injection_Tagilla_Basaka","米诺陶药剂","Item","Quality=3","Injector;Medic;Special","","0.2",False
+"HackerDevice","傻瓜入侵装置","Item","Quality=9","Electric;Special","","0.31",False
+"Information_Maze","迷宫情报","Item","Quality=7","Special","","0.11",False
+"PrinterHotend","打印机热端","Item","Quality=5","Luxury","","0.26",False
+"Quest_613_JlabEmployeeList","移动硬盘：J-lab员工档案","Item","Quality=2","Quest","","0.2",False
+"Quest_616_ShippingList","运输清单","Item","Quality=2","Quest","","0.2",False
+"Quest_641_VidaNote","跟踪笔记","Item","Quality=2","Quest","","0.2",False
+"Quest_654_BluePaperBox","蓝色纸箱","Item","Quality=9","Quest","","4.67",False
+"Quest_654_InformationCodeT","移动硬盘：代号T","Item","Quality=2","Quest","","0.2",False
+"Quest_656_TradingRecords","交易记录","Item","Quality=2","Quest","","0.2",False
+"Quest_657_BlueBall","蓝色圆球","Item","Quality=3","Quest;Special;Gem_Armor_Fleeze;NotNested","","3.88",False
+"Quest_657_RedBall","红色圆球","Item","Quality=3","Quest;Special;Gem_Armor_Igny;NotNested","","3.88",False
+"Quest_671_FoPhoto","佛哥的照片","Item","Quality=2","Quest","","0.2",False
+"Key_Card_Maze","Labyrinth钥匙卡","Item","Quality=9","SpecialKey;Key;LockInDemo","","0.2",False
+"Key_SnowMilitary_SenorEngineer","工程师家门钥匙","Item","Quality=9","Key","","0.2",False
+"Quest_618_MicroCamera","小型摄像头","Item","Quality=4","Quest","","0.7",False
+"Key_Farm_Nursing_Toilet","疗养院厕所钥匙","Item","Quality=5","Key;LockInDemo","","0.2",False
+"ArmorLV4_Fleeze","弗里护甲","Item","Quality=9","Armor;Equipment;SnowLand;Special;Repairable;ShowCase","Special","4.41",False
+"ArmorLV4_Igny","伊格护甲","Item","Quality=9","Armor;Equipment;SnowLand;Special;Repairable;ShowCase","Special","4.41",False
+"HelmatLV4_Fleeze","弗里头盔","Item","Quality=9","Helmat;Equipment;SnowLand;Special;Repairable;ShowCase","","2.29",False
+"HelmatLV4_Igny","伊格头盔","Item","Quality=9","Helmat;Equipment;SnowLand;Special;Repairable;ShowCase","","2.29",False
+"ShitStick","屎棍","Item","Quality=9","Weapon;MeleeWeapon;DontDropOnDeadInSlot","","0.5",False
+"GoldDumbbell","黄金哑铃","Item","Quality=6","Daily;MeleeWeapon;DontDropOnDeadInSlot;Luxury;ShowCase","","46",False
+"CPU","中央处理器","Item","Quality=4","Electric;Computer","","0.41",False
+"RAM","内存条","Item","Quality=5","Electric;Computer;ShowCase","","0.3",False
+"SSD","M.2固态硬盘","Item","Quality=4","Computer;ShowCase","","0.33",False
+"GoldShit","金粑粑","Item","Quality=5","ShowCase;Shit","","8.8",False
+"AED","除颤仪","Item","Quality=5","Medic","","1.61",False
+"Ophthalmoscope","检眼镜","Item","Quality=4","Medic","","0.92",False
+"TankBattery","坦克电池","Item","Quality=6","Tool","","43.2",False
+"SHT_Saiga12_Normal","Saiga-12K","Item","Quality=9","Weapon;Gun;GunType_SHT;Special;Repairable","Scope;Muzzle","2.5",True
+"SHT_Saiga12_TagillaB","Saiga-12K Tagilla改","Item","Quality=9","Weapon;Gun;GunType_SHT;Special;Repairable","Scope;Muzzle","2.5",True
+"SMG_AK74_Tagilla","AK-74U Tagilla改","Item","Quality=9","Weapon;Gun;GunType_SMG;Repairable","","4.01",True
+"Bullet_NM_Normal","纳米子弹","Item","Quality=9","Bullet;Special","","0.05",False
+"AnimalWeapon_Bear","空手","Item","Quality=9","Weapon;MeleeWeapon;DestroyOnLootBox","Gem","3",False
+"AnimalWeapon_WolfKing_Ice","空手","Item","Quality=9","Weapon;MeleeWeapon;DestroyOnLootBox","Gem","3",False
+"Hammer_Tagilla_B","系链双刃斧","Item","Quality=9","MeleeWeapon;DontDropOnDeadInSlot;DestroyOnLootBox","","8.67",False
+"Hammer_Tagilla_B_Player","系链双刃斧","Item","Quality=9","MeleeWeapon;DontDropOnDeadInSlot","","8.67",False
+"3DMaterial","3D打印材料","Item","Quality=2","Material","","0.5",False
+"Quest_618_Card_Maze_Empty","原型钥匙卡","Item","Quality=9","Quest","","0.2",False
+"LightSaber","伞柄军刀","Item","Quality=9","Weapon;MeleeWeapon;DontDropOnDeadInSlot","Special","0.45",False
+"Armor_ColdProtect","抗寒工作服","Item","Quality=3","Armor;Equipment;Special;Repairable;LockInDemo","","4.5",False
+"Helmat_ColdProtect","抗寒工作头盔","Item","Quality=3","Helmat;Equipment;Special;Repairable;LockInDemo","","1.6",False
+"ArmorLV3ColdProtection","三级抗寒工作服","Item","Quality=4","Armor;Equipment;Special;Repairable;ShowCase","","6.7",False
+"Print_HelmatLV4_SnowBoss","设计图：抗冻头盔","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Print_ArmorLV4_SnowBoss","设计图：抗冻装甲","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Print_HelmatLV4_Snow","设计图：四级雪地头盔","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Print_ArmorLV4_Snow","设计图：四级雪地防弹衣","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Key_Maze_Interrogation","审讯室钥匙","Item","Quality=9","Key","","0.2",False
+"Key_Maze_IronGate","铁门钥匙","Item","Quality=9","Key","","0.2",False
+"Key_Maze_RestRoom","迷宫休息间钥匙","Item","Quality=9","SpecialKey;Key;LockInDemo;DestroyInBase;NotNested","","0.2",False
+"Special_NM_NMGun_2","纳米枪机械控制模块","Item","Quality=95","Accessory;Special;SpecialAcc;Acc_NMGun","","0.55",False
+"Print_Special_NM_NMGun_1","设计图：生物纳米机器配件","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"RussianBeard","大胡子","Item","Quality=9","FaceMask;Equipment;DecorateEquipment;Repairable;ShowCase","","0.15",False
+"Print_NM_NMGun_Elec","设计图：纳米枪","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Print_Bullet_NM_Normal","设计图：纳米子弹","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Print_ARR_AHBow_Ice","设计图：冰原反曲弓","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Print_ARR_AHBow_Normal","设计图：反曲弓","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Print_Bullet_ARR_Piercing2","蓝图：低级穿甲箭","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"Print_Bullet_ARR_Piercing4","蓝图：中级穿甲箭","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"Print_Special_ARR_AHBow_1","设计图：反曲弓齐发模组","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"EGun_SnowGun_Ice","???","Item","Quality=9","Weapon;Gun;DestroyOnLootBox","","4",True
+"Print_BoomCar","设计图：炸弹小车","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Print_LightSaber","设计图：伞柄军刀","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Print_RKT_SnowGun_Ice","设计图：雪球枪","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Print_SHT_AA12_Normal","设计图：AA-12","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Print_SHT_Saiga12_Normal","设计图：Saiga-12K","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Print_SNP_TecSniper_Elec","设计图：TS-128智能型狙击枪","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Print_Special_Melee_LightSaber_1","设计图：军刀刀反模组","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Print_Special_Poop_ShitGun_1","设计图：粑粑枪射程模组","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Print_Special_RKT_SnowGun_1","设计图：雪球枪强化模组","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Print_Special_SHT_SnowBoss_1","设计图：BSG集束模组","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Print_Special_SNP_TecSniper_1","设计图：TS-128脑机模组","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Special_Melee_LightSaber_1","军刀刀反模组","Item","Quality=95","Accessory;Special;SpecialAcc;Acc_LightSaber","","0.27",False
+"Special_Poop_ShitGun_1","粑粑枪射程模组","Item","Quality=93","Accessory;Special;SpecialAcc;Acc_ShitGun","","0.43",False
+"Special_RKT_SnowGun_1","雪球枪强化模组","Item","Quality=94","Accessory;Special;SpecialAcc;Acc_SnowGun","","0.54",False
+"Special_SHT_SnowBoss_1","BSG集束模组","Item","Quality=95","Accessory;Special;SpecialAcc;Acc_SnowBoss","","0.48",False
+"Special_SNP_TecSniper_1","TS-128脑机模组","Item","Quality=95","Accessory;Special;SpecialAcc;Acc_TecSniper","","0.52",False
+"SNP_TecSniper_Elec","TS-128智能型狙击枪","Item","Quality=9","Weapon;Gun;GunType_SNP;Special;Repairable","Tec;Special","3.88",True
+"Key_SnowMilitary_Villa","别墅钥匙","Item","Quality=9","SpecialKey;Key;LockInDemo;NotNested","","0.2",False
+"Key_SnowMilitary_StudyRoom","2号空间实验室钥匙","Item","Quality=4","Key","","0.2",False
+"Key_SnowMilitary_SpaceResearch","空间实验室钥匙","Item","Quality=4","Key","","0.2",False
+"Key_SnowMilitary_PresidentialSuite","总统套房钥匙","Item","Quality=3","Key","","0.2",False
+"Key_SnowMilitary_TankRoom","坦克房钥匙","Item","Quality=4","Key","","0.2",False
+"Key_SnowMilitary_HunterRoom","猎人家门钥匙","Item","Quality=9","Key","","0.2",False
+"Special_SHT_Hand_1","土制猎枪死神模组","Item","Quality=94","Accessory;Special;SpecialAcc;Acc_Hand","","0.41",False
+"Special_SMG_UZI_1","UZI精确射击模组","Item","Quality=93","Accessory;Special;SpecialAcc;Acc_UZI","","0.12",False
+"Special_SNP_Balett_1","M107机动化模组","Item","Quality=95","Accessory;Special;SpecialAcc;Acc_Balett","","0.07",False
+"Print_Special_SHT_Hand_1","设计图：土制猎枪死神模组","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Print_Special_SMG_UZI_1","设计图：UZI精确射击模组","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Print_Special_SNP_Balett_1","设计图：M107机动化模组","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Totem_WarmStone","暖石","Item","Quality=5","Totem;DontDropOnDeadInSlot","","0.5",False
+"BP_Totem_WarmStone","蓝图：暖石","Item","Quality=5","Formula;Formula_Blueprint","","0.1",False
+"Special_SNP_M700_1","M700特化模组","Item","Quality=95","Accessory;Special;SpecialAcc;Acc_M700","","0.05",False
+"Print_Special_SNP_M700_1","设计图：M700特化模组","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"MAG_ASh12_Normal","ASh-12","Item","Quality=6","Weapon;Gun;GunType_MAG;Repairable;LockInDemo","Scope;Muzzle;Grip;Tec;Mag","7.6",True
+"GreenBat","GreenBat锂电池","Item","Quality=4","Electric;Collection","","0.08",False
+"Wireless_Ming","无线模块","Item","Quality=5","Electric","","0.21",False
+"Shell","OFZ 30х160毫米炮弹","Item","Quality=5","Explosive","","0.839",False
+"SnowBallWithStone","雪球（威力加强版）","Item","Quality=9","Bullet;Special;SnowBall","","0.2",False
+"BP_MAG_ASh12_Normal","蓝图：ASh-12","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_SHT_AA12_Normal","蓝图：AA-12","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_SHT_Saiga12_Normal","蓝图：Saiga-12","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_IceGrenade","蓝图：寒霜弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"Formula_SnowBallWithStone","配方：雪球（威力加强版）","Item","Quality=9","Formula;Formula_Blueprint","","0.2",False
+"BlueEye","???","Item","Quality=2","Special;DestroyInBase","","0.25",False
+"EGun_Magic_Blue","???","Item","Quality=9","Weapon;Gun;DestroyOnLootBox","","1.82",True
+"Key_SnowMilitary_SmallControlRoom","小控制室钥匙","Item","Quality=5","Key","","0.2",False
+"ElecStick","电棍","Item","Quality=3","Weapon;MeleeWeapon;DontDropOnDeadInSlot","","0.88",False
+"Print_ElecStick","设计图：电棍","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Bullet_Poop_Gold","金粑粑弹","Item","Quality=9","Bullet","","0.088",False
+"BP_Bullet_Poop_Gold","蓝图：金粑粑弹","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"Figurine_Horse","小马雕像","Item","Quality=3","Collection;ShowCase","","0.67",False
+"Quest_1000_CollectionProof","大收藏家的证明","Item","Quality=9","Quest;ShowCase;Special","","2.6",False
+"Figurine_Lion","狮子雕像","Item","Quality=5","Collection;Luxury;ShowCase","","7.2",False
+"Helmat_HorseMask","小马头套","Item","Quality=2","Helmat;Equipment;DecorateEquipment;Repairable;ShowCase","","0.38",False
+"EGun_Magic_Ring_WhiteHorse","*Item_EGun_Magic_Ring_WhiteHorse*","Item","Quality=9","Weapon;Gun;DestroyOnLootBox","","4",True
+"Helmat_LionDance","狮头帽","Item","Quality=9","Helmat;Equipment;DecorateEquipment;Repairable;ShowCase","","1.25",False
+"Print_RKT_FireWork_Fire","设计图：烟花枪","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"RKT_FireWork_Fire","烟花枪","Item","Quality=9","Weapon;Gun;GunType_SHT;Special;Repairable","Scope;Tec","1.86",True
+"Print_Helmat_LionDance","设计图：狮头帽","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Bullet_FireWorks_Normal","烟花子弹","Item","Quality=9","Bullet;Element","","0.2",False
+"Print_Bullet_FireWorks_Normal","设计图：烟花子弹","Item","Quality=9","Formula;Formula_Printer","","0.1",False
+"Bullet_Plant_AR","*Item_Bullet_Plant_AR*","Item","Quality=1","Bullet;Special","","0.001",False
+"Plant_AR_Normal","*Item_Plant_AR_Normal*","Item","Quality=99","Weapon;Gun;Special;Repairable","Scope;Muzzle;Grip;Mag","2.2",True
+"Bullet_Plant_BR","*Item_Bullet_Plant_BR*","Item","Quality=1","Bullet;Special","","0.001",False
+"Plant_BR_Normal","*Item_Plant_BR_Normal*","Item","Quality=99","Weapon;Gun;Special;Repairable","Scope;Muzzle;Grip;Tec;Mag","2.8",True
+"Plant_PST_Normal","*Item_Plant_PST_Normal*","Item","Quality=99","Weapon;Gun;Special;Repairable","Muzzle;Tec;Mag","0.87",True
+"Plant_SHT_Fire","*Item_Plant_SHT_Fire*","Item","Quality=99","Weapon;Gun;Special;Repairable","Scope;Muzzle;Grip;Tec;Mag","2.5",True
+"Plant_SHT_Normal","*Item_Plant_SHT_Normal*","Item","Quality=99","Weapon;Gun;Special;Repairable","Scope;Muzzle;Grip;Tec;Mag","2.6",True
+"Plant_SMG_Normal","*Item_Plant_SMG_Normal*","Item","Quality=99","Weapon;Gun;Special;Repairable","Scope;Muzzle;Grip;Stock;Tec;Mag","2",True
+"EGun_AR_Zombie","*Item_EGun_AR_Zombie*","Item","Quality=9","Weapon;Gun;DestroyOnLootBox","","4",True
+"AnimalWeapon_Zombie","空手","Item","Quality=9","Weapon;MeleeWeapon;DestroyOnLootBox","Gem","3",False
+"AnimalWeapon_Zombie_Big","空手","Item","Quality=9","Weapon;MeleeWeapon;DestroyOnLootBox","Gem","3",False
+"Cabbage","*Item_Cabbage*","Item","Quality=993","Crop","","0.35",False
+"Hazelnut","*Item_Hazelnut*","Item","Quality=994","Crop","","0.25",False
+"Meat","*Item_Meat*","Item","Quality=994","Crop","","0.25",False
+"Pea","*Item_Pea*","Item","Quality=993","Crop","","0.18",False
+"Sunflower","*Item_Sunflower*","Item","Quality=994","Crop","","0.22",False
+"Wheat","*Item_Wheat*","Item","Quality=994","Crop","","1.6",False
+"Seed_Cabbage","*Item_Seed_Cabbage*","Item","Quality=993","Seed","","0.05",False
+"Seed_Hazelnut","*Item_Seed_Hazelnut*","Item","Quality=995","Seed","","0.05",False
+"Seed_Pea","*Item_Seed_Pea*","Item","Quality=993","Seed","","0.05",False
+"Seed_Sunflower","*Item_Seed_Sunflower*","Item","Quality=993","Seed","","0.05",False
+"Seed_Wheat","*Item_Seed_Wheat*","Item","Quality=994","Seed","","0.05",False
+"SNP_GunFire_Normal","*Item_SNP_GunFire_Normal*","Item","Quality=99","Weapon;Gun;GunType_SNP;Special;Repairable","Scope;Muzzle;Tec;Mag","4.41",True
+"SMG_GunFire_Normal","*Item_SMG_GunFire_Normal*","Item","Quality=99","Weapon;Gun;GunType_SMG;Special;Repairable","Scope;Muzzle;Grip;Tec;Mag","1.8",True
+"BP_SMG_GunFire_Normal","","Item","Quality=5","Formula;Formula_Blueprint","","0.2",False
+"BP_SNP_GunFire_Normal","","Item","Quality=5","Formula;Formula_Blueprint","","0.2",False
+"Quest_Box_GunFire_2002","","Item","Quality=3","Quest;DestroyInBase","","7.6",False
+"Figurine_TaiZi","*Item_Figurine_TaiZi*","Item","Quality=999","Collection;ShowCase","","0.81",False
+"Bullet_EnemyEX_Piercing1","*Item_Bullet_EnemyEX_Piercing1*","Item","Quality=1","Bullet;DestroyOnLootBox","","0.02",False
+"Bullet_EnemyEX_Piercing2","*Item_Bullet_EnemyEX_Piercing2*","Item","Quality=2","Bullet;DestroyOnLootBox","","0.02",False
+"Bullet_EnemyEX_Piercing3","*Item_Bullet_EnemyEX_Piercing3*","Item","Quality=3","Bullet;DestroyOnLootBox","","0.02",False
+"Bullet_EnemyEX_Piercing4","*Item_Bullet_EnemyEX_Piercing4*","Item","Quality=4","Bullet;DestroyOnLootBox","","0.02",False
+"Bullet_EnemyEX_Piercing5","*Item_Bullet_EnemyEX_Piercing5*","Item","Quality=5","Bullet;DestroyOnLootBox","","0.02",False
+"Bullet_EnemyEX_Piercing6","*Item_Bullet_EnemyEX_Piercing6*","Item","Quality=6","Bullet;DestroyOnLootBox","","0.02",False
+"BarbedWire_NPC_Mud","???","Item","Quality=9","Weapon;MeleeWeapon;DontDropOnDeadInSlot;Special;DestroyOnLootBox","","1.67",False
+"Armor_LifeRing","游泳圈","Item","Quality=1","Armor;Equipment;Special;Repairable;ShowCase","","0.15",False
+"PST_MingChao_Carletta","死与舞","Item","Quality=9","Weapon;Gun;GunType_PST;Special;Repairable","","1.12",True
+"PST_MingChao_Lynae","溢彩荧辉","Item","Quality=9","Weapon;Gun;GunType_PST;Special;Repairable","","0.92",True
+"SNP_MingChao_Carletta","*Item_SNP_MingChao_Carletta*","Item","Quality=9","Weapon;Gun;GunType_SNP;Special;Repairable","","3.25",True
+"Quest_DeliverBox_2102","特殊的箱子","Item","Quality=3","Quest","","6.5",False
+"Quest_2103_PaintCan","颜料罐","Item","Quality=3","Quest;Special","","0.4",False
+"Quest_2105_MoldableCrystal","可塑晶质","Item","Quality=3","Quest;Special","","0.7",False
+"BP_PST_MingChao_Carletta","蓝图：死与舞","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_PST_MingChao_Lynae","蓝图：溢彩荧辉","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"BP_SNP_MingChao_Carletta","","Item","Quality=9","Formula;Formula_Blueprint","","0.1",False
+"Cartridge_Island","海岛挑战","Item","Quality=9","MiniGame;Cartridge;Special","","0.15",False
+"VehicleGun_Spider_Rifle","???","Item","Quality=9","Weapon;Gun;DestroyOnLootBox","","4",True
+"Cartridge_MouseDodger","D-Max","Item","Quality=9","MiniGame;Cartridge;Special","","0.15",False
+"Key_Island_SafeBox","金钥匙","Item","Quality=3","Key;Special;SpecialKey","","0.2",False
+"Key_Card_Island_TrainingBase","小岛设施钥匙卡","Item","Quality=3","Key;Special;DestroyInBase;SpecialKey","","0.2",False
+"PP_WalkSpeed","强化：轻步","Item","Quality=9","Special;DestroyInBase;PassiveProp","","0",False
+"PP_ArmorSet","强化：铁壁","Item","Quality=9","Special;DestroyInBase;PassiveProp","","0",False
+"PP_BallisticControl","强化：稳弹","Item","Quality=5","Special;DestroyInBase;PassiveProp","","0",False
+"PP_BleedImmunity","强化：凝血","Item","Quality=4","Special;DestroyInBase;PassiveProp","","0",False
+"PP_BodyArmor","强化：皮甲","Item","Quality=9","Special;DestroyInBase;PassiveProp","","0",False
+"PP_CarrySet","强化：远行","Item","Quality=5","Special;DestroyInBase;PassiveProp","","0",False
+"PP_ChargedHeadshot","强化：蓄狙","Item","Quality=5","Special;DestroyInBase;PassiveProp","","0",False
+"PP_DashSpeed","强化：翻滚","Item","Quality=4","Special;DestroyInBase;PassiveProp","","0",False
+"PP_ElementPhysics","强化：抗冲","Item","Quality=4","Special;DestroyInBase;PassiveProp","","0",False
+"PP_ElementResist","强化：避险","Item","Quality=5","Special;DestroyInBase;PassiveProp","","0",False
+"PP_Endurance","强化：耐息","Item","Quality=5","Special;DestroyInBase;PassiveProp","","0",False
+"PP_EnergyCost_WaterCost","强化：节流","Item","Quality=4","Special;DestroyInBase;PassiveProp","","0",False
+"PP_FocusedHeadshot","强化：凝神","Item","Quality=6","Special;DestroyInBase;PassiveProp","","0",False
+"PP_FoodGain_HealGain","强化：滋养","Item","Quality=3","Special;DestroyInBase;PassiveProp","","0",False
+"PP_GrowingArmor","强化：叠甲","Item","Quality=6","Special;DestroyInBase;PassiveProp","","0",False
+"PP_Guardian","强化：守护","Item","Quality=6","Special;DestroyInBase;PassiveProp","","0",False
+"PP_GunCore","强化：火力","Item","Quality=5","Special;DestroyInBase;PassiveProp","","0",False
+"PP_GunDamageMultiplier","强化：枪火","Item","Quality=3","Special;DestroyInBase;PassiveProp","","0",False
+"PP_GunDamage_GunCrit","强化：爆头","Item","Quality=4","Special;DestroyInBase;PassiveProp","","0",False
+"PP_GunDistance_BulletSpeed","强化：弹道","Item","Quality=3","Special;DestroyInBase;PassiveProp","","0",False
+"PP_GunMaster","强化：神枪","Item","Quality=6","Special;DestroyInBase;PassiveProp","","0",False
+"PP_GunShoot_GunScatter","强化：速射","Item","Quality=4","Special;DestroyInBase;PassiveProp","","0",False
+"PP_HeadArmor","强化：头甲","Item","Quality=9","Special;DestroyInBase;PassiveProp","","0",False
+"PP_HearingAbility","强化：聆听","Item","Quality=5","Special;DestroyInBase;PassiveProp","","0",False
+"PP_InventoryCapacity","强化：行囊","Item","Quality=3","Special;DestroyInBase;PassiveProp","","0",False
+"PP_Inventory_MaxWeight","强化：搬运","Item","Quality=9","Special;DestroyInBase;PassiveProp","","0",False
+"PP_MaxEnergy_MaxWater","强化：甘泉","Item","Quality=3","Special;DestroyInBase;PassiveProp","","0",False
+"PP_MaxHealth","强化：生息","Item","Quality=3","Special;DestroyInBase;PassiveProp","","0",False
+"PP_MaxHealth_Stamina","强化：健体","Item","Quality=4","Special;DestroyInBase;PassiveProp","","0",False
+"PP_MaxWeight","强化：负重","Item","Quality=3","Special;DestroyInBase;PassiveProp","","0",False
+"PP_MeleeCore","强化：武勇","Item","Quality=5","Special;DestroyInBase;PassiveProp","","0",False
+"PP_MeleeCrit","强化：斩击","Item","Quality=4","Special;DestroyInBase;PassiveProp","","0",False
+"PP_MeleeDamageMultiplier","强化：斗志","Item","Quality=3","Special;DestroyInBase;PassiveProp","","0",False
+"PP_Moveability","强化：身法","Item","Quality=9","Special;DestroyInBase;PassiveProp","","0",False
+"PP_NightVisionScout","强化：夜巡","Item","Quality=6","Special;DestroyInBase;PassiveProp","","0",False
+"PP_PainImmunity","强化：镇痛","Item","Quality=6","Special;DestroyInBase;PassiveProp","","0",False
+"PP_PetCapcity","强化：伙伴","Item","Quality=9","Special;DestroyInBase;PassiveProp","","0",False
+"PP_PoisonImmunity","强化：避毒","Item","Quality=5","Special;DestroyInBase;PassiveProp","","0",False
+"PP_QuietRecovery","强化：休养","Item","Quality=4","Special;DestroyInBase;PassiveProp","","0",False
+"PP_ReloadSpeed_RecoilControl","强化：稳装","Item","Quality=3","Special;DestroyInBase;PassiveProp","","0",False
+"PP_RunningFury","强化：奔袭","Item","Quality=6","Special;DestroyInBase;PassiveProp","","0",False
+"PP_RunSpeed","强化：疾跑","Item","Quality=9","Special;DestroyInBase;PassiveProp","","0",False
+"PP_RunSpeed_RunAcc","强化：奔雷","Item","Quality=4","Special;DestroyInBase;PassiveProp","","0",False
+"PP_SoundRange","强化：匿踪","Item","Quality=5","Special;DestroyInBase;PassiveProp","","0",False
+"PP_Stamina","强化：蓄力","Item","Quality=3","Special;DestroyInBase;PassiveProp","","0",False
+"PP_StaminaCore","强化：活力","Item","Quality=6","Special;DestroyInBase;PassiveProp","","0",False
+"PP_SustainedFire","强化：连射","Item","Quality=6","Special;DestroyInBase;PassiveProp","","0",False
+"PP_ViewAngle_ViewDistance","强化：远视","Item","Quality=9","Special;DestroyInBase;PassiveProp","","0",False
+"PP_ViewSense","强化：感知","Item","Quality=9","Special;DestroyInBase;PassiveProp","","0",False
+"PP_WalkSpeed_WalkAcc","强化：行风","Item","Quality=4","Special;DestroyInBase;PassiveProp","","0",False
+"PP_WoundTempering","强化：愈伤","Item","Quality=9","Special;DestroyInBase;PassiveProp","","0",False
+"Key_Card_Island_Exit","通关钥匙卡","Item","Quality=3","Key;Special;DestroyInBase;SpecialKey","","0.2",False
+"AR_QBZ191_Normal","QBZ-191","Item","Quality=9","Weapon;Gun;GunType_AR;Repairable","Scope;Muzzle;Grip;Stock;Tec;Mag","3.12",True
+"RKT_WaterGun_Ice","水球枪","Item","Quality=9","Weapon;Gun;GunType_SHT;Special;Repairable","Scope","2.24",True
+"SMG_MPX_Normal","MPX","Item","Quality=9","Weapon;Gun;GunType_SMG;Western;Repairable","Scope;Muzzle;Grip;Stock;Tec;Mag","2.7",True
+"WaterBall","水球","Item","Quality=9","Bullet;Special;WaterBall","","0.05",False
+"Armor_Island_Blue","沙滩服（雪花）","Item","Quality=9","Armor;Equipment;Repairable;ShowCase","","0.8",False
+"Armor_Island_Coconut","沙滩服（椰子）","Item","Quality=9","Armor;Equipment;Repairable;ShowCase","","0.8",False
+"Armor_Island_Pineapple","沙滩服（菠萝）","Item","Quality=9","Armor;Equipment;Repairable;ShowCase","","0.8",False
+"Helmat_Island_Banana","香蕉皮","Item","Quality=9","Helmat;Equipment;DecorateEquipment;Repairable","","0.12",False
+"Helmat_Island_Headscarf","头巾","Item","Quality=9","Helmat;Equipment;DecorateEquipment;Repairable","","0.12",False
+"Helmat_Island_Straw","草帽","Item","Quality=9","Helmat;Equipment;DecorateEquipment;Repairable","","0.12",False
+"BP_AR_QBZ191_Normal","蓝图：QBZ-191","Item","Quality=5","Formula;Formula_Blueprint","","0.2",False
+"BaseWallPaper_Island","壁纸：海岛","Item","Quality=2","Base_WallPaper","","0.11",False
+"BP_SMG_MPX_Normal","蓝图：MPX","Item","Quality=5","Formula;Formula_Blueprint","","0.2",False
+"Formula_WaterBall","配方：水球","Item","Quality=9","Formula;Formula_Blueprint","","0.2",False
+"Quest_DeliverBox_2201","一箱资料","Item","Quality=3","Quest","","5.9",False
+"Quest_DeliverBox_2202","纸箱子","Item","Quality=3","Quest","","0.6",False
+"SeaShell","贝壳","Item","Quality=2","Special","","0.11",False
+"Key_Island_SpeedyRoom","山顶房屋钥匙","Item","Quality=3","Key;Special;SpecialKey","","0.2",False
+"BP_RKT_WaterGun_Ice","蓝图：水球枪","Item","Quality=5","Formula;Formula_Blueprint","","0.2",False
+"IslandShop","便携式售货机","Item","Quality=3","Special","","0.5",False
+"FaceMask_MinionGoggles","护目镜","Item","Quality=2","FaceMask;Equipment;DecorateEquipment;Repairable;ShowCase","","0.15",False
